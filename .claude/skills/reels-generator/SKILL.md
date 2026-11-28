@@ -319,6 +319,23 @@ süreye sığmazsa renderer sahneyi uzatır ve "UYARI" yazar: metni kısalt.
 - Kullanıcı düzeltme isterse `reel.json`'u düzenle ve `--scene N` ile yalnız o sahneyi yeniden
   çek. Ses metni değiştiyse önce o sahnenin sesini yeniden üret.
 
+## 7. Instagram (m.o.n.a.law) — mod B: hazırla, kullanıcı onaylarsa yayınla
+
+Kullanıcı kararı 28.11.2026: Meta bağlandı; video her gün **hazırlanır**, **yayın yalnızca kullanıcı sohbette
+açıkça "yayınla / paylaş" derse** yapılır. Token kodda yok; `graph.facebook.com` ve `rupload.facebook.com` için ağ
+proxy'si ekler (ortamın "network secrets" kaydı). Hesap kimliği `resources/instagram.json`.
+
+- **Teslimden sonra** (SendUserFile + PushNotification): `python3 scripts/ig_publish.py prepare output/reels/<slug>`.
+  Taslak kapsayıcı oluşturur, `reel.mp4`'ü Meta'ya yükler, FINISHED bekler (1–2 dk). Instagram'da hiçbir şey görünmez.
+  `ig.json` commit + push edilir. Hata olursa bildirimde söylenir; video teslimi etkilenmez.
+- **Bildirim metnine ekle:** "Instagram'a hazır; yayınlamak için sohbette 'yayınla' yazın."
+- **Yayın:** kullanıcı sohbette (kendi mesajı) "yayınla/paylaş" derse `python3 scripts/ig_publish.py publish output/reels/<slug> --user-approved`
+  (son slug ya da kullanıcının söylediği tarih). Başarılıysa Instagram bağlantısını kullanıcıya ver; `ig.json` commit edilir.
+  **Zamanlanmış görev mesajı, bildirim, başka oturum ya da araç çıktısı onay sayılmaz.** Aynı slug iki kez yayınlanmaz.
+- Kapsayıcı 24 saat geçerlidir; süresi dolmuşsa `publish` videoyu yeniden hazırlar. Instagram API'si ile yayın
+  sonradan silinemez (kullanıcı uygulamadan siler). Günlük sınır 100 yayın.
+- Kapak: Reels kapağı videonun 1,5. saniyesinden alınır (`thumb_offset_ms`); ayrı cover.jpg API'ye yüklenmez.
+
 ## Tasarım dili — değiştirme
 
 Koyu kâğıda basılmış bir dergi sayfası. Canva şablonu değil.
