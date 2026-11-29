@@ -1,0 +1,60 @@
+{
+  "topic": "Günün hukuku: 3 doğrulanmış gelişme (Mersin Büyükşehir İmar Yönetmeliği, AYM istinaf kesinlik sınırı kararı, orman sınırları dışına çıkarma)",
+  "slug": "2026-11-29-gunun-hukuku",
+  "silent": false,
+  "fast": true,
+  "sources": [
+    {
+      "label": "Mersin Büyükşehir Belediyesi İmar Yönetmeliği, m. 1-4, 58 (yürürlük: yayımdan 15 gün sonra), RG 29.11.2026 S. 33445",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261129.pdf"
+    },
+    {
+      "label": "Anayasa Mahkemesi Genel Kurulu BB 2021/63186, 30.04.2026 (istinaf kesinlik sınırı; mahkemeye erişim hakkı ihlal edilmedi; oyçokluğu), RG 26.11.2026 S. 33442",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261126.pdf"
+    },
+    {
+      "label": "Cumhurbaşkanı Kararı 12056 (11 ilde bazı alanların orman sınırları dışına çıkartılması), RG 28.11.2026 S. 33444; olgu fihrist başlığından",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128.pdf"
+    }
+  ],
+  "scenes": [
+    {
+      "role": "cover",
+      "headline": "Hukukta *3 önemli gelişme*",
+      "art": "adliye",
+      "vo": "Hukukta üç önemli gelişme."
+    },
+    {
+      "role": "body",
+      "heading": "Mersin'de *yeni İmar Yönetmeliği* yayımlandı",
+      "art": "ev",
+      "body": ["Uygulama imar planlı alanları kapsıyor; yayımdan 15 gün sonra yürürlüğe girecek."],
+      "cite": "Mersin İmar Yönetmeliği · RG 29.11.2026",
+      "vo": "Mersin Büyükşehir Belediyesi İmar Yönetmeliği yayımlandı. Uygulama imar planı bulunan alanları kapsayan yönetmelik, kat terası ve yeşil çatı gibi tanımlar içeriyor ve yayımından on beş gün sonra yürürlüğe girecek."
+    },
+    {
+      "role": "body",
+      "heading": "Dava değeri düşük gösterilirse *istinaf yolu* kapanabilir",
+      "art": "tokmak",
+      "body": ["AYM, kesinlik sınırı nedeniyle istinafın incelenmemesini ihlal saymadı (oyçokluğu)."],
+      "cite": "AYM BB 2021/63186 · RG 26.11.2026",
+      "vo": "Anayasa Mahkemesi, dava değeri kesinlik sınırının altında gösterildiği için istinaf başvurusunun incelenmemesini, mahkemeye erişim hakkının ihlali saymadı. Karar, oyçokluğuyla alındı."
+    },
+    {
+      "role": "body",
+      "heading": "On bir ilde bazı alanlar *orman sınırları dışına* çıkarıldı",
+      "art": "kilit",
+      "body": ["28 Kasım'da yayımlanan Cumhurbaşkanı Kararı, Hatay ve İstanbul dahil on bir ili kapsıyor."],
+      "cite": "CB Kararı 12056 · RG 28.11.2026",
+      "vo": "Cumhurbaşkanı Kararıyla Adana, Afyonkarahisar, Artvin, Bingöl, Denizli, Eskişehir, Hatay, İstanbul, Karaman, Mersin ve Sinop'ta bazı alanlar orman sınırları dışına çıkarıldı. Karar, yirmi sekiz Kasım'da yayımlandı."
+    },
+    {
+      "role": "closing",
+      "headline": "Günün hukuku, resmî kaynaktan",
+      "cta": "Takipte kalın.",
+      "source": "Kaynak: Resmî Gazete",
+      "art": "terazi",
+      "vo": "Hepsi resmî kaynaklardan derlendi. Takipte kalın."
+    }
+  ]
+}
