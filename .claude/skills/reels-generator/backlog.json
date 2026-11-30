@@ -31,7 +31,8 @@
       ],
       "cite": "CB Kararları 12029-12031 · RG 27.11.2026",
       "kaynak": "resmi_gazete:20261127/16.pdf, 17.pdf, 18.pdf",
-      "durum": "bekliyor"
+      "durum": "kullanildi",
+      "kullanildi": "2026-11-30-gunun-hukuku"
     },
     {
       "id": "2026-11-27-guvence-hesabi-yonetmeligi-degisikligi",
@@ -45,7 +46,8 @@
       ],
       "cite": "Güvence Hesabı Yönetmeliği değişikliği · RG 27.11.2026",
       "kaynak": "resmi_gazete:20261127/3.htm",
-      "durum": "bekliyor"
+      "durum": "kullanildi",
+      "kullanildi": "2026-11-30-gunun-hukuku"
     },
     {
       "id": "2026-11-28-orman-sinirlari-disina-cikarma-12056",
@@ -72,6 +74,34 @@
       ],
       "cite": "Faaliyet izni iptal kararı · RG 28.11.2026",
       "kaynak": "resmi_gazete:20261128/19.pdf",
+      "durum": "bekliyor"
+    },
+    {
+      "id": "2026-11-30-aym-tmk-369-ev-baskani-sorumlulugu",
+      "kaynak_tarihi": "2026-11-30",
+      "eklendi": "2026-11-30",
+      "kademe": "genis",
+      "baslik": "AYM: küçüğün verdiği zarardan ev başkanının sorumluluğu Anayasa'ya aykırı değil",
+      "olgular": [
+        "TMK m. 369/1 'küçüğün' ibaresi: ayırt etme gücüne sahip küçükler yönünden önceki karar (E.2025/139, K.2025/205, RG 31.12.2025) nedeniyle ret; ayırt etme gücü olmayan küçükler yönünden Anayasa'ya aykırı değil, itirazın reddi; oybirliği (E.2025/258, K.2026/161, 16.07.2026).",
+        "Ev başkanı kurtuluş kanıtı getirerek sorumluluktan kurtulabilir (karar gerekçesi)."
+      ],
+      "cite": "AYM E.2025/258 K.2026/161 · RG 30.11.2026",
+      "kaynak": "resmi_gazete:20261130 (AYM kararı)",
+      "durum": "bekliyor"
+    },
+    {
+      "id": "2026-11-30-aym-iik-287-konkordato-tedbir-iptal",
+      "kaynak_tarihi": "2026-11-30",
+      "eklendi": "2026-11-30",
+      "kademe": "sinirda",
+      "baslik": "AYM: konkordato mühleti içindeki tedbir kararlarına kanun yolunu kapatan kural iptal edildi",
+      "olgular": [
+        "İİK m. 287/6'daki '...tedbirlere...' ibaresi Anayasa'nın 35. ve 40. maddelerine aykırı bulunarak iptal edildi; '...ve...' ibaresi de iptal edildi.",
+        "İptal hükümleri kararın Resmî Gazete'de yayımından dokuz ay sonra yürürlüğe girecek; karar oybirliğiyle 25.06.2026'da alındı (E.2026/48, K.2026/149)."
+      ],
+      "cite": "AYM E.2026/48 K.2026/149 · RG 30.11.2026",
+      "kaynak": "resmi_gazete:20261130/7.pdf",
       "durum": "bekliyor"
     }
   ]

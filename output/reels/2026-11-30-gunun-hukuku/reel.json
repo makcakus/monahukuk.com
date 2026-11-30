@@ -1,0 +1,72 @@
+{
+  "topic": "Günün hukuku: 4 doğrulanmış gelişme (AYM kıdem tazminatı tavanı, AYM tanığın zorla getirilmesi, acele kamulaştırma kararları, Güvence Hesabı Yönetmeliği)",
+  "slug": "2026-11-30-gunun-hukuku",
+  "silent": false,
+  "fast": true,
+  "sources": [
+    {
+      "label": "AYM E.2025/149 K.2026/159, 16.07.2026 (1475 s. İş Kanunu m. 14 on üçüncü fıkra; itirazın reddi, oyçokluğu), RG 30.11.2026 S. 33446",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130.pdf"
+    },
+    {
+      "label": "AYM E.2025/250 K.2026/150, 25.06.2026 (6100 s. HMK m. 245/1 ikinci cümle; itirazın reddi, oybirliği), RG 30.11.2026 S. 33446",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130.pdf"
+    },
+    {
+      "label": "Cumhurbaşkanı Kararları 12029-12031 (acele kamulaştırma), RG 27.11.2026; olgu fihrist başlığından",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127.pdf"
+    },
+    {
+      "label": "Güvence Hesabı Yönetmeliğinde Değişiklik, m. 2-4, RG 27.11.2026",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127.pdf"
+    }
+  ],
+  "scenes": [
+    {
+      "role": "cover",
+      "headline": "Hukukta *4 önemli gelişme*",
+      "art": "adliye",
+      "vo": "Hukukta dört önemli gelişme."
+    },
+    {
+      "role": "body",
+      "heading": "Kıdem tazminatı *tavanı* Anayasa'ya aykırı bulunmadı",
+      "art": "para",
+      "body": ["AYM, tavanı oyçokluğuyla Anayasa'ya uygun buldu."],
+      "cite": "AYM E.2025/149 K.2026/159 · RG 30.11.2026",
+      "vo": "Anayasa Mahkemesi, kıdem tazminatının yıllık miktarına getirilen tavanı Anayasa'ya aykırı bulmadı. Tavan, en yüksek devlet memurunun bir hizmet yılı için alacağı emeklilik ikramiyesini geçemiyor. Karar oyçokluğuyla alındı."
+    },
+    {
+      "role": "body",
+      "heading": "Mazeretsiz *gelmeyen tanık* zorla getirilebilir",
+      "art": "tokmak",
+      "body": ["AYM, HMK m. 245'i oybirliğiyle Anayasa'ya uygun buldu."],
+      "cite": "AYM E.2025/250 K.2026/150 · RG 30.11.2026",
+      "vo": "Anayasa Mahkemesi, çağrıldığı hâlde mazeretsiz gelmeyen tanığın zorla getirilmesini Anayasa'ya uygun buldu. Aynı hüküm, tanığa giderler ile beş yüz liraya kadar disiplin para cezası öngörüyor. Karar oybirliğiyle alındı."
+    },
+    {
+      "role": "body",
+      "heading": "Enerji hatları için üç *acele kamulaştırma* kararı",
+      "art": "kilit",
+      "body": ["27 Kasım'da yayımlanan kararlar TEDAŞ ve TEİAŞ adına alındı."],
+      "cite": "CB Kararları 12029-12031 · RG 27.11.2026",
+      "vo": "Cuma günü Resmî Gazete'de enerji hatlarına ilişkin üç acele kamulaştırma kararı yayımlandı. Kararlardan biri TEDAŞ, ikisi TEİAŞ tarafından alındı."
+    },
+    {
+      "role": "body",
+      "heading": "Güvence Hesabı Yönetmeliği'nde *Müsteşarlık* ibareleri değişti",
+      "art": "kalkan",
+      "body": ["İbareler Kurum veya Kurul oldu; komite beş üyeden oluşuyor."],
+      "cite": "Güvence Hesabı Yönetmeliği · RG 27.11.2026",
+      "vo": "Güvence Hesabı Yönetmeliği'nde Müsteşarlık ibareleri Kurum veya Kurul olarak değiştirildi. Yönetim Komitesi beş üyeden oluşuyor. Değişiklik, yayımı tarihinde yürürlüğe girdi."
+    },
+    {
+      "role": "closing",
+      "headline": "Günün hukuku, resmî kaynaktan",
+      "cta": "Takipte kalın.",
+      "source": "Kaynak: Resmî Gazete",
+      "art": "terazi",
+      "vo": "Hepsi resmî kaynaklardan derlendi. Takipte kalın."
+    }
+  ]
+}
