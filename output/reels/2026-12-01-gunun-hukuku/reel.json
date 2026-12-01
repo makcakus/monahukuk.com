@@ -1,0 +1,84 @@
+{
+  "topic": "Günün hukuku: 5 doğrulanmış gelişme (Türk Kızılay Kanunu, Yargıtay 9. HD iki kanun yararına bozma, AYM deprem hak sahipliği ilanı, AYM ev başkanı sorumluluğu)",
+  "slug": "2026-12-01-gunun-hukuku",
+  "silent": false,
+  "fast": true,
+  "sources": [
+    {
+      "label": "7598 sayılı Türk Kızılay Kanunu, m. 3, 4, 8 (yürürlük: yayımı tarihi), RG 28.11.2026 S. 33444",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=7598&MevzuatTur=1&MevzuatTertip=5"
+    },
+    {
+      "label": "Yargıtay 9. Hukuk Dairesi E.2026/10959, 24.09.2026 (kanun yararına bozma; cezaevine giren işçinin kıdem tazminatı; oybirliği), RG 01.12.2026 S. 33447",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201.pdf"
+    },
+    {
+      "label": "Yargıtay 9. Hukuk Dairesi, 17.09.2026 (kanun yararına bozma; Toplum Yararına Program çalışanı ve ilave tediye; oybirliği), RG 01.12.2026 S. 33447",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201.pdf"
+    },
+    {
+      "label": "AYM E.2026/9 K.2026/197, 08.09.2026 (7269 s. Kanun geçici m. 27/1; itirazın reddi; oybirliği), RG 01.12.2026 S. 33447; sonuç hüküm bölümünden",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201.pdf"
+    },
+    {
+      "label": "AYM E.2025/258 K.2026/161, 16.07.2026 (TMK m. 369/1; itirazın reddi; oybirliği), RG 30.11.2026 S. 33446",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130.pdf"
+    }
+  ],
+  "scenes": [
+    {
+      "role": "cover",
+      "headline": "Hukukta *5 önemli gelişme*",
+      "art": "adliye",
+      "vo": "Hukukta beş önemli gelişme."
+    },
+    {
+      "role": "body",
+      "heading": "*Türk Kızılay Kanunu* yürürlüğe girdi",
+      "art": "kalkan",
+      "body": ["28 Kasım'da yayımlanan 7598 sayılı Kanun, Kızılay'ın ad ve amblemini koruyor."],
+      "cite": "7598 sayılı Kanun · RG 28.11.2026",
+      "vo": "Türk Kızılay Kanunu, yirmi sekiz Kasım'da yayımlanarak yürürlüğe girdi. Kanuna göre Kızılay'ın adı, bayrağı ve amblemi izinsiz kullanılamıyor."
+    },
+    {
+      "role": "body",
+      "heading": "Cezaevine giren işçiye *kıdem tazminatı* hakkı",
+      "art": "kilit",
+      "body": ["Yargıtay, devamsızlık gerekçesiyle yapılan feshi haksız buldu."],
+      "cite": "Yargıtay 9. HD E.2026/10959 · RG 01.12.2026",
+      "vo": "Yargıtay 9. Hukuk Dairesi, kesinleşen cezası nedeniyle cezaevine giren işçinin devamsızlık gerekçesiyle çıkarılmasını haksız buldu. İşçi kıdem tazminatına hak kazanıyor."
+    },
+    {
+      "role": "body",
+      "heading": "Toplum Yararına Program çalışanına *ilave tediye*",
+      "art": "para",
+      "body": ["Yargıtay 9. HD, çalışanı işçi niteliğinde saydı; karar kanun yararına bozuldu."],
+      "cite": "Yargıtay 9. HD · 17.09.2026 · RG 01.12.2026",
+      "vo": "Yargıtay 9. Hukuk Dairesi, Toplum Yararına Program kapsamında çalışanın işçi niteliğinde olduğunu ve ilave tediye ücretine hak kazandığını belirtti."
+    },
+    {
+      "role": "body",
+      "heading": "Deprem hak sahipliği *ilanı* Anayasa'ya aykırı bulunmadı",
+      "art": "ev",
+      "body": ["İlan tebligat yerine geçiyor; başvuru süresi iki ay. Karar oybirliğiyle alındı."],
+      "cite": "AYM E.2026/9 K.2026/197 · RG 01.12.2026",
+      "vo": "Anayasa Mahkemesi, deprem bölgesinde hak sahipliği başvurusuna ilişkin ilanın tebligat yerine geçmesini Anayasa'ya aykırı bulmadı. Karar oybirliğiyle alındı."
+    },
+    {
+      "role": "body",
+      "heading": "Küçüğün zararında *ev başkanı* sorumluluğu sürüyor",
+      "art": "kisi",
+      "body": ["AYM oybirliğiyle ret verdi; ev başkanı kurtuluş kanıtı getirebiliyor."],
+      "cite": "AYM E.2025/258 K.2026/161 · RG 30.11.2026",
+      "vo": "Anayasa Mahkemesi, ayırt etme gücü olmayan küçüğün verdiği zarardan ev başkanının sorumlu tutulmasını Anayasa'ya aykırı bulmadı. Karar, otuz Kasım'da yayımlandı."
+    },
+    {
+      "role": "closing",
+      "headline": "Günün hukuku, resmî kaynaktan",
+      "cta": "Takipte kalın.",
+      "source": "Kaynak: Resmî Gazete",
+      "art": "terazi",
+      "vo": "Hepsi resmî kaynaklardan derlendi. Takipte kalın."
+    }
+  ]
+}
