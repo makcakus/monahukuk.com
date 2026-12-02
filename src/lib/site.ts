@@ -15,8 +15,11 @@ export const SITE = {
   founded: 2018,
   languages: ["tr", "en", "de", "ru", "ar", "es", "fr"],
   // Google Business Profile ve sosyal medya URL'leri → sameAs schema sinyali
+  instagramHandle: "m.o.n.a.law",
+  instagramUrl: "https://www.instagram.com/m.o.n.a.law/",
   social: [
     "https://maps.app.goo.gl/txbVdEZPkMGj6wGt7",
+    "https://www.instagram.com/m.o.n.a.law/",
   ] as string[],
   ogImage: "/opengraph-image",
 } as const;

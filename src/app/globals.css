@@ -35,8 +35,8 @@
   --color-ink-mute: #64748b;
 
   --font-display: var(--font-display);
-  --font-sans: var(--font-sans);
-  --font-serif: var(--font-serif);
+  --font-sans: var(--font-display), Georgia, serif;
+  --font-serif: var(--font-display), Georgia, serif;
 }
 
 :root {
@@ -66,7 +66,9 @@ html, body {
 }
 
 body {
-  font-family: var(--font-sans), system-ui, sans-serif;
+  font-family: var(--font-display), Georgia, serif;
+  /* Cormorant ince çizgili bir font; 400 gövdede silik kalır, 500 okunaklı. */
+  font-weight: 500;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -76,9 +78,9 @@ h1, h2, h3, h4, .font-display {
   letter-spacing: -0.01em;
 }
 
-/* Menü ve alt bilgi yazı tipi (Barlow). Kiril için Roboto/Arial'e düşer. */
+/* Menü, alt bilgi ve düğme yazısı da Cormorant Garamond (eski adıyla Barlow'du). */
 .font-nav {
-  font-family: var(--font-nav), "Roboto", "Segoe UI", Arial, sans-serif;
+  font-family: var(--font-display), Georgia, serif;
 }
 
 /* Düğme metinleri: Türkçe ve İngilizce'de her kelimenin ilk harfi büyük. Diğer dillerde

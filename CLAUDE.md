@@ -132,15 +132,12 @@ Aynı konu hakkında sitede makale varsa o makalenin anlatımı, yapısı veya c
 
 Tailwind CSS v4 kullanıyor — `tailwind.config.js` **yok**. Özel tema `src/globals.css` içinde `@theme` bloğunda tanımlı:
 - Renkler: `cream`, `navy`, `gold`, `ink` (light/dark varyantları)
-- Fontlar: `Cormorant Garamond` (display — 300/500/600/700) ve `Alegreya Sans`
-  (sans — 400/500/700). Cormorant marka yüzüdür, **değiştirilmez**. İkisi de
+- Font: sitedeki **tüm** yazı (başlık, gövde, menü, footer, düğme, form)
+  `Cormorant Garamond` (300/400/500/600/700). Marka yüzüdür, **değiştirilmez**.
   `latin, latin-ext, cyrillic` alt kümeleriyle yükleniyor; Arapça
-  bilinçli olarak sistem fontunda.
-- Ağırlık tuzağı: **`Alegreya Sans`'ta 600 yoktur.** `globals.css` tüm
-  `h1`–`h4`'ü display fontuna bağladığı için başlıklarda `font-semibold` (600)
-  sorunsuz — Cormorant'ın 600'ü var. Ama `p`, `span`, `li` gibi gövde
-  öğelerinde `font-semibold` kullanma; 700'e yuvarlanır. `font-medium` (500)
-  veya `font-bold` (700) yaz.
+  bilinçli olarak sistem fontunda. `body` varsayılan ağırlığı 500 (400 ince
+  kalıyor). Eskiden Alegreya Sans (gövde) ve Barlow (menü) vardı, kaldırıldı;
+  `.font-nav` ve `font-sans` artık Cormorant'a bağlı.
 - Özel utility'ler: `.prose-legal`, `.gold-divider`
 
 ## SEO & Schema

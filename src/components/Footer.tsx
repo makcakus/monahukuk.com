@@ -1,6 +1,7 @@
 import { useTranslations, useLocale } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { Wordmark } from "./Wordmark";
+import { SITE } from "@/lib/site";
 
 export function Footer() {
   const t = useTranslations("nav");
@@ -56,6 +57,16 @@ export function Footer() {
             <li className="truncate">
               <a href={`mailto:${tContact("emailAddress")}`} className="hover:text-gold-300">
                 {tContact("emailAddress")}
+              </a>
+            </li>
+            <li className="truncate">
+              <a
+                href={SITE.instagramUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-gold-300"
+              >
+                Instagram: @{SITE.instagramHandle}
               </a>
             </li>
           </ul>
