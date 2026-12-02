@@ -1,0 +1,72 @@
+{
+  "topic": "Günün hukuku: 4 doğrulanmış gelişme (AYM riskli alan dava süresi, Yargıtay HGK eşit kusur tazminat, AYM konkordato tedbir iptali, faaliyet izni iptali)",
+  "slug": "2026-12-02-gunun-hukuku",
+  "silent": false,
+  "fast": true,
+  "sources": [
+    {
+      "label": "AYM Genel Kurulu BB 2021/55302, 12.05.2026 (riskli alan kararına karşı dava açma süresi; mahkemeye erişim hakkı ihlali; oybirliği), RG 02.12.2026 S. 33448",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202.pdf"
+    },
+    {
+      "label": "Yargıtay Hukuk Genel Kurulu E.2025/796 K.2026/634, 21.10.2026 (eşit kusur ve TMK m. 174 tazminat; oybirliği)",
+      "url": "https://mevzuat.adalet.gov.tr/ictihat/1239322100"
+    },
+    {
+      "label": "AYM E.2026/48 K.2026/149, 25.06.2026 (İİK m. 287/6 tedbirlere ilişkin ibare iptali; yürürlük: yayımdan 9 ay sonra; oybirliği), RG 30.11.2026 S. 33446",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130.pdf"
+    },
+    {
+      "label": "Elektronik para ve ödeme kuruluşunun faaliyet izninin iptali kararı, RG 28.11.2026; olgu fihrist başlığından",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128.pdf"
+    }
+  ],
+  "scenes": [
+    {
+      "role": "cover",
+      "headline": "Hukukta *4 önemli gelişme*",
+      "art": "adliye",
+      "vo": "Hukukta dört önemli gelişme."
+    },
+    {
+      "role": "body",
+      "heading": "Riskli alan kararında *dava süresi* hatalı başlatıldı",
+      "art": "ev",
+      "body": ["AYM Genel Kurulu, ilandan süre başlatılmasında hak ihlali buldu."],
+      "cite": "AYM BB 2021/55302 · RG 02.12.2026",
+      "vo": "Anayasa Mahkemesi Genel Kurulu, riskli alan kararına karşı dava açma süresinin Resmî Gazete'deki ilandan başlatılmasında mahkemeye erişim hakkının ihlal edildiğine karar verdi."
+    },
+    {
+      "role": "body",
+      "heading": "Eşit kusurlu eşe *tazminat* hakkı yok",
+      "art": "kisi",
+      "body": ["Yargıtay HGK, eşit kusurda maddi ve manevi tazminatın reddini kararlaştırdı."],
+      "cite": "Yargıtay HGK E.2025/796 · 21.10.2026",
+      "vo": "Yargıtay Hukuk Genel Kurulu, boşanmaya sebep olan olaylarda eşler eşit kusurluysa maddi ve manevi tazminat talebinin reddedilmesi gerektiğine karar verdi. Karar, yirmi bir Ekim'de alındı."
+    },
+    {
+      "role": "body",
+      "heading": "Konkordato tedbirlerine *kanun yolu* yasağı iptal edildi",
+      "art": "belge",
+      "body": ["İptal, kararın yayımından dokuz ay sonra yürürlüğe girecek."],
+      "cite": "AYM E.2026/48 K.2026/149 · RG 30.11.2026",
+      "vo": "Anayasa Mahkemesi, konkordato mühleti içindeki tedbir kararlarına karşı kanun yoluna başvurulamayacağını öngören kuralı iptal etti. İptal, yayımdan dokuz ay sonra yürürlüğe girecek."
+    },
+    {
+      "role": "body",
+      "heading": "Bir elektronik para kuruluşunun *faaliyet izni* iptal edildi",
+      "art": "telefon",
+      "body": ["Karar 28 Kasım'da Resmî Gazete'de yayımlandı."],
+      "cite": "Faaliyet izni iptal kararı · RG 28.11.2026",
+      "vo": "Cumartesi günü yayımlanan kararla bir elektronik para ve ödeme hizmetleri kuruluşunun faaliyet izni iptal edildi."
+    },
+    {
+      "role": "closing",
+      "headline": "Günün hukuku, resmî kaynaktan",
+      "cta": "Takipte kalın.",
+      "source": "Kaynak: Resmî Gazete",
+      "art": "terazi",
+      "vo": "Hepsi resmî kaynaklardan derlendi. Takipte kalın."
+    }
+  ]
+}
