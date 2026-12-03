@@ -1,0 +1,72 @@
+{
+  "topic": "Günün hukuku: 4 doğrulanmış gelişme (Tahsilat Genel Tebliği B-21, AYM alacağın enflasyonla değer kaybı, Yargıtay 9. HD kanun yararına bozma, Engelli Hakları Eylem Planı genelgesi)",
+  "slug": "2026-12-03-gunun-hukuku",
+  "silent": false,
+  "fast": true,
+  "sources": [
+    {
+      "label": "Tahsilat Genel Tebliği (Seri:B Sıra No:21), m. 3-6, 14, RG 03.12.2026 S. 33449",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203.pdf"
+    },
+    {
+      "label": "AYM Genel Kurulu BB 2025/36576, 23.07.2026 (alacağın enflasyon karşısında değer kaybı; mülkiyet hakkı ile bağlantılı etkili başvuru hakkı ihlali; oybirliği), RG 03.12.2026 S. 33449",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203.pdf"
+    },
+    {
+      "label": "Yargıtay 9. Hukuk Dairesi, 17.09.2026 (kanun yararına bozma; ön inceleme ve bilirkişi incelemesi, hukuki dinlenilme hakkı; oybirliği), RG 03.12.2026 S. 33449",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203.pdf"
+    },
+    {
+      "label": "II. Engelli Hakları Ulusal Eylem Planı (2026-2030) ile ilgili 2026/14 sayılı Cumhurbaşkanlığı Genelgesi, 02.12.2026, RG 03.12.2026; yalnızca başlık ve tarih okunabildi",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203.pdf"
+    }
+  ],
+  "scenes": [
+    {
+      "role": "cover",
+      "headline": "Hukukta *4 önemli gelişme*",
+      "art": "adliye",
+      "vo": "Hukukta dört önemli gelişme."
+    },
+    {
+      "role": "body",
+      "heading": "Vergi borçlarına *yüzde 18* faizle taksit imkânı",
+      "art": "para",
+      "body": ["Başvuru 5 Şubat 2027'ye kadar; taksit sayısı 36 ile 72 arasında."],
+      "cite": "Tahsilat Genel Tebliği B-21 · RG 03.12.2026",
+      "vo": "Tahsilat Genel Tebliği ile vadesi gelmiş vergi borçlarına yıllık yüzde on sekiz tecil faiziyle taksit imkânı getirildi. Başvurular, 5 Şubat 2027'ye kadar yapılabilecek."
+    },
+    {
+      "role": "body",
+      "heading": "Alacağın *enflasyonla* eriyen değerine etkili yol yok",
+      "art": "terazi",
+      "body": ["AYM Genel Kurulu ihlal buldu; her başvurucuya net 85.000 TL tazminat."],
+      "cite": "AYM BB 2025/36576 · RG 03.12.2026",
+      "vo": "Anayasa Mahkemesi Genel Kurulu, özel kişiler arasındaki alacağın enflasyonla değer kaybına karşı etkili bir hukuk yolu olmadığı için etkili başvuru hakkının ihlal edildiğine karar verdi."
+    },
+    {
+      "role": "body",
+      "heading": "Uyuşmazlık belirlenmeden *bilirkişi* incelemesi hak ihlali",
+      "art": "tokmak",
+      "body": ["Yargıtay 9. HD, bir iş davası kararını kanun yararına bozdu."],
+      "cite": "Yargıtay 9. HD · 17.09.2026 · RG 03.12.2026",
+      "vo": "Yargıtay 9. Hukuk Dairesi, ön inceleme yapılıp uyuşmazlık konuları belirlenmeden dosyanın bilirkişiye verilmesinin hukuki dinlenilme hakkını ihlal ettiğini belirterek bir iş davası kararını kanun yararına bozdu."
+    },
+    {
+      "role": "body",
+      "heading": "Engelli Hakları *Eylem Planı* genelgesi yayımlandı",
+      "art": "kisi",
+      "body": ["Genelge 2026/14, 2026-2030 dönemine ilişkin ve 2 Aralık tarihli."],
+      "cite": "CB Genelgesi 2026/14 · RG 03.12.2026",
+      "vo": "İkinci Engelli Hakları Ulusal Eylem Planı ile ilgili Cumhurbaşkanlığı Genelgesi, Resmî Gazete'de yayımlandı."
+    },
+    {
+      "role": "closing",
+      "headline": "Günün hukuku, resmî kaynaktan",
+      "cta": "Takipte kalın.",
+      "source": "Kaynak: Resmî Gazete",
+      "art": "terazi",
+      "vo": "Hepsi resmî kaynaklardan derlendi. Takipte kalın."
+    }
+  ]
+}
