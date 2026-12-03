@@ -42,7 +42,7 @@ export default async function PracticeAreasPage({
               // Kademe satır içinde ilerler, liste boyunca değil: 10 kartlık
               // düz bir kademelenme son kartı çok geç getirirdi.
               style={{ "--sd-step": `${(i % 3) * 4}%` } as CSSProperties}
-              className="sd sd-settle group flex flex-col overflow-hidden rounded-xl border border-navy-100 bg-white p-6 shadow-sm hover:shadow-lg hover:border-gold-400 transition-all h-[280px]"
+              className="sd sd-settle group flex flex-col overflow-hidden rounded-xl border border-navy-100 bg-white p-6 shadow-sm hover:shadow-lg hover:border-gold-400 transition-all h-[300px]"
             >
               {/* Editoryal indeks numarası — ikonun yerini alır. Yalnızca görsel
                   bir işaret olduğu için ekran okuyucudan gizlenir; kartın anlamı

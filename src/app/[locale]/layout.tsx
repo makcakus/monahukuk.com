@@ -4,7 +4,7 @@ import type { ReactNode } from "react";
 import { notFound } from "next/navigation";
 import { NextIntlClientProvider, hasLocale } from "next-intl";
 import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
-import { Cormorant_Garamond } from "next/font/google";
+import { Marcellus, Mulish } from "next/font/google";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { CookieBanner } from "@/components/CookieBanner";
@@ -14,14 +14,21 @@ import { GoogleAnalytics } from "@/components/GoogleAnalytics";
 import { routing } from "@/i18n/routing";
 import { SITE } from "@/lib/site";
 
-// Sitedeki tüm yazı (başlık, gövde, menü, düğme) Cormorant Garamond ile yazılır.
-// cyrillic alt kümesi olmadan Rusça metinler Georgia'ya düşüyordu.
-// 300: practice-areas kartlarındaki büyük indeks rakamı. 400/500: gövde metni.
-// 600/700: başlık ve vurgu. Arapça ve Çince bilinçli olarak sistem fontunda.
-const display = Cormorant_Garamond({
-  subsets: ["latin", "latin-ext", "cyrillic"],
-  weight: ["300", "400", "500", "600", "700"],
+// Başlıklar Marcellus, gövde, menü ve düğmeler Mulish ile yazılır.
+// Marcellus yalnız 400 ağırlığında gelir ve kiril alt kümesi yoktur. Rusça başlıklar
+// Mulish'e düşsün diye otomatik yedek yüzü (Times) kapalı (adjustFontFallback).
+// Arapça ve Çince bilinçli olarak sistem fontunda.
+const display = Marcellus({
+  subsets: ["latin", "latin-ext"],
+  weight: "400",
   variable: "--font-display",
+  display: "swap",
+  adjustFontFallback: false,
+});
+
+const sans = Mulish({
+  subsets: ["latin", "latin-ext", "cyrillic"],
+  variable: "--font-sans",
   display: "swap",
 });
 
@@ -95,7 +102,7 @@ export default async function LocaleLayout({
     <html
       lang={locale}
       dir={locale === "ar" ? "rtl" : "ltr"}
-      className={`${display.variable} h-full antialiased`}
+      className={`${display.variable} ${sans.variable} h-full antialiased`}
       suppressHydrationWarning
     >
       <body className="min-h-full flex flex-col bg-cream-50 text-ink dark:bg-navy-950 dark:text-cream-100">
