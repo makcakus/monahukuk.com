@@ -53,6 +53,9 @@ async function withRetry<T>(fn: () => Promise<T>, attempts = 3): Promise<T> {
     try {
       return await fn();
     } catch (e) {
+      // Olmayan dosya geçici bir hata değil (çevirisi olmayan dil varyantları
+      // sık sorgulanıyor) — bekleyip tekrar denemenin anlamı yok.
+      if ((e as NodeJS.ErrnoException).code === "ENOENT") throw e;
       lastError = e;
       if (i < attempts - 1) {
         await new Promise((r) => setTimeout(r, 50 * (i + 1)));
@@ -61,6 +64,23 @@ async function withRetry<T>(fn: () => Promise<T>, attempts = 3): Promise<T> {
   }
   throw lastError;
 }
+
+/**
+ * fs'ten okunan makaleler süreç başına bir kez ayrıştırılır. Her makale sayfası
+ * önceki/sonraki ve ilgili yazılar için getAllArticles() çağırıyor; önbellek
+ * yokken bu, sayfa başına o dilin tüm dosyalarını yeniden okuyup
+ * readingTime()'dan geçirmek demekti (TR için çağrı başına ~7 sn) ve build'in
+ * statik sayfa üretimi ~95 dakika sürüyordu.
+ *
+ * - Geliştirmede kapalı: içerik değişiklikleri anında görünmeli.
+ * - Yalnızca fs'ten gelen veri saklanır. Worker'da content/ okunamadığı için
+ *   R2 içeriği her istekte taze okunur.
+ * - Promise değil, çözülmüş değer saklanır: Workers bir isteğin I/O promise'ini
+ *   başka bir istekte beklemeye izin vermiyor.
+ */
+const CACHE_FS_CONTENT = process.env.NODE_ENV === "production";
+const articleCache = new Map<string, Article>();
+const articleListCache = new Map<string, Article[]>();
 
 /**
  * Cloudflare Worker context'ini güvenli şekilde almaya çalışır.
@@ -140,6 +160,10 @@ export async function getArticle(
   locale: string,
   slug: string
 ): Promise<Article | null> {
+  const cacheKey = `${locale}/${slug}`;
+  const cached = articleCache.get(cacheKey);
+  if (cached) return cached;
+
   const dir = path.join(CONTENT_DIR, locale);
   const candidates = [`${slug}.mdx`, `${slug}.md`];
   let raw: string | null = null;
@@ -161,10 +185,15 @@ export async function getArticle(
   }
   if (raw === null) return null;
 
+  // Aynı dosyayı eşzamanlı bekleyen başka bir çağrı ayrıştırmayı bitirmiş
+  // olabilir; pahalı kısım (readingTime) tekrarlanmasın.
+  const parsedMeanwhile = articleCache.get(cacheKey);
+  if (parsedMeanwhile) return parsedMeanwhile;
+
   const { data, content } = matter(raw);
   const fm = data as Partial<ArticleFrontmatter>;
   const stats = readingTime(content);
-  return {
+  const article: Article = {
     title: fm.title ?? slug,
     description: fm.description ?? "",
     date: fm.date ?? new Date().toISOString().slice(0, 10),
@@ -180,14 +209,24 @@ export async function getArticle(
     wordCount: stats.words,
     source,
   };
+  if (CACHE_FS_CONTENT && source === "fs") articleCache.set(cacheKey, article);
+  return article;
 }
 
 export async function getAllArticles(locale: string): Promise<Article[]> {
+  const cached = articleListCache.get(locale);
+  if (cached) return cached.slice();
+
   const slugs = await getArticleSlugs(locale);
   const articles = await Promise.all(slugs.map((s) => getArticle(locale, s)));
-  return articles
+  const list = articles
     .filter((a): a is Article => a !== null && !a.draft)
     .sort((a, b) => (a.date < b.date ? 1 : -1));
+  if (CACHE_FS_CONTENT && list.length > 0 && list.every((a) => a.source === "fs")) {
+    articleListCache.set(locale, list);
+    return list.slice();
+  }
+  return list;
 }
 
 /**

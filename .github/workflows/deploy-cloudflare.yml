@@ -74,8 +74,13 @@ jobs:
         # bağımlı değildir; eski worker bu sırada eski build ID'siyle sorunsuz
         # çalışmaya devam eder. R2 hatası (10001) yine de deploy'u
         # engellemesin diye continue-on-error, ama artık sessizce yutulmuyor.
+        # cacheChunkSize = eşzamanlı yazma sayısı. 2 ile ~5100 kayıt ~17 dk
+        # sürüyordu. R2 8 eşzamanlıda hata verirse aynı adımda eski güvenli
+        # değerle (2) baştan denenir.
         id: populate
-        run: npx opennextjs-cloudflare populateCache remote --cacheChunkSize 2
+        run: |
+          npx opennextjs-cloudflare populateCache remote --cacheChunkSize 8 \
+            || npx opennextjs-cloudflare populateCache remote --cacheChunkSize 2
         continue-on-error: true
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
