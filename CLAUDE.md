@@ -132,12 +132,11 @@ Aynı konu hakkında sitede makale varsa o makalenin anlatımı, yapısı veya c
 
 Tailwind CSS v4 kullanıyor — `tailwind.config.js` **yok**. Özel tema `src/globals.css` içinde `@theme` bloğunda tanımlı:
 - Renkler: `cream`, `navy`, `gold`, `ink` (light/dark varyantları)
-- Font: sitedeki **tüm** yazı (başlık, gövde, menü, footer, düğme, form)
-  `Cormorant Garamond` (300/400/500/600/700). Marka yüzüdür, **değiştirilmez**.
-  `latin, latin-ext, cyrillic` alt kümeleriyle yükleniyor; Arapça
-  bilinçli olarak sistem fontunda. `body` varsayılan ağırlığı 500 (400 ince
-  kalıyor). Eskiden Alegreya Sans (gövde) ve Barlow (menü) vardı, kaldırıldı;
-  `.font-nav` ve `font-sans` artık Cormorant'a bağlı.
+- Font: başlıklar (`h1`–`h4`, `.font-display`) `Marcellus`; gövde, menü, footer,
+  düğme ve form `Mulish`. Marcellus yalnız 400 ağırlığında; yapay kalınlaştırma
+  `font-synthesis-weight: none` ile kapalı. Marcellus'ta kiril yok: Rusça başlıklar
+  Mulish'e düşer (bu yüzden Marcellus'ta `adjustFontFallback: false`). Arapça
+  bilinçli olarak sistem fontunda. Eskiden her yer Cormorant Garamond'du.
 - Özel utility'ler: `.prose-legal`, `.gold-divider`
 
 ## SEO & Schema

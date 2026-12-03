@@ -94,7 +94,7 @@ export default async function ContactPage({
         <ul className="grid gap-8 sm:grid-cols-2">
           {items.map((it) => (
             <li key={it.label} className="flex gap-4">
-              <span className="mt-1 inline-flex w-9 h-9 items-center justify-center rounded-full bg-navy-900 text-cream-50">
+              <span className="mt-1 inline-flex shrink-0 w-9 h-9 items-center justify-center rounded-full bg-navy-900 text-cream-50">
                 {it.icon}
               </span>
               <div>

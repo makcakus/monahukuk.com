@@ -33,7 +33,7 @@ const NAV_ITEMS: readonly NavItem[] = [
 ] as const;
 
 // Büyük harfli, geniş aralıklı menü tek satırda şu genişlikleri ister (ölçüldü):
-// ar 1079, en 1236, tr 1302, de 1334, fr 1478, es 1489, ru 1514 px. Altında
+// ar 957, en 1236, tr 1294, de 1328, ru 1437, fr 1473, es 1491 px. Altında
 // hamburger menü açılır; eşikler kaydırma çubuğu payı bırakır. Tailwind
 // sınıfları statik yazılmak zorunda olduğu için iki sabit takım var.
 const WIDE_SHORT = { show: "hidden min-[1360px]:flex", hide: "min-[1360px]:hidden" } as const;
@@ -116,7 +116,7 @@ export function Header() {
           href={item.href}
           data-active={active}
           className={clsx(
-            "nav-underline font-nav whitespace-nowrap text-[14px] font-medium uppercase tracking-[0.06em] transition-colors",
+            "nav-underline font-nav whitespace-nowrap text-[13px] font-medium uppercase tracking-[0.04em] transition-colors",
             active ? linkActiveTone : linkTone
           )}
         >
@@ -134,7 +134,7 @@ export function Header() {
           aria-expanded={isOpen}
           onClick={() => setOpenGroup(isOpen ? null : item.key)}
           className={clsx(
-            "inline-flex items-center gap-1 font-nav whitespace-nowrap text-[14px] font-medium uppercase tracking-[0.06em] transition-colors",
+            "inline-flex items-center gap-1 font-nav whitespace-nowrap text-[13px] font-medium uppercase tracking-[0.04em] transition-colors",
             groupActive ? linkActiveTone : linkTone
           )}
         >
