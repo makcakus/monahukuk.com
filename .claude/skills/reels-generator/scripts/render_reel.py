@@ -36,17 +36,16 @@ AUDIO_EXT = (".mp3", ".wav", ".m4a", ".aac", ".ogg", ".flac")
 IMAGE_EXT = (".jpg", ".jpeg", ".png", ".webp")
 
 FONT_FILES = {
-    "display": "CormorantGaramond-Variable.ttf",
-    "display_italic": "CormorantGaramond-Italic-Variable.ttf",
-    "sans_400": "AlegreyaSans-Regular.ttf",
-    "sans_500": "AlegreyaSans-Medium.ttf",
-    "sans_700": "AlegreyaSans-Bold.ttf",
+    "display_latin": "marcellus-latin-400-normal.woff2",
+    "display_latin_ext": "marcellus-latin-ext-400-normal.woff2",
+    "sans_latin": "mulish-latin-wght-normal.woff2",
+    "sans_latin_ext": "mulish-latin-ext-wght-normal.woff2",
 }
 FONT_SPECS = [
-    '500 40px "Cormorant Garamond"',
-    'italic 500 40px "Cormorant Garamond"',
-    '400 20px "Alegreya Sans"',
-    '500 20px "Alegreya Sans"',
+    '400 40px "Marcellus"',
+    '400 20px "Mulish"',
+    '500 20px "Mulish"',
+    '700 20px "Mulish"',
 ]
 # Reklam yasağına takılabilecek ifadeler (Av. K. m.55). Bilinçliyse --allow-ad-words.
 AD_PHRASES = ["dm", "bio'daki link", "biodaki link", "link in bio", "linke tıkla", "ücretsiz danışma",

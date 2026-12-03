@@ -339,9 +339,13 @@ Koyu kâğıda basılmış bir dergi sayfası. Canva şablonu değil.
 
 - Renkler: Tokenlar `template/scene.html > :root` içindedir. Lacivert zemin
   (#050D24, üstü #0C1A3E'ye açılır), krem mürekkep (#F5F1E6), altın vurgu (#D3A14A).
-- Yazı tipleri: Cormorant Garamond (başlık, marka yüzü) ve Alegreya Sans (gövde,
-  folio, alt bilgi). Alegreya Sans'ta 600 ağırlığı yoktur.
-- Boyutlar: başlık 128/92/100 px, satır aralığı 0.92, harf aralığı −0.02em.
+- Yazı tipleri (kullanıcı kararı 04.12.2026: reels'ler sitenin güncel fontlarıyla): Marcellus
+  (başlık, marka yüzü; yalnız 400 ağırlığı, italik yok, bu yüzden vurgu kelimesi altın renkli
+  dik yazılır) ve Mulish (gövde, folio, alt bilgi; değişken ağırlık 200–1000). Site fontları
+  `monahukuk.com` `main` dalındaki `src/app/[locale]/layout.tsx`'ten alınır; değişirse
+  `resources/fonts` altındaki dosyaları ve `render_reel.py > FONT_FILES` ile şablondaki
+  `@font-face` bloğunu, ardından `scripts/make_logo.py` ile logoyu yenile.
+- Boyutlar: başlık 128/92/100 px, satır aralığı 1.04, harf aralığı 0.
   Gövde 36 px. Bu aradaki fark kapatılmaz.
 - Güvenli alan: sol 84, sağ 150 (Instagram düğmeleri), üst 232, alt çizgi y=1500.
   Altı Instagram caption bandıdır, oraya metin girmez.
