@@ -86,6 +86,12 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
 
+      - name: Remember the live build ID
+        # Temizlik adımı, bu deploy'dan önce canlıda olan build'i geri dönüş
+        # (rollback) için korusun.
+        id: live
+        run: echo "id=$(curl -fs --max-time 30 https://monahukuk.com/BUILD_ID | tr -cd 'A-Za-z0-9_-')" >> "$GITHUB_OUTPUT"
+
       - name: Deploy to Cloudflare Workers
         # `opennextjs-cloudflare deploy` cache adımı patlarsa (R2 internal error
         # 10001) worker'ı HİÇ deploy etmiyordu. OPEN_NEXT_DEPLOY=true ile
@@ -105,5 +111,20 @@ jobs:
           npx opennextjs-cloudflare populateCache remote --cacheChunkSize 2 \
             || echo "::warning title=R2 cache doldurulamadı::Worker cache'siz canlıda; makale sayfaları 404 dönebilir. 'npx opennextjs-cloudflare populateCache remote' ile elle doldurun."
         env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+
+      - name: Report old build caches in R2 (dry run)
+        # Her build R2'ye ~1,7 GB yazıyor. ŞİMDİLİK YALNIZ RAPOR: hiçbir şey
+        # silinmez, kalacak/silinecek build listesi bu adımın kaydına yazılır.
+        # Liste onaylandıktan sonra komuta --apply eklenecek. Korunanlar ve
+        # güvenlik freni script'in başında anlatılıyor. Yalnız bu build'in
+        # cache'i eksiksiz yazıldıysa çalışır; hatası deploy'u başarısız saymaz.
+        if: steps.populate.outcome == 'success'
+        continue-on-error: true
+        timeout-minutes: 20
+        run: node scripts/r2-cache-cleanup.mjs --keep "$PREVIOUS_BUILD_ID"
+        env:
+          PREVIOUS_BUILD_ID: ${{ steps.live.outputs.id }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
