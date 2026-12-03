@@ -114,16 +114,18 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
 
-      - name: Report old build caches in R2 (dry run)
-        # Her build R2'ye ~1,7 GB yazıyor. ŞİMDİLİK YALNIZ RAPOR: hiçbir şey
-        # silinmez, kalacak/silinecek build listesi bu adımın kaydına yazılır.
-        # Liste onaylandıktan sonra komuta --apply eklenecek. Korunanlar ve
-        # güvenlik freni script'in başında anlatılıyor. Yalnız bu build'in
-        # cache'i eksiksiz yazıldıysa çalışır; hatası deploy'u başarısız saymaz.
+      - name: Delete old build caches in R2
+        # Her build R2'ye ~1,7 GB yazıyor; eski build'lerin kayıtları KALICI
+        # olarak silinir, kalan/silinen listesi bu adımın kaydına yazılır.
+        # Korunanlar ve güvenlik freni script'in başında anlatılıyor. Yalnız bu
+        # build'in cache'i eksiksiz yazıldıysa çalışır; hatası deploy'u
+        # başarısız saymaz, yarıda kalan silme sonraki deploy'da sürer.
+        # Cache'i silinmiş eski bir worker sürümüne rollback makale sayfalarını
+        # 404 yapar; yalnız korunan build'lere dönülebilir.
         if: steps.populate.outcome == 'success'
         continue-on-error: true
         timeout-minutes: 20
-        run: node scripts/r2-cache-cleanup.mjs --keep "$PREVIOUS_BUILD_ID"
+        run: node scripts/r2-cache-cleanup.mjs --apply --keep "$PREVIOUS_BUILD_ID"
         env:
           PREVIOUS_BUILD_ID: ${{ steps.live.outputs.id }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
