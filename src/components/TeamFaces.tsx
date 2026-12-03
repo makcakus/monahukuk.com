@@ -29,7 +29,9 @@ export function TeamFaces() {
                     src={m.photo}
                     alt={m.name}
                     fill
-                    sizes="(max-width: 640px) 100vw, 272px"
+                    // Kare görsel 4:5 kutuyu kapladığı için kutudan 1,25 kat geniş çizilir.
+                    sizes="(max-width: 640px) 125vw, 340px"
+                    quality={90}
                     className="object-cover"
                   />
                 </div>

@@ -222,6 +222,8 @@ const nextConfig: NextConfig = {
     memoryBasedWorkersCount: false,
   },
   images: {
+    // 90: ekip portreleri için; 75'te göz ve sakal ayrıntısı yumuşuyor.
+    qualities: [75, 90],
     remotePatterns: [
       {
         protocol: "https",

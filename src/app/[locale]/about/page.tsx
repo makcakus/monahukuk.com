@@ -62,10 +62,11 @@ export default async function AboutPage({
           <div className="sd sd-settle md:col-span-1">
             <div className="relative aspect-square overflow-hidden rounded-sm bg-cream-100">
               <Image
-                src="/team/mustafa-akcakus.jpeg"
+                src="/team/mustafa-akcakus-hd.jpeg"
                 alt={founder.name}
                 fill
                 sizes="(max-width: 768px) 100vw, 33vw"
+                quality={90}
                 className="object-cover"
                 priority={false}
               />

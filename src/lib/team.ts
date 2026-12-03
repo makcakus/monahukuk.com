@@ -21,7 +21,7 @@ export function pick(map: LangMap, locale: string): string {
 export const TEAM: Member[] = [
   {
     name: "Av. Mustafa AKÇAKUŞ",
-    photo: "/team/mustafa-akcakus.jpeg",
+    photo: "/team/mustafa-akcakus-hd.jpeg",
     role: {
       tr: "Kurucu Avukat",
       en: "Founding Attorney",
@@ -52,7 +52,7 @@ export const TEAM: Member[] = [
   },
   {
     name: "Av. Murat BOSTAN",
-    photo: "/team/murat-bostan.jpeg",
+    photo: "/team/murat-bostan-hd.jpeg",
     role: {
       tr: "Kıdemli Avukat",
       en: "Senior Attorney",

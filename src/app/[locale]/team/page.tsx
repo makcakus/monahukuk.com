@@ -69,6 +69,7 @@ export default async function TeamPage({
                       alt={member.name}
                       fill
                       sizes="(max-width: 768px) 100vw, 33vw"
+                      quality={90}
                       className="object-cover"
                     />
                   )}
