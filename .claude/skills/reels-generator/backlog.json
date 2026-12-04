@@ -106,6 +106,19 @@
       "kaynak": "resmi_gazete:20261130/7.pdf",
       "durum": "kullanildi",
       "kullanildi": "2026-12-02-gunun-hukuku"
+    },
+    {
+      "id": "2026-12-04-hayvan-nakli-gecis-suresi-uzatma",
+      "kaynak_tarihi": "2026-12-04",
+      "eklendi": "2026-12-04",
+      "kademe": "sinirda",
+      "baslik": "Hayvan nakillerinde geçiş hükümleri için tarih 31/12/2028'e uzatıldı",
+      "olgular": [
+        "Hayvanların Nakilleri Sırasında Refahı ve Korunması Yönetmeliği geçici m. 1/1 ve m. 62/1-(a)'daki '31/12/2026' ibaresi '31/12/2028' olarak değiştirildi (m. 1 ve 2); yönetmelik değişikliği yayımı tarihinde yürürlüğe girdi (m. 3)."
+      ],
+      "cite": "Hayvan Nakli Yönetmeliği değişikliği · RG 04.12.2026",
+      "kaynak": "resmi_gazete:20261204/4.htm",
+      "durum": "bekliyor"
     }
   ]
 }

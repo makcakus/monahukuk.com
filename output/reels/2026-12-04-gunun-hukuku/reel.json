@@ -1,0 +1,68 @@
+{
+  "topic": "Günün hukuku: 4 doğrulanmış gelişme (TOKİ Sosyal Konutların Süreli Tahsisi Yönetmeliği: tahsis ve başvuru şartları, Sonradan Kontrol Yönetmeliği değişikliği, Orman Kanunu m. 18 Yönetmeliği değişikliği)",
+  "slug": "2026-12-04-gunun-hukuku",
+  "silent": false,
+  "fast": true,
+  "sources": [
+    {
+      "label": "Toplu Konut İdaresi Başkanlığı Sosyal Konutların Süreli Tahsisi ve Yönetimi Hakkında Yönetmelik, m. 5, 6, 12, 13, 14, 27 (yürürlük: yayım tarihi), RG 04.12.2026 S. 33450",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204.pdf"
+    },
+    {
+      "label": "Sonradan Kontrol ve Riskli İşlemlerin Kontrolü Yönetmeliğinde Değişiklik, m. 2, 4, 5 (yürürlük: yayım tarihi, m. 10), RG 04.12.2026 S. 33450",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204.pdf"
+    },
+    {
+      "label": "Orman Kanununun 18 inci Maddesinin Uygulanması Hakkında Yönetmelikte Değişiklik, m. 4, 7 (yürürlük: yayım tarihi, m. 23), RG 04.12.2026 S. 33450",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204.pdf"
+    }
+  ],
+  "scenes": [
+    {
+      "role": "cover",
+      "headline": "Hukukta *4 önemli gelişme*",
+      "art": "adliye",
+      "vo": "Hukukta dört önemli gelişme."
+    },
+    {
+      "role": "body",
+      "heading": "TOKİ sosyal konutları *3 yıl* süreyle tahsis edilecek",
+      "art": "ev",
+      "body": ["Tahsis mülkiyet vermiyor; bedel rayiç kiranın altında belirlenecek."],
+      "cite": "TOKİ Sosyal Konut Yön. · RG 04.12.2026",
+      "vo": "Toplu Konut İdaresi, sosyal konutların üç yıl süreyle tahsisine ilişkin yönetmeliği yayımladı. Tahsis mülkiyet hakkı vermiyor; bedel rayiç kiranın altında belirlenecek ve her Ocak ayında tüketici fiyat endeksine göre artırılacak."
+    },
+    {
+      "role": "body",
+      "heading": "Sosyal konut başvurusunda *evlilik* ve ikamet şartı",
+      "art": "kisi",
+      "body": ["Başvurucu evli ve bir yıldır ikametli olmalı; 65 yaş üstünde evlilik şartı yok."],
+      "cite": "TOKİ Sosyal Konut Yön. m. 5 · RG 04.12.2026",
+      "vo": "Başvuru için vatandaş olmak, evli olmak ve ilde en az bir yıldır ikamet etmek gerekiyor. Altmış beş yaşını dolduranlar için evlilik şartı aranmıyor."
+    },
+    {
+      "role": "body",
+      "heading": "Gümrükte *sonradan kontrol* riskli işleme odaklanacak",
+      "art": "kalkan",
+      "body": ["Riskli işlemler ileri veri analitiğiyle belirlenecek; program Bakan onayıyla yürürlüğe girecek."],
+      "cite": "Sonradan Kontrol Yön. · RG 04.12.2026",
+      "vo": "Ticaret Bakanlığı, sonradan kontrol yönetmeliğini değiştirdi. Riskli kişi ve işlemler, yapay zekâ ve makine öğrenmesi gibi ileri veri analitiği teknikleriyle belirlenecek; kontrol programı Bakan onayıyla yürürlüğe girecek."
+    },
+    {
+      "role": "body",
+      "heading": "Orman içi balık üretim izni *29 yılı* geçemeyecek",
+      "art": "belge",
+      "body": ["Orman köyünde ikamet edenlere arazi izin bedelinde yüzde 80 indirim."],
+      "cite": "Orman K. m. 18 Yön. · RG 04.12.2026",
+      "vo": "Orman Kanunu'nun on sekizinci maddesinin uygulanmasına ilişkin yönetmelik değişti. Orman içi su kaynaklarında balık üretim yerleri için kesin izin en fazla yirmi dokuz yıl verilebilecek; orman köyünde ikamet eden gerçek kişilere arazi izin bedelinde yüzde seksen indirim uygulanacak."
+    },
+    {
+      "role": "closing",
+      "headline": "Günün hukuku, resmî kaynaktan",
+      "cta": "Takipte kalın.",
+      "source": "Kaynak: Resmî Gazete",
+      "art": "terazi",
+      "vo": "Hepsi resmî kaynaklardan derlendi. Takipte kalın."
+    }
+  ]
+}
