@@ -1,0 +1,68 @@
+{
+  "topic": "Günün hukuku: 4 doğrulanmış gelişme (Tek Kullanımlık Plastiklere İlişkin Yönetmelik: 2029 ve 2028 yasakları, Yargıtay 9. HD kanun yararına bozma 4857 m. 36, acele kamulaştırma kararları 12089-12091)",
+  "slug": "2026-12-05-gunun-hukuku",
+  "silent": false,
+  "fast": true,
+  "sources": [
+    {
+      "label": "Tek Kullanımlık Plastiklere İlişkin Yönetmelik, m. 5, 7, 8, 15 (yürürlük tarihleri m. 15), RG 05.12.2026 S. 33451",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205.pdf"
+    },
+    {
+      "label": "Yargıtay 9. Hukuk Dairesi, 24.09.2026 (kanun yararına bozma; 4857 s. Kanun m. 36 ihale makamının üç aylık ücret sorumluluğu; oybirliği), RG 05.12.2026 S. 33451",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205.pdf"
+    },
+    {
+      "label": "Cumhurbaşkanı Kararları 12089, 12090, 12091 (acele kamulaştırma), RG 05.12.2026 S. 33451; olgu fihrist başlığından",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205.pdf"
+    }
+  ],
+  "scenes": [
+    {
+      "role": "cover",
+      "headline": "Hukukta *4 önemli gelişme*",
+      "art": "adliye",
+      "vo": "Hukukta dört önemli gelişme."
+    },
+    {
+      "role": "body",
+      "heading": "Plastik çatal, bıçak ve tabak *2029'da* yasaklanıyor",
+      "art": "kalkan",
+      "body": ["1 Temmuz 2029'dan itibaren; pipet ile köpük kap ve bardak da kapsamda."],
+      "cite": "Plastik Yönetmeliği m. 5 · RG 05.12.2026",
+      "vo": "Tek Kullanımlık Plastiklere İlişkin Yönetmelik yayımlandı. Plastik çatal, bıçak, kaşık, tabak ve pipetin piyasaya arzı 1 Temmuz 2029'dan itibaren yasaklanacak; köpük kap ve bardaklar da aynı kapsamda."
+    },
+    {
+      "role": "body",
+      "heading": "Okso-bozunur plastik ve içecek karıştırıcı *2028'de* yasak",
+      "art": "belge",
+      "body": ["1 Temmuz 2028'den itibaren; içecek kaplarında kapak takılı kalacak."],
+      "cite": "Plastik Yönetmeliği m. 5, 7 · RG 05.12.2026",
+      "vo": "Okso-bozunur plastikler, içecek karıştırıcıları, pamuklu çubuklar ve yemek çubukları 1 Temmuz 2028'den itibaren piyasaya arz edilemeyecek. Üç litreye kadar içecek kaplarında kapaklar kaba takılı kalacak."
+    },
+    {
+      "role": "body",
+      "heading": "Kamu inşaatında işçi ücretinden *ihale makamı* da sorumlu",
+      "art": "tokmak",
+      "body": ["Her hak ediş dönemi için üç aylık ücret; karar kanun yararına bozuldu."],
+      "cite": "Yargıtay 9. HD · 24.09.2026 · RG 05.12.2026",
+      "vo": "Yargıtay 9. Hukuk Dairesi, ihale makamının her hak ediş dönemi için üç aylık ücretten müteahhitle birlikte sorumlu olduğunu belirterek bir iş davası kararını kanun yararına bozdu."
+    },
+    {
+      "role": "body",
+      "heading": "Üç yeni *acele kamulaştırma* kararı yayımlandı",
+      "art": "kilit",
+      "body": ["Demiryolu hatları ve havalimanı bağlantı yolu için."],
+      "cite": "CB Kararları 12089-12091 · RG 05.12.2026",
+      "vo": "Halkalı-Çerkezköy ve Aksaray-Ulukışla demiryolu projeleri ile Bayburt-Gümüşhane Havalimanı bağlantı yolu için üç acele kamulaştırma kararı yayımlandı."
+    },
+    {
+      "role": "closing",
+      "headline": "Günün hukuku, resmî kaynaktan",
+      "cta": "Takipte kalın.",
+      "source": "Kaynak: Resmî Gazete",
+      "art": "terazi",
+      "vo": "Hepsi resmî kaynaklardan derlendi. Takipte kalın."
+    }
+  ]
+}
