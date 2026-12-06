@@ -1,0 +1,72 @@
+{
+  "topic": "Günün hukuku: 4 doğrulanmış gelişme (AYM tarım arazisi paylı mülkiyete geçiş izni, AYM kamulaştırmasız el atma haciz yasağı, Yargıtay HGK kat karşılığı inşaat cezai şart, hayvan nakli yönetmeliği geçiş tarihi)",
+  "slug": "2026-12-06-gunun-hukuku",
+  "silent": false,
+  "fast": true,
+  "sources": [
+    {
+      "label": "AYM E.2025/254 K.2026/178, 28.07.2026 (5403 s. Kanun m. 8/B üçüncü fıkra, 'elbirliği mülkiyetinin paylı mülkiyete dönüştürülmesi' ibaresinin iptali; oybirliği), RG 01.12.2026 S. 33447",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201.pdf"
+    },
+    {
+      "label": "AYM E.2025/164 K.2026/105, 13.05.2026 (2942 s. Kanun geçici m. 6 on birinci fıkra; iptal oybirliği, yürürlük yayımdan 9 ay sonra oyçokluğu), RG 02.12.2026 S. 33448",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202.pdf"
+    },
+    {
+      "label": "Yargıtay Hukuk Genel Kurulu E.2025/551 K.2026/652, 04.11.2026 (arsa payı karşılığı inşaat; cezai şart; oybirliği)",
+      "url": "https://mevzuat.adalet.gov.tr/ictihat/1238741500"
+    },
+    {
+      "label": "Hayvanların Nakilleri Sırasında Refahı ve Korunması Yönetmeliğinde Değişiklik, m. 1-3, RG 04.12.2026 S. 33450",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204.pdf"
+    }
+  ],
+  "scenes": [
+    {
+      "role": "cover",
+      "headline": "Hukukta *4 önemli gelişme*",
+      "art": "adliye",
+      "vo": "Hukukta dört önemli gelişme."
+    },
+    {
+      "role": "body",
+      "heading": "Tarım arazisinde *paylı mülkiyete* geçiş izni iptal edildi",
+      "art": "ev",
+      "body": ["AYM, geçişi Bakanlık iznine bağlayan ibareyi oybirliğiyle iptal etti."],
+      "cite": "AYM E.2025/254 K.2026/178 · RG 01.12.2026",
+      "vo": "Anayasa Mahkemesi, tarım arazilerinde elbirliği mülkiyetinden paylı mülkiyete geçişi Tarım ve Orman Bakanlığının iznine bağlayan ibareyi Anayasa'ya aykırı bularak iptal etti. Karar oybirliğiyle alındı."
+    },
+    {
+      "role": "body",
+      "heading": "Kamulaştırmasız el atma tazminatında *haciz yasağı* iptal",
+      "art": "kilit",
+      "body": ["İptal, kararın yayımından dokuz ay sonra yürürlüğe girecek."],
+      "cite": "AYM E.2025/164 K.2026/105 · RG 02.12.2026",
+      "vo": "Anayasa Mahkemesi, kamulaştırmasız el atma nedeniyle ödenecek bedelin tahsilinde idarelerin mal, hak ve alacaklarının haczedilememesine ilişkin kuralı iptal etti. İptal, yayımından dokuz ay sonra yürürlüğe girecek."
+    },
+    {
+      "role": "body",
+      "heading": "Kat karşılığı inşaatta *cezai şart* sözleşmedeki daire sayısıyla",
+      "art": "belge",
+      "body": ["Yüklenici eksik yapıp ihbar etmediyse sözleşmedeki sayı esas."],
+      "cite": "Yargıtay HGK E.2025/551 · 04.11.2026",
+      "vo": "Yargıtay Hukuk Genel Kurulu, yüklenicinin sözleşmedeki sayıda bağımsız bölüm yapmadığı ve arsa sahibine ihbarda bulunmadığı bir davada, cezai şartın sözleşmedeki bağımsız bölüm sayısı üzerinden hesaplanacağına karar verdi."
+    },
+    {
+      "role": "body",
+      "heading": "Hayvan nakli yönetmeliğinde *geçiş tarihi* 2028'e uzatıldı",
+      "art": "araba",
+      "body": ["31 Aralık 2026 tarihi 31 Aralık 2028 oldu; 4 Aralık'ta yürürlüğe girdi."],
+      "cite": "Hayvan Nakli Yönetmeliği · RG 04.12.2026",
+      "vo": "Hayvanların Nakilleri Sırasında Refahı ve Korunması Yönetmeliği'nde geçici maddedeki otuz bir Aralık iki bin yirmi altı tarihi, otuz bir Aralık iki bin yirmi sekiz olarak değiştirildi. Değişiklik, dört Aralık'ta yürürlüğe girdi."
+    },
+    {
+      "role": "closing",
+      "headline": "Günün hukuku, resmî kaynaktan",
+      "cta": "Takipte kalın.",
+      "source": "Kaynak: Resmî Gazete",
+      "art": "terazi",
+      "vo": "Hepsi resmî kaynaklardan derlendi. Takipte kalın."
+    }
+  ]
+}
