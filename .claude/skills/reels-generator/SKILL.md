@@ -325,7 +325,7 @@ Kullanıcı kararı 28.11.2026 (güncel): Meta bağlandı ama Instagram API'si u
 müziği desteklemiyor. Kullanıcı videoyu **Instagram uygulamasında kütüphaneden müzik seçerek elle paylaşıyor**.
 Bu yüzden rutin **API'ye hiçbir şey yüklemez** (`ig_publish.py prepare` ÇALIŞTIRILMAZ).
 
-- **Teslim (telefondan kolay):** `SendUserFile` ile **yalnızca `reel.mp4`** gönder (kapak/caption dosyası gönderme);
+- **Teslim (telefondan kolay):** `SendUserFile` ile **`reel.mp4` ve `cover.jpg`** gönder (kullanıcı kuralı 06.12.2026: her gün kapak da gönderilir; `caption.md` dosyası gönderilmez);
   `caption.md` içeriğini **sohbet mesajına aynen yapıştır** (kullanıcı kopyalayıp yapıştıracak). Ardından PushNotification.
 - **API ile yayın yalnızca istek üzerine:** kullanıcı sohbette (kendi mesajıyla) açıkça "API ile yayınla" derse
   `python3 scripts/ig_publish.py publish output/reels/<slug> --user-approved` (müziksiz yayınlar; betik videoyu kendisi
