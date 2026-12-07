@@ -20,14 +20,8 @@ then
 fi
 command -v ffmpeg >/dev/null || { echo "ffmpeg bulunamadı: kur (apt install ffmpeg / brew install ffmpeg)"; exit 1; }
 
-# Fontlar (OFL)
-BASE="https://raw.githubusercontent.com/google/fonts/main/ofl"
-get() { [ -s "resources/fonts/$2" ] || curl -fsSL "$BASE/$1" -o "resources/fonts/$2"; }
-get "cormorantgaramond/CormorantGaramond%5Bwght%5D.ttf"        "CormorantGaramond-Variable.ttf"
-get "cormorantgaramond/CormorantGaramond-Italic%5Bwght%5D.ttf" "CormorantGaramond-Italic-Variable.ttf"
-get "alegreyasans/AlegreyaSans-Regular.ttf" "AlegreyaSans-Regular.ttf"
-get "alegreyasans/AlegreyaSans-Medium.ttf"  "AlegreyaSans-Medium.ttf"
-get "alegreyasans/AlegreyaSans-Bold.ttf"    "AlegreyaSans-Bold.ttf"
+# Fontlar: Marcellus + Mulish (OFL) depoda hazır (resources/fonts, woff2); indirme gerekmez.
+[ -s resources/fonts/marcellus-latin-400-normal.woff2 ] || { echo "resources/fonts eksik: git checkout ile geri getir"; exit 1; }
 
 # Türkçe ses: yalnızca seçili ses iner (resources/voice.json); hepsi için: VOICES="fahrettin dfki fettah"
 VOICE="$(python3 -c "import json;print(json.load(open('resources/voice.json'))['voice'])")"

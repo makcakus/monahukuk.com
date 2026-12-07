@@ -1,0 +1,60 @@
+{
+  "topic": "Günün hukuku: 3 doğrulanmış gelişme (Yargıtay HGK hizmet tespiti, AYM maden rödövans iş sorumluluğu, AYM HMK m. 166 dava birleştirme)",
+  "slug": "2026-12-07-gunun-hukuku",
+  "silent": false,
+  "fast": true,
+  "sources": [
+    {
+      "label": "Yargıtay Hukuk Genel Kurulu E.2026/596 K.2026/651, 04.11.2026 (hizmet tespiti davası; kendiliğinden araştırma ilkesi; direnme kararının bozulması; oybirliği)",
+      "url": "https://mevzuat.adalet.gov.tr/ictihat/1238740200"
+    },
+    {
+      "label": "AYM E.2026/15 K.2026/144, 25.06.2026 (3213 s. Maden Kanunu ek m. 7/3, 've hukuki' ibaresi; itirazın reddi; oyçokluğu), RG 02.12.2026 S. 33448",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202.pdf"
+    },
+    {
+      "label": "AYM E.2026/157 K.2026/230, 21.10.2026 (6100 s. HMK m. 166/1 'aynı düzey ve sıfattaki' ibaresi; itirazın reddi; oybirliği), RG 02.12.2026 S. 33448",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202.pdf"
+    }
+  ],
+  "scenes": [
+    {
+      "role": "cover",
+      "headline": "Hukukta *3 önemli gelişme*",
+      "art": "adliye",
+      "vo": "Hukukta üç önemli gelişme."
+    },
+    {
+      "role": "body",
+      "heading": "Hizmet tespiti davasında *ispat yükü* tek tarafa yüklenemez",
+      "art": "belge",
+      "body": ["Yargıtay HGK: çalışma her türlü delille ispatlanır; hâkim kendiliğinden araştırır."],
+      "cite": "Yargıtay HGK E.2026/596 · 04.11.2026",
+      "vo": "Yargıtay Hukuk Genel Kurulu, hizmet tespiti davalarında kendiliğinden araştırma ilkesinin geçerli olduğunu, ispat yükünün bir tarafa yüklenemeyeceğini ve çalışmanın her türlü delille ispatlanabileceğini belirtti."
+    },
+    {
+      "role": "body",
+      "heading": "Maden *rödövansında* iş sorumluluğu rödövansçıda",
+      "art": "canta",
+      "body": ["AYM, ruhsat sahibini sorumlu tutmayan kuralı oyçokluğuyla uygun buldu."],
+      "cite": "AYM E.2026/15 K.2026/144 · RG 02.12.2026",
+      "vo": "Anayasa Mahkemesi, rödövans sözleşmesiyle işletilen madenlerde iş mevzuatı ve iş sağlığı ve güvenliğinden doğan hukuki sorumluluğun rödövansçıya ait olduğunu öngören kuralı Anayasa'ya aykırı bulmadı. Karar oyçokluğuyla alındı."
+    },
+    {
+      "role": "body",
+      "heading": "Davaların *birleştirilmesi* için aynı düzey ve sıfat şartı",
+      "art": "tokmak",
+      "body": ["AYM, HMK m. 166/1 ibaresini oybirliğiyle Anayasa'ya aykırı bulmadı."],
+      "cite": "AYM E.2026/157 K.2026/230 · RG 02.12.2026",
+      "vo": "Anayasa Mahkemesi, aynı yargı çevresindeki davaların birleştirilebilmesi için mahkemelerin aynı düzey ve sıfatta olması şartını Anayasa'ya aykırı bulmadı. Karar oybirliğiyle alındı."
+    },
+    {
+      "role": "closing",
+      "headline": "Günün hukuku, resmî kaynaktan",
+      "cta": "Takipte kalın.",
+      "source": "Kaynak: Resmî Gazete",
+      "art": "terazi",
+      "vo": "Hepsi resmî kaynaklardan derlendi. Takipte kalın."
+    }
+  ]
+}
