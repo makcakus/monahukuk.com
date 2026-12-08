@@ -64,6 +64,7 @@ export function legalServiceSchema(locale: string) {
     "@id": ORG_ID,
     name: SITE.name,
     legalName: SITE.legalName,
+    alternateName: SITE.alternateNames,
     url: SITE.url,
     logo: `${SITE.url}/logo.png`,
     image: `${SITE.url}${SITE.ogImage}`,
@@ -135,6 +136,7 @@ export function websiteSchema() {
     "@id": WEBSITE_ID,
     url: SITE.url,
     name: SITE.name,
+    alternateName: SITE.alternateNames,
     publisher: { "@id": ORG_ID },
     inLanguage: SITE.languages.map((l) => LANG_TAGS[l] ?? l),
     potentialAction: {
