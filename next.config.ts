@@ -236,7 +236,12 @@ const nextConfig: NextConfig = {
     return [
       {
         source: "/:path*/opengraph-image",
-        headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
+        headers: [
+          { key: "X-Robots-Tag", value: "noindex, nofollow" },
+          // Varsayılan "max-age=0, must-revalidate" her bot isteğinde PNG'yi
+          // yeniden üretiyordu (GSC'de bu rotalar taramaların ~%70'i).
+          { key: "Cache-Control", value: "public, max-age=86400, s-maxage=604800, stale-while-revalidate=86400" },
+        ],
       },
     ];
   },
