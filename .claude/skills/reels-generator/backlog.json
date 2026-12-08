@@ -120,6 +120,21 @@
       "kaynak": "resmi_gazete:20261204/4.htm",
       "durum": "kullanildi",
       "kullanildi": "2026-12-06-gunun-hukuku"
+    },
+    {
+      "id": "2026-12-01-aym-hmk-221-ucuncu-kisi-belge-ibrazi",
+      "kaynak_tarihi": "2026-12-01",
+      "eklendi": "2026-12-08",
+      "kademe": "genis",
+      "baslik": "Belgeyi ibraz etmeyen üçüncü kişiye tanıklık hükümleri uygulanması Anayasa'ya aykırı bulunmadı",
+      "olgular": [
+        "AYM, 6100 sayılı HMK m. 221/3 ikinci cümlesini (belge ibrazı zorunda olanlar hakkında tanıklara ilişkin hükümlerin uygulanması) Anayasa'nın 36. maddesine aykırı bulmadı; itirazın reddine oybirliğiyle karar verdi (E.2026/47, K.2026/195, karar tarihi 08.09.2026, RG 01.12.2026, S. 33447).",
+        "Kural kapsamında belgeyi ibraz etmesine karar verilen kişi, usulüne uygun çağrıldığı hâlde mazeret bildirmeksizin gelmezse zorla getirilebilir ve disiplin para cezasına hükmedilebilir (gerekçe, § 13).",
+        "Mahkeme, yaptırımın türü ve ağırlığının belirlenmesinde kanun koyucunun takdir yetkisi bulunduğunu belirtti (§ 24)."
+      ],
+      "cite": "AYM E.2026/47 K.2026/195 · RG 01.12.2026",
+      "kaynak": "aym:anayasa:ca558096-ecde-4997-ae65-2ee06318b0cb",
+      "durum": "bekliyor"
     }
   ]
 }

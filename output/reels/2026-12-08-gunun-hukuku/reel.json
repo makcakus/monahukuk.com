@@ -1,0 +1,66 @@
+{
+  "topic": "Günün hukuku: 3 doğrulanmış gelişme (Yargıtay HGK boşanmada af, AYM kısıtlamada sağlık kurulu raporu, AYM istinaf kesinlik sınırı)",
+  "slug": "2026-12-08-gunun-hukuku",
+  "silent": false,
+  "fast": true,
+  "sources": [
+    {
+      "label": "Yargıtay Hukuk Genel Kurulu E.2025/753 K.2026/633, 21.10.2026 (boşanma davasında af; barışma girişimi af sayılmaz; oybirliği)",
+      "url": "https://mevzuat.adalet.gov.tr/ictihat/1239316400"
+    },
+    {
+      "label": "AYM E.2025/7 K.2026/196, 08.09.2026 (TMK m. 409/2 ilk cümle, kısıtlamada resmî sağlık kurulu raporu; itirazın reddi; oybirliği), RG 02.12.2026 S. 33448",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202.pdf"
+    },
+    {
+      "label": "AYM Birinci Bölüm BB 2021/56404, 06.05.2026 (istinafta kesinlik sınırı; mahkemeye erişim hakkı ihlali), RG 03.12.2026 S. 33449",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203.pdf"
+    }
+  ],
+  "scenes": [
+    {
+      "role": "cover",
+      "headline": "Hukukta *3 önemli gelişme*",
+      "art": "adliye",
+      "vo": "Hukukta üç önemli gelişme."
+    },
+    {
+      "role": "body",
+      "heading": "Barışma teklifi kusuru *affetmek* sayılmaz",
+      "art": "kisi",
+      "body": [
+        "HGK: af için ortak hayatın yeniden kurulması gerekir."
+      ],
+      "cite": "Yargıtay HGK E.2025/753 · 21.10.2026",
+      "vo": "Yargıtay Hukuk Genel Kurulu, boşanma davasında eşin barışma önerisinin kusurun affedildiği anlamına gelmediğine karar verdi. Af için ortak hayatın yeniden kurulması gerekiyor. Karar, yirmi bir Ekim'de alındı."
+    },
+    {
+      "role": "body",
+      "heading": "Kısıtlamada *sağlık kurulu* raporu şartı Anayasa'ya uygun",
+      "art": "belge",
+      "body": [
+        "Karar oybirliğiyle alındı; itiraz reddedildi."
+      ],
+      "cite": "AYM E.2025/7 K.2026/196 · RG 02.12.2026",
+      "vo": "Anayasa Mahkemesi, akıl hastalığı veya akıl zayıflığı sebebiyle kısıtlamaya ancak resmî sağlık kurulu raporu üzerine karar verilmesini öngören kuralı Anayasa'ya aykırı bulmadı. Karar oybirliğiyle alındı."
+    },
+    {
+      "role": "body",
+      "heading": "İstinafta *kesinlik sınırı* şekilciliği hak ihlali sayıldı",
+      "art": "tokmak",
+      "body": [
+        "İki icra takibine karşı açılan tek davada istinaf reddedilmişti."
+      ],
+      "cite": "AYM BB 2021/56404 · RG 03.12.2026",
+      "vo": "Anayasa Mahkemesi, iki icra takibinin iptali için açılan tek davada, istinaf talebinin takiplerden biri yönünden kesinlik sınırının altında kaldığı gerekçesiyle reddedilmesini, mahkemeye erişim hakkının ihlali saydı."
+    },
+    {
+      "role": "closing",
+      "headline": "Günün hukuku, resmî kaynaktan",
+      "cta": "Takipte kalın.",
+      "source": "Kaynak: Resmî Gazete",
+      "art": "terazi",
+      "vo": "Hepsi resmî kaynaklardan derlendi. Takipte kalın."
+    }
+  ]
+}
