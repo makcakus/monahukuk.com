@@ -1,0 +1,66 @@
+{
+  "topic": "Günün hukuku: 3 doğrulanmış gelişme (Danıştay kanun yararına bozma kamu kirası, AYM işçilik alacağı ıslah zamanaşımı, AYM HMK m. 221/3)",
+  "slug": "2026-12-09-gunun-hukuku",
+  "silent": false,
+  "fast": true,
+  "sources": [
+    {
+      "label": "Danıştay 4. Daire E.2026/1385 K.2026/3935, 23.09.2026 (kanun yararına bozma; 2886 sayılı Kanun kapsamında kiralanan taşınmazın tahliyesi; oybirliği), RG 09.12.2026 S. 33455",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261209.pdf"
+    },
+    {
+      "label": "AYM İkinci Bölüm BB 2022/60880, 06.10.2026 (işçilik alacağında ıslahla artırılan kısmın zamanaşımı nedeniyle reddi; mahkemeye erişim hakkı ihlali; oybirliği)",
+      "url": "https://normkararlarbilgibankasi.anayasa.gov.tr/kbb/?id=ccc0e89f-f483-48e8-9ab6-7a830b97e782"
+    },
+    {
+      "label": "AYM E.2026/47 K.2026/195, 08.09.2026 (HMK m. 221/3 ikinci cümle; itirazın reddi; oybirliği), RG 01.12.2026 S. 33447",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201.pdf"
+    }
+  ],
+  "scenes": [
+    {
+      "role": "cover",
+      "headline": "Hukukta *3 önemli gelişme*",
+      "art": "adliye",
+      "vo": "Hukukta üç önemli gelişme."
+    },
+    {
+      "role": "body",
+      "heading": "Kamu konutunda *kira süresi* bitince tahliye",
+      "art": "ev",
+      "body": [
+        "Danıştay: 2886 sayılı Kanun'a tabi kiralarda Borçlar Kanunu uygulanmaz."
+      ],
+      "cite": "Danıştay 4. D. E.2026/1385 · RG 09.12.2026",
+      "vo": "Danıştay Dördüncü Daire, Devlet İhale Kanunu'na göre kiralanan kamu taşınmazlarında Türk Borçlar Kanunu'nun uygulanamayacağına karar verdi. Süresi biten kiracı, mülki amirce tahliye ettirilebilecek."
+    },
+    {
+      "role": "body",
+      "heading": "Islahla artırılan *işçilik alacağında* zamanaşımı hak ihlali sayıldı",
+      "art": "canta",
+      "body": [
+        "Alacak miktarı bilirkişi raporlarıyla belirlenmişti."
+      ],
+      "cite": "AYM BB 2022/60880 · 06.10.2026",
+      "vo": "Anayasa Mahkemesi, miktarı bilirkişi raporlarıyla belirlenen bir işçilik alacağı davasında, ıslahla artırılan kısmın zamanaşımı gerekçesiyle reddedilmesini mahkemeye erişim hakkının ihlali saydı."
+    },
+    {
+      "role": "body",
+      "heading": "Belgeyi vermeyen üçüncü kişiye *tanıklık* hükümleri uygulanır",
+      "art": "belge",
+      "body": [
+        "AYM kuralı Anayasa'ya aykırı bulmadı; 1 Aralık'ta yayımlandı."
+      ],
+      "cite": "AYM E.2026/47 K.2026/195 · RG 01.12.2026",
+      "vo": "Bir Aralık'ta Resmî Gazete'de yayımlanan kararla Anayasa Mahkemesi, belgeyi ibraz etmesi istenen üçüncü kişiler hakkında tanıklık hükümlerinin uygulanmasını öngören kuralı Anayasa'ya aykırı bulmadı."
+    },
+    {
+      "role": "closing",
+      "headline": "Günün hukuku, resmî kaynaktan",
+      "cta": "Takipte kalın.",
+      "source": "Kaynak: Resmî Gazete",
+      "art": "terazi",
+      "vo": "Hepsi resmî kaynaklardan derlendi. Takipte kalın."
+    }
+  ]
+}
