@@ -136,6 +136,21 @@
       "kaynak": "aym:anayasa:ca558096-ecde-4997-ae65-2ee06318b0cb",
       "durum": "kullanildi",
       "kullanildi": "2026-12-09-gunun-hukuku"
+    },
+    {
+      "id": "2026-12-10-stopaj-vergi-kesintisi-ulkeler-12107",
+      "kaynak_tarihi": "2026-12-10",
+      "eklendi": "2026-12-10",
+      "kademe": "sinirda",
+      "baslik": "Bazı ülkelerde yerleşik kişilere yapılan ödemelerde %30 vergi kesintisi (CB Kararı 12107)",
+      "olgular": [
+        "193 sayılı GVK m. 94/2 ve 5520 sayılı KVK m. 30/7 kapsamında listedeki ülkelerde yerleşik olanlara yapılan ödemelerde kesinti oranı: emsaline uygun fiyatlı mal alımı %0, emsaline uygun iştirak hissesi alımı %0, diğer ödemeler %30 (m. 2/1).",
+        "Yurtdışı finans kuruluşlarından temin edilen borçlanmaların anapara, faiz ve kâr payı ödemeleri ile sigorta ve reasürans ödemelerinden bu Karar uyarınca kesinti yapılmaz (m. 2/2).",
+        "Karar yayımını izleyen ayın başında yürürlüğe girer (m. 3); RG 10.12.2026. PDF çıktısında listede Bahamalar ve Curaçao görünüyor."
+      ],
+      "cite": "CB Kararı 12107 · RG 10.12.2026",
+      "kaynak": "resmi_gazete:20261210/3.pdf",
+      "durum": "bekliyor"
     }
   ]
 }

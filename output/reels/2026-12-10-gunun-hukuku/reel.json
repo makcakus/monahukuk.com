@@ -1,0 +1,94 @@
+{
+  "topic": "Günün hukuku: 5 doğrulanmış gelişme (7599 sayılı Kanun GSS primi, TTK idari para cezaları 2027, şarj istasyonu ruhsat değişikliği, AYM emekli aylığı iadesi, tarım sigortası 2027)",
+  "slug": "2026-12-10-gunun-hukuku",
+  "silent": false,
+  "fast": true,
+  "sources": [
+    {
+      "label": "7599 sayılı Kanun m. 10 (5510 sayılı Kanun geçici m. 114), RG 10.12.2026 S. 33456",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210.pdf"
+    },
+    {
+      "label": "6102 sayılı TTK'ya göre 2027 yılında uygulanacak idari para cezalarına ilişkin Tebliğ, RG 10.12.2026 S. 33456",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210.pdf"
+    },
+    {
+      "label": "İşyeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmelikte Değişiklik (Karar 12111), RG 10.12.2026 S. 33456",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210.pdf"
+    },
+    {
+      "label": "AYM Birinci Bölüm BB 2021/57338, 04.11.2026 (yersiz ödenen yaşlılık aylıklarının iadesi; mülkiyet hakkı ihlal edilmedi; oybirliği)",
+      "url": "https://normkararlarbilgibankasi.anayasa.gov.tr/kbb/?id=d08dc852-2f44-4f3c-9521-71e3dc99da2e"
+    },
+    {
+      "label": "Tarım Sigortaları Havuzu 2027 Kararı (Karar 12109), RG 10.12.2026 S. 33456",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210.pdf"
+    }
+  ],
+  "scenes": [
+    {
+      "role": "cover",
+      "headline": "Hukukta *5 önemli gelişme*",
+      "art": "adliye",
+      "vo": "Hukukta beş önemli gelişme."
+    },
+    {
+      "role": "body",
+      "heading": "2017 öncesi *genel sağlık sigortası* borçları silindi",
+      "art": "kalkan",
+      "body": [
+        "Gecikme zammı ve cezası dahil tahsil edilmeyecek; ödenenler iade edilmeyecek."
+      ],
+      "cite": "7599 s. Kanun m. 10 · RG 10.12.2026",
+      "vo": "Yedi bin beş yüz doksan dokuz sayılı Kanun'la, bir Ocak iki bin on yedi öncesine ait ödenmemiş genel sağlık sigortası primlerinin tahsilinden vazgeçildi. Gecikme cezası ve zammı da silindi."
+    },
+    {
+      "role": "body",
+      "heading": "TTK idari para cezaları 2027'de *yüzde 27,83* artıyor",
+      "art": "para",
+      "body": [
+        "Yeniden değerleme oranıyla artırıldı; beş yüz altmış ikinci madde cezası 113.764 lira."
+      ],
+      "cite": "TTK Ceza Tebliği · RG 10.12.2026",
+      "vo": "Türk Ticaret Kanunu'ndaki idari para cezaları, iki bin yirmi yedi için yüzde yirmi yedi virgül seksen üç oranında artırıldı."
+    },
+    {
+      "role": "body",
+      "heading": "Ortak alandaki *şarj istasyonları* yalnız maliklere ve kiracılara hizmet verir",
+      "art": "araba",
+      "body": [
+        "Kamu kurumları ve müstakil yapıların ortak alanları da ruhsat kapsamına alındı."
+      ],
+      "cite": "İşyeri Ruhsat Yön. · RG 10.12.2026",
+      "vo": "Müstakil yapıların ortak alanlarındaki elektrikli araç şarj istasyonları yalnızca kat maliklerine ve kiracılara hizmet verebilecek."
+    },
+    {
+      "role": "body",
+      "heading": "Emekli aylığı alırken *kamuda çalışana* iade ihlal sayılmadı",
+      "art": "terazi",
+      "body": [
+        "AYM: Faizsiz istenen yersiz yaşlılık aylığı ödemesi ölçüsüz külfet değil."
+      ],
+      "cite": "AYM BB 2021/57338 · 04.11.2026",
+      "vo": "Anayasa Mahkemesi, emekli aylığı alırken kamu iş yerinde çalışan birinden yersiz aylıkların faizsiz istenmesini mülkiyet hakkının ihlali saymadı."
+    },
+    {
+      "role": "body",
+      "heading": "Tarım sigortasına *2027'de* yüzde 50 prim desteği",
+      "art": "belge",
+      "body": [
+        "Don, köy bazlı verim ve temel paket sigortasında destek yüzde 70."
+      ],
+      "cite": "CB Kararı 12109 · RG 10.12.2026",
+      "vo": "Tarım sigortası primlerinin iki bin yirmi yedide genel olarak yüzde ellisi devletçe karşılanacak. Don, köy bazlı verim ve temel pakette destek yüzde yetmiş."
+    },
+    {
+      "role": "closing",
+      "headline": "Günün hukuku, resmî kaynaktan",
+      "cta": "Takipte kalın.",
+      "source": "Kaynak: Resmî Gazete",
+      "art": "terazi",
+      "vo": "Hepsi resmî kaynaklardan derlendi. Takipte kalın."
+    }
+  ]
+}
