@@ -54,10 +54,10 @@
     },
     {
       "role": "body",
-      "heading": "Ortak alandaki *şarj istasyonları* yalnız maliklere ve kiracılara hizmet verir",
+      "heading": "Ortak alandaki *şarj istasyonu* yalnız maliklere açık",
       "art": "araba",
       "body": [
-        "Kamu kurumları ve müstakil yapıların ortak alanları da ruhsat kapsamına alındı."
+        "Kiracılar da kullanabilecek; kamu kurumları ve müstakil yapılar ruhsat kapsamında."
       ],
       "cite": "İşyeri Ruhsat Yön. · RG 10.12.2026",
       "vo": "Müstakil yapıların ortak alanlarındaki elektrikli araç şarj istasyonları yalnızca kat maliklerine ve kiracılara hizmet verebilecek."
