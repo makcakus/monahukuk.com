@@ -1,0 +1,80 @@
+{
+  "topic": "Günün hukuku: 5 doğrulanmış gelişme (motorlu araç sigortası hasar yönetmeliği x2, tescil plakası, Rekabet cezası alt sınırı, stopaj kararı birikimden)",
+  "slug": "2026-12-11-gunun-hukuku",
+  "silent": false,
+  "fast": true,
+  "sources": [
+    {
+      "label": "Motorlu Araç Sigortalarında Hasar ve Tazminat İşlemlerine İlişkin Yönetmelik (SEDDK), RG 11.12.2026 S. 33457",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211.pdf"
+    },
+    {
+      "label": "Araçların Satış, Devir ve Tescil Hizmetlerinin Yürütülmesi Hakkında Yönetmelikte Değişiklik (plakalar), RG 11.12.2026 S. 33457",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211.pdf"
+    },
+    {
+      "label": "Rekabet Kurumu Tebliği No: 2027/1 (4054 sayılı Kanun m. 16/1 idari para cezası alt sınırı), RG 11.12.2026 S. 33457",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211.pdf"
+    },
+    {
+      "label": "Cumhurbaşkanı Kararı 12107 (GVK m. 94/2, KVK m. 30/7 vergi kesintisi), RG 10.12.2026 S. 33456",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210.pdf"
+    }
+  ],
+  "scenes": [
+    {
+      "role": "cover",
+      "headline": "Hukukta *5 önemli gelişme*",
+      "art": "adliye",
+      "vo": "Hukukta beş önemli gelişme."
+    },
+    {
+      "role": "body",
+      "heading": "Sigorta şirketi hasarda *belgeleri* topluca isteyecek",
+      "art": "araba",
+      "body": ["Belge taleplerini zamana yayıp ödemeyi geciktirmek iyiniyet kurallarına aykırı sayılacak."],
+      "cite": "SEDDK Hasar Yön. m. 10 · RG 11.12.2026",
+      "vo": "Motorlu araç sigortalarında hasar yönetmeliği yayımlandı. Şirket, belgeleri topluca isteyecek; belge taleplerini zamana yayarak ödemeyi geciktirmek iyiniyet kurallarına aykırı sayılacak."
+    },
+    {
+      "role": "body",
+      "heading": "Tam hasarlı araçta tazminat *satışa* bağlanamaz",
+      "art": "belge",
+      "body": ["Hak sahibi satışa zorlanamaz; nakit tazminat KDV dahil ödenir."],
+      "cite": "SEDDK Hasar Yön. m. 20 · RG 11.12.2026",
+      "vo": "Tam veya ağır hasarlı aracın satılması, tazminat ödemesinin şartı olamayacak. Nakit tazminat, KDV dahil tutar üzerinden ödenecek."
+    },
+    {
+      "role": "body",
+      "heading": "Tescil plakasına *karekod* ve seri numarası geliyor",
+      "art": "kilit",
+      "body": ["Eski basımlı plakalar yeniden basım gerekmedikçe geçerli; yürürlük 1 Ocak 2027."],
+      "cite": "Tescil Hizmetleri Yön. · RG 11.12.2026",
+      "vo": "Tescil plakalarının güvenlik özellikleri yeniden düzenlendi. Plakalarda karekod ve on iki haneli seri numarası yer alacak. Eski plakalar, yeniden basım gerekmedikçe geçerli kalacak."
+    },
+    {
+      "role": "body",
+      "heading": "Rekabet cezasının *alt sınırı* 386.666 lira oldu",
+      "art": "para",
+      "body": ["2027 için yüzde 27,83 yeniden değerleme oranı esas alındı."],
+      "cite": "Rekabet Tebliği 2027/1 · RG 11.12.2026",
+      "vo": "Rekabet Kurumu, idari para cezasının alt sınırını iki bin yirmi yedi için üç yüz seksen altı bin altı yüz altmış altı lira kırk kuruş olarak belirledi."
+    },
+    {
+      "role": "body",
+      "heading": "Listedeki ülkelere ödemelerde *yüzde 30* kesinti",
+      "art": "tokmak",
+      "body": ["10 Aralık'ta yayımlanan Karar'da mal ve iştirak hissesi alımında oran yüzde 0."],
+      "cite": "CB Kararı 12107 · RG 10.12.2026",
+      "vo": "On Aralık'ta yayımlanan Cumhurbaşkanı Kararı'yla, listedeki ülkelerde yerleşik kişilere yapılan ödemelerde vergi kesintisi yüzde otuz oldu. Mal ve iştirak hissesi alımlarında oran yüzde sıfır."
+    },
+    {
+      "role": "closing",
+      "headline": "Günün hukuku, resmî kaynaktan",
+      "cta": "Takipte kalın.",
+      "source": "Kaynak: Resmî Gazete",
+      "art": "terazi",
+      "vo": "Hepsi resmî kaynaklardan derlendi. Takipte kalın."
+    }
+  ]
+}
