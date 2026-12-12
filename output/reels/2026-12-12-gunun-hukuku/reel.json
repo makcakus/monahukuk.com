@@ -1,0 +1,72 @@
+{
+  "topic": "Günün hukuku: 4 doğrulanmış gelişme (Danıştay kanun yararına bozma limited şirket ortağı takibi, CB Genelgesi 2026/15, AYM teminat nemalandırma, karayolu altyapı güvenliği yönetmeliği birikimden)",
+  "slug": "2026-12-12-gunun-hukuku",
+  "silent": false,
+  "fast": true,
+  "sources": [
+    {
+      "label": "Danıştay 7. Daire E.2026/2648 K.2026/3181, 30.09.2026 (kanun yararına bozma; 6183 sayılı Kanun m. 35; oybirliği), RG 12.12.2026 S. 33458",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212.pdf"
+    },
+    {
+      "label": "Eğitim Süreçlerinin Güvenliği ile İlgili 2026/15 Sayılı Cumhurbaşkanlığı Genelgesi, RG 12.12.2026 S. 33458",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212.pdf"
+    },
+    {
+      "label": "AYM Birinci Bölüm BB 2022/97356, 04.11.2026 (icranın geri bırakılması teminatının nemalandırılmaması; mülkiyet hakkı ihlali; oybirliği)",
+      "url": "https://normkararlarbilgibankasi.anayasa.gov.tr/kbb/?id=ca9cc664-dfeb-4a22-8795-92d7cd5e181e"
+    },
+    {
+      "label": "Karayolu Altyapı Güvenlik Yönetimi Hakkında Yönetmelik (KGM), RG 11.12.2026 S. 33457",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211.pdf"
+    }
+  ],
+  "scenes": [
+    {
+      "role": "cover",
+      "headline": "Hukukta *4 önemli gelişme*",
+      "art": "adliye",
+      "vo": "Hukukta dört önemli gelişme."
+    },
+    {
+      "role": "body",
+      "heading": "Limited şirket ortağı için önce *şirkete* usulüne uygun takip",
+      "art": "terazi",
+      "body": ["Danıştay: Şirket borcu usulüne uygun kesinleşmeden ortağa gidilemez; kanun yararına bozma."],
+      "cite": "Danıştay 7. D. E.2026/2648 · RG 12.12.2026",
+      "vo": "Danıştay Yedinci Daire, limited şirket ortağının amme borcundan takip edilebilmesi için önce borcun şirket adına usulüne uygun kesinleşmesi ve tüm takip yollarının tüketilmesi gerektiğini belirtti. Karar, kanun yararına bozma olarak yayımlandı."
+    },
+    {
+      "role": "body",
+      "heading": "Yaş sınırına uymayan *sosyal ağlara* yaptırım uygulanacak",
+      "art": "telefon",
+      "body": ["Genelge: On beş yaşını doldurmamış çocuklara sosyal ağ hizmeti sunulmaması kuralı takip edilecek."],
+      "cite": "CB Genelgesi 2026/15 · RG 12.12.2026",
+      "vo": "Eğitim süreçlerinin güvenliğine ilişkin Cumhurbaşkanlığı Genelgesi yayımlandı. Genelgeye göre on beş yaşını doldurmamış çocuklara sosyal ağ hizmeti sunulmaması kuralına uymayan sağlayıcılara gecikmeksizin yaptırım uygulanacak."
+    },
+    {
+      "role": "body",
+      "heading": "İcranın geri bırakılması *teminatı* nemalandırılmalı",
+      "art": "para",
+      "body": ["AYM: Teminatın vadeli hesaba yatırılmaması mülkiyet hakkının ihlali sayıldı."],
+      "cite": "AYM BB 2022/97356 · 04.11.2026",
+      "vo": "Anayasa Mahkemesi, icranın geri bırakılması için yatırılan teminat paranın icra dairesince nemalandırılmamasını mülkiyet hakkının ihlali saydı. Karar oybirliğiyle alındı."
+    },
+    {
+      "role": "body",
+      "heading": "Karayolu *altyapı güvenliği* yönetmeliği yenilendi",
+      "art": "araba",
+      "body": ["11 Aralık'ta yayımlandı; ilk ağ güvenlik değerlendirmesi en geç 2029'da."],
+      "cite": "KGM Altyapı Güvenlik Yön. · RG 11.12.2026",
+      "vo": "On bir Aralık'ta yayımlanan Karayolu Altyapı Güvenlik Yönetimi Yönetmeliği, yeni yol projelerinde güvenlik denetimi öngörüyor. Karayolu ağının ilk güvenlik değerlendirmesi en geç iki bin yirmi dokuza kadar yapılacak."
+    },
+    {
+      "role": "closing",
+      "headline": "Günün hukuku, resmî kaynaktan",
+      "cta": "Takipte kalın.",
+      "source": "Kaynak: Resmî Gazete",
+      "art": "terazi",
+      "vo": "Hepsi resmî kaynaklardan derlendi. Takipte kalın."
+    }
+  ]
+}
