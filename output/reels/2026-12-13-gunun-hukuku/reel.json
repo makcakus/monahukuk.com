@@ -1,0 +1,36 @@
+{
+  "topic": "Günün hukuku: biranın ÖTV asgari maktu vergi tutarı yeniden belirlendi (CB Kararı 12129, RG 13.12.2026)",
+  "slug": "2026-12-13-gunun-hukuku",
+  "silent": false,
+  "fast": true,
+  "sources": [
+    {
+      "label": "4760 sayılı ÖTV Kanununa ekli (III) sayılı listenin (A) cetvelindeki bazı mallara uygulanacak asgari maktu vergi tutarının yeniden belirlenmesi hakkında Karar (Karar Sayısı: 12129), RG 13.12.2026 S. 33459",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261213.pdf"
+    }
+  ],
+  "scenes": [
+    {
+      "role": "cover",
+      "headline": "Hukukta *önemli bir gelişme*",
+      "art": "adliye",
+      "vo": "Hukukta önemli bir gelişme."
+    },
+    {
+      "role": "body",
+      "heading": "Biranın *asgari maktu* ÖTV tutarı yeniden belirlendi",
+      "art": "para",
+      "body": ["Malttan üretilen biralarda oran yüzde 63; asgari maktu tutar 17,8270 lira."],
+      "cite": "CB Kararı 12129 · RG 13.12.2026",
+      "vo": "Malttan üretilen biraların özel tüketim vergisinde asgari maktu vergi tutarı, on yedi virgül sekiz bin iki yüz yetmiş lira olarak yeniden belirlendi. Vergi oranı yüzde altmış üç. Karar yayımı tarihinde yürürlüğe girdi."
+    },
+    {
+      "role": "closing",
+      "headline": "Günün hukuku, resmî kaynaktan",
+      "cta": "Takipte kalın.",
+      "source": "Kaynak: Resmî Gazete",
+      "art": "terazi",
+      "vo": "Hepsi resmî kaynaklardan derlendi. Takipte kalın."
+    }
+  ]
+}
