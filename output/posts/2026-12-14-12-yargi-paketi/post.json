@@ -1,0 +1,258 @@
+{
+  "slug": "2026-12-14-12-yargi-paketi",
+  "handle": "@m.o.n.a.law",
+  "series": "7589 sayılı kanun",
+  "slides": [
+    {
+      "role": "cover",
+      "kicker": "Resmî Gazete 31.07.2026 · Sayı 33326",
+      "title": "12. Yargı Paketi'nde *neler değişti?*",
+      "sub": "Kamuoyunda 12. Yargı Paketi olarak anılan 7589 sayılı Kanun: 27 madde, 13 kanun. Hepsi Resmî Gazete metninden, madde madde.",
+      "next": "Kaydırın →",
+      "big": "7589",
+      "big2": "Sayılı Kanun"
+    },
+    {
+      "kicker": "Yürürlük · Madde 26",
+      "title": "Ne zaman *yürürlüğe girdi?*",
+      "points": [
+        "**16 Temmuz 2026:** TBMM'de kabul edildi.",
+        "**31 Temmuz 2026:** Resmî Gazete'de yayımlandı.",
+        "Çoğu madde **yayımı tarihinde** yürürlüğe girdi.",
+        "Madde 11, 12 ve 22: yayımından **üç ay sonra** (31 Ekim 2026)."
+      ],
+      "note": "Madde 3, 23 Temmuz 2026 tarihinden itibaren geçerli.",
+      "next": "Sırada: hangi kanunlar değişti?"
+    },
+    {
+      "role": "grid",
+      "kicker": "Kapsam",
+      "title": "*13 kanunda* değişiklik",
+      "chips": [
+        "İcra ve İflâs (2004)",
+        "Noterlik (1512)",
+        "Danıştay (2575)",
+        "İdare ve Vergi Mahkemeleri (2576)",
+        "İdari Yargılama Usulü (2577)",
+        "Adli Tıp (2659)",
+        "Hâkimler ve Savcılar (2802)",
+        "Kanuni ve Temerrüt Faizi (3095)",
+        "Medenî Kanun (4721)",
+        "Türk Ceza Kanunu (5237)",
+        "Ceza Muhakemesi (5271)",
+        "Borçlar Kanunu (6098)",
+        "HMK (6100)"
+      ],
+      "next": "Önce dava sürelerinden başlıyoruz →"
+    },
+    {
+      "kicker": "HMK m. 147 · 7589 m. 21",
+      "title": "Duruşmalar arası *en çok üç ay*",
+      "points": [
+        "Duruşmalar arasındaki süre **üç aydan uzun olamaz**.",
+        "Zorunlu hâllerde (bilirkişi incelemesinin uzaması, istinabe yoluyla işlem yapılması gibi) hâkim **gerekçesini belirterek** daha uzun süre belirleyebilir."
+      ],
+      "next": "Sırada: belirsiz alacak davası →"
+    },
+    {
+      "kicker": "HMK m. 107 ve 109 · 7589 m. 19, 20",
+      "title": "Belirsiz alacak davası *kaldırıldı*",
+      "blocks": [
+        {
+          "label": "Madde 107",
+          "text": "**Yürürlükten kaldırıldı.** Kaldırılmadan önce açılan davalar eski hükümle görülmeye devam eder."
+        },
+        {
+          "label": "Kısmi dava (madde 109)",
+          "text": "Alacağın sadece bir kısmı dava edilmişse talep, aynı davada **bir defaya mahsus** olarak tahkikatın sona ermesine kadar artırılabilir. Zamanaşımı, artırılan kısım için de dava tarihinden itibaren kesilmiş sayılır."
+        }
+      ],
+      "next": "Sırada: faiz →"
+    },
+    {
+      "kicker": "Kanuni faiz · 3095 m. 1 · 7589 m. 10",
+      "title": "Faizde esas: *reeskont oranının %80'i*",
+      "points": [
+        "TBK ve TTK'ya göre faiz ödenmesi gereken ve **miktarı sözleşmeyle belirlenmemiş** hâllerde faiz yıllık, Merkez Bankası'nın önceki yıl 31 Aralık günü kısa vadeli kredi işlemlerinde uyguladığı **reeskont oranının yüzde sekseni**dir.",
+        "30 Haziran'daki oran, önceki yıl 31 Aralık'taki orandan **5 puan veya daha çok** farklıysa, yılın ikinci yarısında bu oranın yüzde 80'i geçerli olur."
+      ],
+      "next": "Sırada: tazminatta faiz →"
+    },
+    {
+      "kicker": "TBK m. 55 · 7589 m. 18",
+      "title": "Tazminatta faiz *ne zaman başlar?*",
+      "sub": "İş göremezlik ve destekten yoksun kalma tazminatları için:",
+      "blocks": [
+        {
+          "label": "Kazancın bilindiği dönem",
+          "text": "Kanuni faiz **olayın meydana geldiği tarihten** işler."
+        },
+        {
+          "label": "Kazancın bilinemediği dönem",
+          "text": "Kanuni faiz **karar tarihinden** işler."
+        }
+      ],
+      "note": "Tahkikat başlayıncaya kadar ödenen bedel, tazminattan oransal mahsup edilir. Değişiklik, yürürlükten sonra meydana gelen olaylara uygulanır.",
+      "next": "Sırada: kanun yolları →"
+    },
+    {
+      "kicker": "HMK m. 166, 168, 362 · 7589 m. 23–25",
+      "title": "Kanun yolları *yeniden düzenlendi*",
+      "points": [
+        "**Birleştirme kararı:** Aynı yargı çevresindeki aynı düzey ve sıfattaki hukuk mahkemelerinde verilirse **sadece istinaf** yoluna başvurulabilir.",
+        "**Ayırma kararı:** İstinaf ve temyiz yoluna **ancak hükümle birlikte** gidilebilir.",
+        "**Bölge adliye mahkemesinin yeniden verdiği esas karar:** Parasal sınırın üzerindeyse **temyiz** edilebilir."
+      ],
+      "next": "Sırada: ceza yargılaması →"
+    },
+    {
+      "kicker": "CMK m. 231 · HAGB · 7589 m. 15",
+      "title": "HAGB'de *şartlar* yeniden yazıldı",
+      "points": [
+        "Hükmolunan ceza **iki yıl veya daha az** hapis ya da adli para cezası olmalı.",
+        "Sanık **daha önce kasıtlı bir suçtan mahkûm olmamış** olmalı.",
+        "Mahkeme, **yeniden suç işlemeyeceği** kanaatine varmalı.",
+        "Mağdurun veya kamunun zararı **tamamen giderilmeli**; derhâl ödenemiyorsa **aylık taksitle** de giderilebilir."
+      ],
+      "note": "HAGB: hükmün açıklanmasının geri bırakılması.",
+      "next": "Sırada: denetim süresi →"
+    },
+    {
+      "kicker": "CMK m. 231 · HAGB · 7589 m. 15",
+      "title": "HAGB: *denetim süresi* ve sonuçlar",
+      "points": [
+        "Denetim süresi **beş yıl**; bu sürede dava zamanaşımı durur.",
+        "Bir yılı aşmamak üzere **denetimli serbestlik tedbirleri** (eğitim, gözetim altında çalışma, belli yerlere gitme yasağı) uygulanabilir.",
+        "Kasten yeni suç işlenmez, yükümlülüklere uyulursa **dava düşer**.",
+        "**İşkence ve eziyet** suçlarında HAGB uygulanmaz."
+      ],
+      "note": "HAGB kararına karşı istinaf yoluna başvurulabilir.",
+      "next": "Sırada: hesap kullandırma →"
+    },
+    {
+      "kicker": "TCK m. 158/4 · 7589 m. 13",
+      "title": "Hesap kullandırmada *ceza yarıya iniyor*",
+      "points": [
+        "**Konu:** TCK 157 ve 158'deki dolandırıcılık suçlarına iştirak.",
+        "**Şart:** Haksız menfaat sağlamak amacıyla ödeme aracını ya da banka, ödeme kuruluşu, aracı kurum veya kripto varlık hesabının kullanılmasını sağlayan bilgi veya araçları **başkasına vermek fiiliyle sınırlı** iştirak.",
+        "**Sonuç:** Verilecek ceza **yarı oranında indirilir**."
+      ],
+      "next": "Peki devam eden dosyalar? →"
+    },
+    {
+      "kicker": "Geçici madde 1/6, 1/7",
+      "title": "Devam eden dosyalar *ne olacak?*",
+      "blocks": [
+        {
+          "label": "Kanun yolu incelemesindeki dosyalar",
+          "text": "158/4'ün uygulanacağı sanıkların bölge adliye mahkemesindeki dosyaları hakkında **bozma kararı** verilir ve dosya ilk derece mahkemesine gönderilir."
+        },
+        {
+          "label": "İnfaz aşamasındaki hükümlüler",
+          "text": "Mağdurun zararını mahkemece yapılacak ihtardan itibaren **altı ay içinde** aynen iade veya tazminle tamamen gideren, TCK 168/2'deki **etkin pişmanlık** hükümlerinden yararlanabilir. Bu sürede infaz ertelenemez veya durdurulamaz."
+        }
+      ],
+      "next": "Sırada: genetik inceleme kayıtları →"
+    },
+    {
+      "kicker": "CMK m. 80 · 7589 m. 14",
+      "title": "Genetik inceleme kayıtları *ne kadar saklanacak?*",
+      "points": [
+        "Sonuçlar **kimlik bilgilerinden arındırılmış** şekilde mahsus bir sisteme kaydedilir.",
+        "Kovuşturmaya yer olmadığı, beraat veya ceza verilmesine yer olmadığı kararlarında kayıtlar **derhâl**; diğer hâllerde karar kesinleşmesinden **20 yıl** sonra yok edilir.",
+        "Kişi, saklama amacı ortadan kalkarsa veya haklı sebep varsa **silinmesini talep edebilir**."
+      ],
+      "note": "Esaslar Adalet ve İçişleri Bakanlıklarının ortak yönetmeliğiyle belirlenecek.",
+      "next": "Sırada: Yargıtay'a itiraz →"
+    },
+    {
+      "kicker": "CMK m. 308 ve 247 · 7589 m. 16, 17",
+      "title": "Yargıtay'a itiraz ve *kaçak sanık*",
+      "blocks": [
+        {
+          "label": "Madde 308: Ceza Genel Kurulu'na itiraz",
+          "text": "Yargıtay Cumhuriyet Başsavcısı, ceza dairelerinin kararlarına karşı (yargı yeri belirlenmesi ve görevsizlik kararları hariç) dosya kendisine teslim edildiğinden itibaren **üç ay içinde** itiraz edebilir. Sanık lehine itirazda süre aranmaz."
+        },
+        {
+          "label": "Madde 247: Kaçak sanık",
+          "text": "Kovuşturma yapılabilir; ancak sorgusu yapılmamışsa **mahkûmiyet ve ceza verilmesine yer olmadığı kararı verilemez**."
+        }
+      ],
+      "next": "Sırada: idari yargı →"
+    },
+    {
+      "kicker": "2576 m. 7 · 2577 m. 45–46 · 7589 m. 4–6",
+      "title": "İdari yargıda *tek hâkim sınırı* 486 bin TL",
+      "blocks": [
+        {
+          "label": "Tek hâkimle görülen davalar",
+          "text": "Konusu **486.000 TL'yi aşmayan** iptal ve tam yargı davaları tek hâkimce çözülür (25.000 TL ibaresi değiştirildi). Yürürlükten sonra açılan davalara uygulanır."
+        },
+        {
+          "label": "Danıştay temyizi",
+          "text": "Bölge idare mahkemesi, ilk derece kararını kaldırıp yeniden karar verirse **30 gün içinde Danıştay'a temyiz** edilebilir (sayılan istisnalar hariç)."
+        }
+      ],
+      "next": "Sırada: miras ve icra →"
+    },
+    {
+      "kicker": "İİK m. 114 · 7589 m. 1",
+      "title": "Miras kalan taşınmazda *önce mirasçılar*",
+      "points": [
+        "Taşınmaz **tüm maliklerce miras yoluyla edinilmişse** ve mirasçılar dışında maliki yoksa, ortaklığın satışla giderilmesinde **birinci artırma sadece malik mirasçılar arasında** yapılır.",
+        "Bu usul **bir defaya mahsus** uygulanır.",
+        "Teklif birinci artırmada muhammen kıymetin **yüzde yüzünü**, ikinci artırmada yüzde 50'si ile rüçhanlı alacaklar toplamından fazla olanı geçmeli."
+      ],
+      "note": "Yürürlükten önce ilanı yapılmış artırmalara uygulanmaz (Geçici m. 1/1).",
+      "next": "Sırada: ihaleyi bozanlara yaptırım →"
+    },
+    {
+      "kicker": "İİK m. 114 · 7589 m. 1",
+      "title": "İhale bedelini yatırmayana *%5 idari para cezası*",
+      "sub": "Elektronik satış portalındaki ilanda şu esaslar yer alır:",
+      "points": [
+        "En yüksek teklifi verip süresinde bedeli yatırmayana, teklif ettiği bedelin **yüzde beşi** idari para cezası verilir.",
+        "Alınan **teminat iade edilmez**; önce satış masraflarına mahsup edilir.",
+        "Ortaklık satışında teminat, masraflar düşüldükten sonra **paydaşlara payları oranında** ödenir."
+      ],
+      "next": "Sırada: noter, adli tıp, e-satış →"
+    },
+    {
+      "kicker": "Diğer değişiklikler",
+      "title": "Noter, adli tıp ve *elektronik satış*",
+      "points": [
+        "**Noter (1512 m. 55):** Evrakın onaylı örneği mahkeme ve savcılıklara **elektronik ortamda** gönderilir; yevmiye numarası verilmez, harç ve ücret alınmaz (posta ve yol masrafı hariç).",
+        "**Adli tıp (2659 m. 26):** İhtisas kurulu başkan ve üyeleri ile grup ve daire başkanlarının görev süresi **dört yıl**.",
+        "**TMK m. 440, 444:** Satış, Ulusal Yargı Ağı Bilişim Sistemine entegre **elektronik satış portalında** yapılır (yürürlük: 31 Ekim 2026)."
+      ],
+      "next": "Son olarak: hâkim ve savcılar →"
+    },
+    {
+      "kicker": "HSK Kanunu m. 10 ve 63 · 7589 m. 8, 9",
+      "title": "Hâkim ve savcılar için *iki yeni düzenleme*",
+      "blocks": [
+        {
+          "label": "Uyarma cezası (m. 63)",
+          "text": "Mesleğin gerektirdiği hukuki bilgiyle çözümlenmesi mümkün olan konularda **bilirkişiye başvurmak**, uyarma cezası hâllerine eklendi."
+        },
+        {
+          "label": "Yardımcılık sınavı (m. 10)",
+          "text": "Yazılı sınav **yüz tam puan** üzerinden; sözlü sınav dört ölçütün her biri **25 puan** üzerinden değerlendirilir."
+        }
+      ],
+      "next": "Kaynak ve notlar →"
+    },
+    {
+      "role": "closing",
+      "kicker": "Kaynak",
+      "title": "Metinden *teyitli*",
+      "points": [
+        "**7589 sayılı Kanun**, Resmî Gazete 31.07.2026, sayı 33326.",
+        "Madde atıfları kanun metnindeki numaralara göredir.",
+        "13. Yargı Paketi teklifi Meclis'e geldiğinde aynı formatta, metinden teyitle paylaşılacak."
+      ],
+      "note": "Bu paylaşım bilgilendirme amaçlıdır, hukuki danışmanlık değildir. Kendi durumunuz için bir avukata danışın.",
+      "next": "Kaydedin · paylaşın"
+    }
+  ]
+}
