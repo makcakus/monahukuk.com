@@ -1,0 +1,68 @@
+{
+  "topic": "Günün hukuku: 4 doğrulanmış gelişme (zorunlu trafik sigortası tarife yönetmeliği 2 kart, Adlî ve Önleme Aramaları Yönetmeliği, Danıştay 4. Daire ecrimisil kanun yararına bozma)",
+  "slug": "2026-12-15-gunun-hukuku",
+  "silent": false,
+  "fast": true,
+  "sources": [
+    {
+      "label": "Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortasında Tarife Uygulama Esasları Hakkında Yönetmelikte Değişiklik (SEDDK), RG 15.12.2026 S. 33461",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261215.pdf"
+    },
+    {
+      "label": "Adlî ve Önleme Aramaları Yönetmeliğinde Değişiklik (Adalet ve İçişleri Bakanlıkları), RG 15.12.2026 S. 33461",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261215.pdf"
+    },
+    {
+      "label": "Danıştay 4. Daire E.2026/1500 K.2026/3933, 23.09.2026 (kanun yararına bozma; oybirliği), RG 15.12.2026 S. 33461",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261215.pdf"
+    }
+  ],
+  "scenes": [
+    {
+      "role": "cover",
+      "headline": "Hukukta *4 önemli gelişme*",
+      "art": "adliye",
+      "vo": "Hukukta dört önemli gelişme."
+    },
+    {
+      "role": "body",
+      "heading": "Sürücü takip sistemi olan araca *%20'ye kadar* ek indirim",
+      "art": "araba",
+      "body": ["Zorunlu trafik sigortası tarife yönetmeliğine eklenen fıkra yayımı tarihinde yürürlüğe girdi."],
+      "cite": "Trafik Sigortası Yön. · RG 15.12.2026",
+      "vo": "Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumu, zorunlu trafik sigortası tarifesine yeni bir fıkra ekledi. Sürücü takip ve analiz sistemi bulunan araçlara yüzde yirmiye kadar ek indirim uygulanabilecek."
+    },
+    {
+      "role": "body",
+      "heading": "Trafik sigortasında *sekizinci basamak* ve motorlu bisiklet",
+      "art": "kalkan",
+      "body": ["1 Ocak 2027'de başlıyor; 8. basamakta üç dönem kalana, ilk tazminatta prim artırımı yok."],
+      "cite": "Trafik Sigortası Yön. m.3 · RG 15.12.2026",
+      "vo": "Aynı yönetmeliğin bazı hükümleri bir Ocak iki bin yirmi yedide başlıyor. Üç sigorta süresince sekizinci basamakta kalan işletenlere, ilk maddi tazminat ödemesinden sonra prim artırımı uygulanmayacak. Motorlu bisikletlerde azami prim yüzde kırk indirimli olacak."
+    },
+    {
+      "role": "body",
+      "heading": "Bilgisayarda arama için *hâkim onayı* süresi",
+      "art": "kilit",
+      "body": ["Savcı kararı 24 saat içinde hâkim onayına sunulur; süre dolarsa kopyalar imha edilir."],
+      "cite": "Adlî Aramalar Yön. m.17 · RG 15.12.2026",
+      "vo": "Adlî ve Önleme Aramaları Yönetmeliği değişti. Bilgisayar araması kararını savcı verirse, bu karar yirmi dört saat içinde hâkim onayına sunulacak. Hâkim de en geç yirmi dört saatte karar verecek."
+    },
+    {
+      "role": "body",
+      "heading": "Binası kendisine ait olana *ecrimisil* yalnızca arsa için",
+      "art": "ev",
+      "body": ["Danıştay 4. Daire, ecrimisilin binayı da kapsayacak şekilde hesaplanmasını hukuka aykırı buldu."],
+      "cite": "Danıştay 4. D. E.2026/1500 · RG 15.12.2026",
+      "vo": "Danıştay Dördüncü Daire, binanın mülkiyeti kesinleşmiş kararla davacıya ait olduğundan ecrimisilin yalnızca arsa için istenebileceğini belirtti. Karar, kanun yararına bozma olarak yayımlandı."
+    },
+    {
+      "role": "closing",
+      "headline": "Günün hukuku, resmî kaynaktan",
+      "cta": "Takipte kalın.",
+      "source": "Kaynak: Resmî Gazete",
+      "art": "terazi",
+      "vo": "Hepsi resmî kaynaklardan derlendi. Takipte kalın."
+    }
+  ]
+}

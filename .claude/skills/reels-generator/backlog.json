@@ -169,6 +169,36 @@
       "kaynak": "resmi_gazete:20261211/11.htm",
       "durum": "kullanildi",
       "kullanildi": "2026-12-12-gunun-hukuku"
+    },
+    {
+      "id": "2026-12-15-hal-hakem-heyeti-parasal-sinir",
+      "kaynak_tarihi": "2026-12-15",
+      "eklendi": "2026-12-15",
+      "kademe": "sinirda",
+      "baslik": "Hal hakem heyeti başvuru sınırı 2027 için 1.422.886,56 TL oldu",
+      "olgular": [
+        "5957 sayılı Kanun m.10 parasal sınırları, 2026 yeniden değerleme oranı %27,83 oranında artırıldı (Tebliğ m.1).",
+        "2027 yılı için değeri 1.422.886,56 TL'nin altındaki uyuşmazlıklarda hal hakem heyetine başvuru zorunlu; heyet kararları ilam hükmündedir; bu tutar ve üstünde karar asliye ticaret mahkemesinde delil olarak ileri sürülebilir (m.3).",
+        "Tebliğ 1/1/2027'de yürürlüğe girer (m.4)."
+      ],
+      "cite": "5957 Sayılı Kanun Parasal Sınır Tebliği · RG 15.12.2026",
+      "kaynak": "resmi_gazete:20261215/7.htm",
+      "durum": "bekliyor"
+    },
+    {
+      "id": "2026-12-15-milli-emlak-yatirim-on-izin-427",
+      "kaynak_tarihi": "2026-12-15",
+      "eklendi": "2026-12-15",
+      "kademe": "sinirda",
+      "baslik": "Yatırım amaçlı Hazine taşınmazı satışında ön izin süresi toplam dört yıla çıkarıldı",
+      "olgular": [
+        "Ön izin süresi, yatırımcının kusuru dışında kamudan kaynaklanan sebeplerle her seferinde bir yıla kadar, en çok üç yıl uzatılabilir; verilen ve uzatılan süreler toplamı dört yılı geçemez (Tebliğ Sıra No: 427, m.4 ve m.9).",
+        "Geçici madde: dört yılı dolmamış mevcut ön izin süreleri de talep üzerine uzatılabilir (m.6).",
+        "Tebliğ yayımı tarihinde yürürlüğe girdi (m.10); RG 15.12.2026, S. 33461."
+      ],
+      "cite": "Milli Emlak Genel Tebliği Sıra No: 427 · RG 15.12.2026",
+      "kaynak": "resmi_gazete:20261215/6.htm",
+      "durum": "bekliyor"
     }
   ]
 }
