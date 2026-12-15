@@ -665,10 +665,6 @@ const nextConfig: NextConfig = {
       { source: "/articles/:slug*", destination: "/tr/articles/:slug*", permanent: true },
       { source: "/legal-news/:slug*", destination: "/tr/legal-news/:slug*", permanent: true },
 
-      // ── Günlük haber cron: silinmiş tarihli sayfalar → legal-news index ────
-      { source: "/:locale(tr|en|de|ru|ar|es|fr)/legal-news/2026-06-01-hukuki-haberler", destination: "/:locale/legal-news", permanent: false },
-      { source: "/:locale(tr|en|de|ru|ar|es|fr)/legal-news/2026-06-01-legal-news", destination: "/:locale/legal-news", permanent: false },
-
       // ── Legal-news: çapraz slug suffix düzeltme ────────────────────────────────
       // TR-olmayan locale'de hukuki-haberler suffix gelirse → locale legal-news index
       { source: "/:locale(en|de|ru|ar|es|fr)/legal-news/:date(\\d{4}-\\d{2}-\\d{2})-hukuki-haberler", destination: "/:locale/legal-news", permanent: true },
