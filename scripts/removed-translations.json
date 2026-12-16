@@ -1,0 +1,2727 @@
+{
+ "_aciklama": "2026-12-16: Search Console verisine göre 16 ayda en fazla 1 tıklama alan ve Google tarafından dizine alınmayan yabancı dil (de/ru/ar/es/fr) şerh serisi çevirileri kaldırıldı. Bu anahtarların listelenen dillerdeki eksikliği validate-translations tarafından hata sayılmaz. Sayfa istekleri resolveArticleFallback ile EN sürüme 308 yönlendirilir. Bir çeviri yeniden eklenirse anahtarı/dili buradan çıkarın.",
+ "keys": {
+  "abandonment-failure-to-assist-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "abortion-sterilization-offences-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "actual-carrier-liability-in-passenger-carriage-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "actual-carrier-liability-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "actual-carrier-notice-and-lien-rights-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "advertising-ban-party-information-and-dues-turkish-mediation": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "agency-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "aggravated-injury-by-result-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "amendment-articles-association-general-principle-procedure-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "annual-paid-leave-turkish-labour-law": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "annulment-nullity-effects-general-meeting-resolutions-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "appeal-to-court-of-cassation-turkish-criminal-procedure-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "appeal-turkish-criminal-procedure-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "application-to-mediator-and-legal-aid-turkish-law": [
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "armed-organization-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "arrest-and-custody-turkish-criminal-procedure-code": [
+   "es",
+   "fr",
+   "ru"
+  ],
+  "articles-of-association-amendment-quorums-minutes-effect-of-resolutions-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "audit-report-opinions-auditor-liability-group-special-audit-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "audit-scope-auditor-selection-qualifications-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "baggage-vehicle-loss-damage-liability-cap-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "bank-credit-card-abuse-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr"
+  ],
+  "bearer-instruments-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "berth-contract-loading-and-document-handover-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "bid-rigging-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "bigamy-child-status-alteration-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "bill-of-exchange-acceptance-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "bill-of-exchange-aval-guarantee-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "bill-of-exchange-conflict-of-laws-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "bill-of-exchange-counterparts-and-copies-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "bill-of-exchange-limitation-period-and-miscellaneous-provisions-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "bill-of-exchange-maturity-payment-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "bill-of-exchange-protest-recourse-origin-turkish-commercial-code": [
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "bill-of-exchange-recourse-scope-redraft-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "bill-of-lading-cargo-description-proof-and-reservation-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr"
+  ],
+  "bill-of-lading-freight-proof-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "bill-of-lading-legal-relationship-and-carrier-proof-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "bill-of-lading-multiple-holders-and-surrender-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "bill-of-lading-representation-of-goods-general-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "bills-of-exchange-capacity-and-form-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "bills-of-exchange-endorsement-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "bills-of-exchange-signatory-liability-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "blackmail-turkish-penal-code": [
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "board-meetings-financial-rights-prohibitions-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "board-non-delegable-duties-capital-loss-insolvency-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "board-of-directors-formation-removal-representation-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "breach-of-trust-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "bribery-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "capital-divided-partnership-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "capital-reduction-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "captains-cargo-disposal-binding-the-shipowner-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "captains-cargo-duties-and-disposal-power-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "captains-duties-regarding-seaworthiness-and-departure-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "captains-duty-of-care-and-liability-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "captains-statutory-agency-authority-and-credit-transactions-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "cargo-loss-after-voyage-commencement-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "cargo-loss-before-voyage-commencement-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "carriage-document-and-waybill-in-goods-carriage-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "carriage-period-and-mandatory-insurance-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "carrier-fault-presumptions-and-concurrent-causes-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "carrier-liability-and-exemption-grounds-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "carrier-liability-general-principles-and-exoneration-grounds-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "carrier-limitation-of-liability-rights-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "carrier-servants-defenses-and-liability-limits-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "carriers-lien-and-deceased-passengers-baggage-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "cases-without-termination-right-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "change-of-working-conditions-turkish-labour-law": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "cheque-conflict-of-laws-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "cheque-dishonor-recourse-rights-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "cheque-drawing-and-form-requirements-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr"
+  ],
+  "cheque-forgery-counterparts-limitation-applicable-provisions-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "cheque-payment-presentment-revocation-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "child-sexual-abuse-turkish-penal-code": [
+   "ar",
+   "de",
+   "fr",
+   "ru"
+  ],
+  "coercion-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "collective-redundancy-turkish-labour-law": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "collision-bodily-injury-and-pilot-fault-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "collision-duty-to-assist-reserved-provisions-and-prescription-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "collision-no-formality-and-no-presumption-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "collision-scope-and-no-fault-collision-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "commencement-of-mediation-and-effect-on-time-limits-turkish-law": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "commercial-books-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "commercial-limitation-period-and-interest-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "commercial-provisions-and-commercial-transactions-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "commercial-registry-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "common-provisions-capital-increase-subscription-preemptive-rights-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "common-provisions-on-liability-limits-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "communication-privacy-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "communication-surveillance-turkish-criminal-procedure-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "company-acquisition-of-own-shares-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "company-dissolution-causes-and-effects-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "compensation-for-protective-measures-turkish-criminal-procedure-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "confidentiality-principle-turkish-mediation-law": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "constitutional-order-crimes-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "content-of-bill-of-lading-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "contract-of-carriage-types-and-seaworthiness-obligation-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "conversion-of-legal-form-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "corporate-damage-release-limitation-jurisdiction-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "corporate-liability-cases-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "crimes-against-foreign-states-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "crimes-against-humanity-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "crimes-against-state-security-turkish-penal-code": [
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "criminal-liability-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "criminal-organization-turkish-penal-code": [
+   "ar",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "criminal-provisions-for-ships-and-regulations-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "crossed-cheque-account-payee-cheque-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "cumulative-application-of-liability-limits-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "currency-forgery-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "current-account-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "custody-prison-offences-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "damages-calculation-and-liability-limits-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "definition-and-types-of-employment-contract-turkish-labour-law": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "definition-types-and-issuance-of-bill-of-lading-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "definitions-of-mediation-and-mediator-turkish-law": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "delivery-to-legitimate-bill-of-lading-holder-general-principles-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "demerger-of-commercial-companies-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "discharge-berth-costs-time-and-demurrage-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "disclosure-of-official-secrets-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "dispositions-in-general-warehouses-forced-sale-and-limitation-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "dissolution-and-liquidation-of-shipping-partnership-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "disturbing-peace-of-persons-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "domestic-mistreatment-child-abduction-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "economic-commercial-offences-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "embezzlement-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "employee-employer-workplace-concepts-turkish-labour-law": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "employee-just-cause-termination-turkish-labour-law": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "employer-just-cause-termination-turkish-labour-law": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "end-of-liquidation-and-reversal-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "endangering-public-safety-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "endangering-traffic-safety-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "enforcement-of-international-settlement-agreements-singapore-convention": [
+   "ar",
+   "de",
+   "es",
+   "fr"
+  ],
+  "environmental-crimes-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "equal-treatment-principle-turkish-labour-law": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "evaluation-of-evidence-and-unlawful-evidence-turkish-criminal-procedure-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "eviction-landlord-need-turkey": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "evidence-tampering-harboring-offender-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "exclusive-basis-of-claims-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "exercise-of-termination-right-and-consequences-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "expedited-trial-turkish-criminal-procedure-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "extortion-by-public-official-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "extra-contractual-claims-against-carrier-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "failure-to-report-crime-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "false-accusation-turkish-penal-code": [
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "false-confession-fabrication-of-crime-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "false-expert-testimony-money-laundering-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "financial-statements-and-annual-report-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "forfeiture-of-right-to-limit-liability-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "forgery-official-document-turkish-penal-code": [
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "forgery-private-document-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "fraud-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr"
+  ],
+  "fraudulent-negligent-bankruptcy-turkish-penal-code": [
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "freight-amount-determination-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "freight-delivery-and-presumption-of-loss-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "freight-expenses-maturity-and-cargo-in-lieu-of-freight-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "freight-forwarder-liability-and-limitation-period-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "freight-forwarding-commission-contract-and-provisions-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "general-assembly-meeting-attendance-quorum-chairmanship-postponement-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "general-assembly-powers-meeting-types-and-call-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "general-average-adjustment-approval-and-writ-of-execution-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "general-average-adjustment-objection-and-hearing-procedure-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "general-average-adjustment-place-and-adjuster-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "general-average-adjustment-preparation-obligation-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "general-average-applicable-rules-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "general-average-definition-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "general-average-garame-share-debtors-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "general-average-prescription-period-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "general-average-security-and-exercise-of-lien-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "general-partnership-dissolution-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "general-partnership-formation-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "general-partnership-internal-relations-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "general-partnership-liquidation-general-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "general-partnership-liquidation-proceedings-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "general-partnership-third-party-relations-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "general-provisions-of-carriage-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "general-warehouses-warehouse-receipt-and-warrant-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "genocide-crime-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "grounds-giving-parties-termination-right-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "group-of-companies-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "handling-stolen-goods-common-provisions-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "hate-discrimination-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "household-goods-transport-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "human-experimentation-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "human-trafficking-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "inadmissibility-of-mediation-statements-turkish-law": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "incitement-hatred-hostility-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "incitement-to-suicide-turkish-penal-code": [
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "infectious-disease-unlawful-burial-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "influence-peddling-excessive-use-of-force-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "insult-defamation-turkish-penal-code": [
+   "ar",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "insulting-the-president-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "intentional-homicide-turkish-penal-code": [
+   "de",
+   "es",
+   "fr"
+  ],
+  "intentional-injury-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "internal-resources-conditional-capital-increase-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "introduction-to-turkish-criminal-procedure-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "introduction-to-turkish-labour-law": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "investigation-confidentiality-fair-trial-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "investigation-phase-turkish-criminal-procedure-code": [
+   "de",
+   "es",
+   "fr"
+  ],
+  "job-security-reinstatement-turkish-labour-law": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "joint-shipping-ownership-definition-registration-and-co-owner-relations-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "joint-stock-company-definition-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "joint-stock-company-fraud-registration-principles-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "joint-stock-company-incorporation-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "judgment-and-its-types-turkish-criminal-procedure-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "judicial-control-turkish-criminal-procedure-code": [
+   "ar",
+   "de",
+   "fr"
+  ],
+  "jurisdiction-and-competence-turkish-criminal-procedure-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "labour-union-freedom-offences-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "legal-reserves-and-special-provisions-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "liability-of-shipping-partnership-co-owners-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "limited-company-articles-of-association-amendment-capital-increase-and-reduction-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "limited-company-capital-loss-over-indebtedness-and-auditor-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "limited-company-capital-minimum-amount-and-capital-shares-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "limited-company-definition-partner-count-and-articles-of-association-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "limited-company-dissolution-withdrawal-and-expulsion-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "limited-company-exit-payment-liquidation-and-applicable-provisions-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "limited-company-general-assembly-powers-meetings-voting-and-resolutions-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "limited-company-incorporation-formation-moment-and-registration-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "limited-company-managers-management-representation-and-duties-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "limited-partnership-nature-formation-internal-relations-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "limited-partnership-third-party-relations-dissolution-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "liquidators-and-liquidation-process-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "loading-anchorage-costs-and-cargo-declaration-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "loss-of-cargo-freight-status-and-carrier-lien-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "loss-of-preclusive-period-defense-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "loss-of-right-to-limit-liability-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "lost-property-unpaid-utility-use-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "mandatory-mediation-general-regime-turkish-law": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "mandatory-mediation-in-commercial-disputes-turkey": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "mandatory-mediation-lease-partition-condominium-neighbour-disputes": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "mandatory-provisions-exceptions-and-voyage-charter-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "mediation-department-board-and-offices-turkish-law": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "mediation-in-real-estate-transfer-disputes-turkish-law": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "mediation-training-and-training-institutions-turkish-law": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "mediator-communication-with-parties-turkish-law": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "mediator-duty-of-care-and-impartiality-turkish-law": [
+   "de",
+   "es",
+   "fr"
+  ],
+  "mediator-fees-and-expenses-turkish-mediation-law": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "mediator-registry-admission-and-removal-turkish-law": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "merchant-status-and-its-legal-effects-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "merger-of-commercial-companies-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "migrant-smuggling-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "misconduct-in-office-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "multimodal-transport-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "multiple-shippers-and-charterers-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "narcotics-offences-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "national-defense-crimes-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "negligent-homicide-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "negligent-injury-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "negotiable-instruments-general-provisions-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "negotiable-instruments-quasi-bills-of-exchange-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "negotiable-payment-promises-transferable-instruments-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "night-work-and-special-employment-prohibitions-turkish-labour-law": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "non-compete-agreement-turkish-labour-law": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "non-performance-of-discharge-partial-charter-and-general-cargo-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "notice-of-baggage-loss-or-damage-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "notice-of-loss-damage-and-delay-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "notice-of-readiness-loading-time-and-demurrage-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "notice-period-termination-turkish-labour-law": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "objection-turkish-criminal-procedure-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "obstruction-of-communication-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "obstruction-of-freedoms-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "offence-of-breach-of-confidentiality-in-mediation-turkey": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "offences-against-transport-vehicles-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "organ-tissue-trafficking-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "organization-international-crimes-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "other-shipping-documents-and-mandatory-provisions-scope-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "overtime-pay-turkish-labour-law": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "packaging-loading-and-senders-liability-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "partial-loading-instructions-and-carriage-obstacles-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "passenger-bodily-harm-liability-cap-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "passenger-carriage-contract-parties-and-baggage-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "passenger-carriage-mandatory-provisions-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "passenger-carriage-prescription-periods-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "passenger-contributory-fault-liability-reduction-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "passenger-obligations-captain-instructions-baggage-declaration-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "passenger-transport-baggage-carrier-liability-and-death-of-passenger-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "passenger-transport-missed-and-delayed-departures-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "passenger-valuables-carrier-liability-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "perjury-false-oath-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "personal-data-offences-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "poisoning-hazardous-food-drug-offences-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "pre-action-evidence-preservation-in-collision-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "pre-delivery-inspection-of-goods-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "preclusive-period-for-cargo-compensation-claims-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "prescription-period-and-passenger-carriage-contract-definition-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "pretrial-detention-turkish-criminal-procedure-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "privacy-violation-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "probation-period-team-contract-turkish-labour-law": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "profit-and-liquidation-share-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "profit-loss-and-expense-sharing-in-shipping-partnership-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "profit-shares-acquisition-of-own-shares-duty-of-loyalty-and-right-to-information-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "profit-sharing-certificates-and-debt-instruments-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "prohibition-on-repayment-partner-liability-additional-payment-and-ancillary-performance-obligations-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "promissory-note-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "property-damage-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "prostitution-gambling-begging-turkish-penal-code": [
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "public-fear-incitement-praise-crime-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "public-indecency-obscenity-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "public-prosecution-indictment-turkish-criminal-procedure-code": [
+   "ar",
+   "de",
+   "fr",
+   "ru"
+  ],
+  "purpose-scope-and-mediability-turkish-mediation-law": [
+   "ar",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "reconciliation-turkish-criminal-procedure-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "registered-instruments-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "registered-shares-transfer-and-restriction-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "registry-decisions-objection-and-turkish-international-ship-registry-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "rent-increase-cap-turkey": [
+   "fr",
+   "ru"
+  ],
+  "retrial-extraordinary-legal-remedy-turkish-criminal-procedure-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "right-to-request-special-audit-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "robbery-turkish-penal-code": [
+   "ar",
+   "de",
+   "fr"
+  ],
+  "salvage-activity-definition-and-scope-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "salvage-award-apportionment-among-salvors-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "salvage-award-assessment-criteria-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "salvage-award-consignee-liability-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "salvage-award-debtors-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "salvage-award-forfeiture-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "salvage-award-share-for-ships-crew-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "salvage-award-single-award-principle-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "salvage-claim-interest-and-payment-time-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "salvage-contract-adaptation-annulment-and-mandatory-rules-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "salvage-other-circumstances-and-authority-to-contract-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "salvage-parties-obligations-and-salvage-award-principles-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "salvage-special-compensation-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "seal-forgery-breaking-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "search-and-seizure-turkish-criminal-procedure-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "selection-of-mediator-and-conduct-of-mediation-turkish-law": [
+   "ar",
+   "de",
+   "es",
+   "fr"
+  ],
+  "settlement-agreement-and-enforceability-annotation-turkish-law": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "sexual-assault-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "sexual-harassment-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "share-certificates-types-issuance-and-bearer-transfer-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "shareholder-participation-representation-rights-general-meeting-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "shares-privileged-shares-and-payment-obligation-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "ship-charter-agreement-definition-and-form-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "ship-charter-agreement-legal-effects-part-one-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "ship-charter-agreement-legal-effects-part-two-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "ship-definitions-and-general-provisions-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "ship-loss-after-voyage-commencement-and-distance-freight-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "ship-manager-appointment-management-and-representation-authority-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "ship-mortgage-assignment-and-modification-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "ship-mortgage-effects-before-and-after-claim-maturity-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "ship-mortgage-nature-creation-and-registration-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "ship-mortgage-scope-and-insurance-indemnity-relationship-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "ship-mortgage-termination-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "ship-mortgage-types-and-shipyard-lien-turkish-commercial-code": [
+   "ar",
+   "de",
+   "fr",
+   "ru"
+  ],
+  "ship-name-flag-and-port-of-registry-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "ship-ownership-applicable-provisions-and-original-acquisition-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "ship-ownership-derivative-acquisition-and-loss-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "ship-registration-procedure-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "ship-registry-deregistration-and-certificate-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "ship-registry-effects-and-reliance-principle-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "ship-registry-establishment-and-registrable-mandatory-vessels-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "ship-repair-and-effect-of-other-causes-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "ship-shares-and-vessels-under-construction-ownership-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "ship-under-construction-mortgage-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "ship-under-construction-registry-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "ship-usufruct-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "shipowner-concept-and-liability-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "shipper-fault-liability-and-ship-loss-before-voyage-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "shipper-indemnity-letter-clean-bill-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "shippers-instructions-and-lapse-of-freight-contract-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "ships-log-and-sea-protest-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "shipwreck-death-injury-and-baggage-liability-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "shipwreck-definition-and-liability-scope-limits-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "single-fault-and-joint-fault-collision-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "special-forms-general-danger-crimes-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "stalking-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "state-secrets-espionage-i-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "state-secrets-espionage-ii-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "suspect-defendant-and-defense-counsel-turkish-criminal-procedure-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "temporary-employment-relationship-turkish-labour-law": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "termination-before-voyage-and-short-loading-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "termination-of-mediation-and-final-minutes-turkish-law": [
+   "ar",
+   "de",
+   "fr"
+  ],
+  "theft-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "third-party-consignee-freight-liability-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "threat-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "time-charter-agreement-definition-and-parties-obligations-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "time-charter-agreement-remuneration-and-charterers-liability-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "torment-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "torture-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "trade-name-and-business-name-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "transfer-of-capital-shares-and-transactions-involving-the-share-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "transfer-of-cheque-by-endorsement-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "trial-preparation-and-hearing-turkish-criminal-procedure-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "types-of-commercial-companies-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "unauthorized-computer-access-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "unfair-competition-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "unlawful-detention-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "unlawful-disposition-usurpation-of-office-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "unlawful-search-petition-right-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "unlawful-uniform-use-resisting-official-duty-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "use-of-mediator-title-and-specialisation-turkish-law": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "victim-and-intervening-party-turkish-criminal-procedure-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "violation-of-domicile-turkish-penal-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "voluntariness-and-equality-principle-turkish-mediation": [
+   "ar",
+   "de",
+   "es",
+   "fr"
+  ],
+  "voting-rights-information-inspection-rights-general-meeting-turkish-commercial-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "wage-payment-turkish-labour-law": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "weekly-and-public-holiday-pay-turkish-labour-law": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "witness-expert-evidence-turkish-criminal-procedure-code": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "working-hours-and-rest-breaks-turkish-labour-law": [
+   "fr"
+  ],
+  "workplace-health-safety-turkish-labour-law": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "workplace-transfer-turkish-labour-law": [
+   "ar",
+   "de",
+   "es",
+   "fr",
+   "ru"
+  ]
+ }
+}

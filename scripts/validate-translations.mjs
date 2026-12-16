@@ -73,6 +73,12 @@ const TR_ONLY_KEY_SUFFIXES = ["-yargi-paketi"];
 const TR_ONLY_KEYS = new Set(
   JSON.parse(readFileSync(join(process.cwd(), "scripts", "tr-only-keys.json"), "utf8"))
 );
+// 2026-12-16: Trafik getirmeyen yabancı dil şerh çevirileri bilinçli olarak
+// kaldırıldı (bkz. scripts/removed-translations.json). Bu (anahtar, dil)
+// çiftlerinin eksikliği hata sayılmaz; istek EN sürüme 308 yönlendirilir.
+const REMOVED_TRANSLATIONS = JSON.parse(
+  readFileSync(join(process.cwd(), "scripts", "removed-translations.json"), "utf8")
+).keys;
 function isTrOnly(translationKey) {
   return (
     TR_ONLY_KEYS.has(translationKey) ||
@@ -118,8 +124,10 @@ for (const file of trFiles) {
 
   total++;
 
+  const removed = REMOVED_TRANSLATIONS[translationKey] ?? [];
   const missing = TARGET_LOCALES.filter(
-    (locale) => !localeSlugs[locale].has(translationKey)
+    (locale) =>
+      !localeSlugs[locale].has(translationKey) && !removed.includes(locale)
   );
 
   if (missing.length === 0) {
