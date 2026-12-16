@@ -1,0 +1,60 @@
+{
+  "topic": "Günün hukuku: 3 doğrulanmış gelişme (akaryakıt ÖTV tutarları CBK 12131, e-ticaret ve perakende idari para cezaları 2027, YN ÖKC e-belge kâğıt çıktısı)",
+  "slug": "2026-12-16-gunun-hukuku",
+  "silent": false,
+  "fast": true,
+  "sources": [
+    {
+      "label": "Bazı Mallara Uygulanan ÖTV Tutarlarının Yeniden Belirlenmesi Hakkında Karar (CB Kararı 12131, kabul 15.12.2026), RG 16.12.2026 S. 33462",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216.pdf"
+    },
+    {
+      "label": "6563 sayılı Kanun m.12 ve 6585 sayılı Kanun m.18 uyarınca 2027 idari para cezalarına ilişkin Tebliğler (Ticaret Bakanlığı), RG 16.12.2026 S. 33462",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216.pdf"
+    },
+    {
+      "label": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 600) (Gelir İdaresi Başkanlığı), RG 16.12.2026 S. 33462",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216.pdf"
+    }
+  ],
+  "scenes": [
+    {
+      "role": "cover",
+      "headline": "Hukukta *3 önemli gelişme*",
+      "art": "adliye",
+      "vo": "Hukukta üç önemli gelişme."
+    },
+    {
+      "role": "body",
+      "heading": "Akaryakıtta *ÖTV tutarları* yeniden belirlendi",
+      "art": "araba",
+      "body": ["Motorin 16,0166 TL, 95 oktan benzin 16,2777 TL/litre; Karar yayımı tarihinde yürürlükte."],
+      "cite": "CB Kararı 12131 · RG 16.12.2026",
+      "vo": "Cumhurbaşkanı Kararıyla akaryakıtta özel tüketim vergisi tutarları yeniden belirlendi. Motorin için litre başına on altı virgül sıfır bir altı altı lira, doksan beş oktan benzin için on altı virgül iki yedi yedi yedi lira. Karar yayımı tarihinde yürürlüğe girdi."
+    },
+    {
+      "role": "body",
+      "heading": "E-ticaret ve perakendede *idari para cezaları* %27,83 arttı",
+      "art": "para",
+      "body": ["2027 ceza tutarları 1 Ocak 2027'de uygulanmaya başlayacak; 6563 m.12, 6585 m.18."],
+      "cite": "6563 m.12, 6585 m.18 · RG 16.12.2026",
+      "vo": "Ticaret Bakanlığı, elektronik ticaret ve perakende ticaret kanunlarındaki idari para cezalarını yüzde yirmi yedi virgül seksen üç oranında artırdı. Yeni tutarlar bir Ocak iki bin yirmi yedide uygulanmaya başlanacak."
+    },
+    {
+      "role": "body",
+      "heading": "Yeni nesil yazar kasada *e-belge* için kâğıt çıktı zorunlu",
+      "art": "belge",
+      "body": ["e-Belge düzenleyen YN ÖKC'den alıcıya kâğıt çıktı verilmesi zorunlu; 1 Ocak 2027'de başlıyor."],
+      "cite": "VUK Tebliği 600 · RG 16.12.2026",
+      "vo": "Gelir İdaresi'nin tebliğine göre, e-belge düzenleyebilen yeni nesil yazar kasalarda, alıcıya verilmek üzere kâğıt çıktısı alınması zorunlu olacak. Düzenleme bir Ocak iki bin yirmi yedide yürürlüğe giriyor."
+    },
+    {
+      "role": "closing",
+      "headline": "Günün hukuku, resmî kaynaktan",
+      "cta": "Takipte kalın.",
+      "source": "Kaynak: Resmî Gazete",
+      "art": "terazi",
+      "vo": "Hepsi resmî kaynaklardan derlendi. Takipte kalın."
+    }
+  ]
+}
