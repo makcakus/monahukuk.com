@@ -1,0 +1,60 @@
+{
+  "topic": "Günün hukuku: 3 doğrulanmış gelişme (TCMB reeskont/avans faiz oranları, AYM İmar Kanunu m.18/14 iptali, AYM kripto varlık düzenlemesi iptali)",
+  "slug": "2026-12-17-gunun-hukuku",
+  "silent": false,
+  "fast": true,
+  "sources": [
+    {
+      "label": "Reeskont ve Avans İşlemlerinde Uygulanacak Faiz Oranlarının Tespiti (TCMB Tebliği), RG 17.12.2026 S. 33463",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217.pdf"
+    },
+    {
+      "label": "AYM E.2026/22 K.2026/179, 28.07.2026 (3194 sayılı Kanun m.18/14, iptal; oybirliği; yürürlük 9 ay sonra), RG 17.12.2026 S. 33463",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217.pdf"
+    },
+    {
+      "label": "AYM E.2024/150 K.2026/65, 26.03.2026 (7518 sayılı Kanun, kısmen iptal; yürürlük 9 ay sonra), RG 17.12.2026 S. 33463",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217.pdf"
+    }
+  ],
+  "scenes": [
+    {
+      "role": "cover",
+      "headline": "Hukukta *3 önemli gelişme*",
+      "art": "adliye",
+      "vo": "Hukukta üç önemli gelişme."
+    },
+    {
+      "role": "body",
+      "heading": "Reeskont ve *avans faiz oranları* belirlendi",
+      "art": "para",
+      "body": ["TCMB: iskonto yıllık %36,75, avans yıllık %37,75; yayımı tarihinde yürürlükte."],
+      "cite": "TCMB Tebliği · RG 17.12.2026",
+      "vo": "Merkez Bankası reeskont ve avans faiz oranlarını belirledi. Vadesine en çok üç ay kalan senetlerde iskonto faizi yıllık yüzde otuz altı virgül yetmiş beş, avans faizi yıllık yüzde otuz yedi virgül yetmiş beş oldu."
+    },
+    {
+      "role": "body",
+      "heading": "Hisseli arsada *fiilî kullanım* esaslı ayırma kuralı iptal",
+      "art": "ev",
+      "body": ["AYM, İmar Kanunu m.18/14'teki ibareyi iptal etti; iptal dokuz ay sonra yürürlüğe girecek."],
+      "cite": "AYM E.2026/22 K.2026/179 · RG 17.12.2026",
+      "vo": "Anayasa Mahkemesi, İmar Kanunu'nun on sekizinci maddesinde, hisseli arsaların fiilî kullanıma göre müstakil hâle getirilmesine imkân veren ibareyi iptal etti. İptal kararı yayımından dokuz ay sonra yürürlüğe girecek."
+    },
+    {
+      "role": "body",
+      "heading": "Kripto varlık düzenlemesinin *bazı hükümleri* iptal edildi",
+      "art": "kilit",
+      "body": ["AYM, 7518 sayılı Kanun'un bazı hükümlerini iptal etti; iptaller dokuz ay sonra yürürlüğe girecek."],
+      "cite": "AYM E.2024/150 K.2026/65 · RG 17.12.2026",
+      "vo": "Anayasa Mahkemesi, kripto varlık düzenlemesini getiren yedi bin beş yüz on sekiz sayılı Kanun'un bazı hükümlerini iptal etti. İptal hükümleri kararın yayımından dokuz ay sonra yürürlüğe girecek."
+    },
+    {
+      "role": "closing",
+      "headline": "Günün hukuku, resmî kaynaktan",
+      "cta": "Takipte kalın.",
+      "source": "Kaynak: Resmî Gazete",
+      "art": "terazi",
+      "vo": "Hepsi resmî kaynaklardan derlendi. Takipte kalın."
+    }
+  ]
+}
