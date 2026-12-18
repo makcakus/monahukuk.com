@@ -1,0 +1,76 @@
+{
+  "topic": "Günün hukuku: 4 doğrulanmış gelişme (kredi kartı TCMB Tebliği 2026/14 iki kart, Yargıtay 9. HD analık izni kanun yararına bozma, AYM Trafik Kanunu m.104 itiraz reddi birikimden)",
+  "slug": "2026-12-18-gunun-hukuku",
+  "silent": false,
+  "fast": true,
+  "sources": [
+    {
+      "label": "Kredi Kartı İşlemlerinde Uygulanacak Azami Faiz Oranları Hakkında Tebliğ (2020/16)'de Değişiklik Yapılmasına Dair Tebliğ (Sayı: 2026/14) (TCMB), RG 18.12.2026 S. 33464",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218.pdf"
+    },
+    {
+      "label": "Yargıtay 9. Hukuk Dairesi E.2026/13517, 08.10.2026 (kanun yararına bozma; 4857 sayılı Kanun m.74, m.18/3-e; oybirliği), RG 18.12.2026 S. 33464",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218.pdf"
+    },
+    {
+      "label": "AYM E.2026/115 K.2026/215, 29.09.2026 (2918 sayılı Kanun m.104/1, itirazın reddi; oybirliği), RG 17.12.2026 S. 33463",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217.pdf"
+    }
+  ],
+  "scenes": [
+    {
+      "role": "cover",
+      "headline": "Hukukta *4 önemli gelişme*",
+      "art": "adliye",
+      "vo": "Hukukta dört önemli gelişme."
+    },
+    {
+      "role": "body",
+      "heading": "Kredi kartı *parasal sınırları* yükseltildi",
+      "art": "para",
+      "body": [
+        "30 binden 40 bine, 180 binden 200 bin liraya çıkarıldı; 1 Ocak 2027'de başlıyor."
+      ],
+      "cite": "TCMB Tebliği 2026/14 · RG 18.12.2026",
+      "vo": "Merkez Bankası, kredi kartı azami faiz oranları tebliğindeki parasal sınırları değiştirdi. Otuz bin lira kırk bine, yüz seksen bin lira iki yüz bin liraya çıkarıldı. Değişiklik bir Ocak iki bin yirmi yedide başlıyor."
+    },
+    {
+      "role": "body",
+      "heading": "Kredi kartı borcu *yapılandırmasında* faiz sınırı",
+      "art": "kalkan",
+      "body": [
+        "Aylık akdi faiz, ilan edilen aylık referans oranı aşamayacak; yayımı tarihinde yürürlükte."
+      ],
+      "cite": "TCMB Tebliği 2026/14 · BDDK Kararı 11619",
+      "vo": "Aynı tebliğe göre kredi kartı borçlarının yapılandırılması halinde uygulanacak aylık akdi faiz oranı, ilan edilen aylık referans oranını aşamayacak. Bu hüküm yayımı tarihinde yürürlüğe girdi."
+    },
+    {
+      "role": "body",
+      "heading": "Analık izni bitmeden *ücretsiz izin* başlamaz",
+      "art": "kisi",
+      "body": [
+        "Yargıtay: ücretsiz izin talebine ancak yasal analık izni süresi bitiminden itibaren değer verilir."
+      ],
+      "cite": "Yargıtay 9. HD E.2026/13517 · RG 18.12.2026",
+      "vo": "Yargıtay Dokuzuncu Hukuk Dairesi, analık izni bitmeden verilen ücretsiz izin dilekçesine ancak yasal analık izni süresinin bitiminden itibaren değer verilebileceğini belirtti. Karar, kanun yararına bozma olarak yayımlandı."
+    },
+    {
+      "role": "body",
+      "heading": "Servise bırakılan araçta *sorumluluk kuralı* Anayasa'ya uygun",
+      "art": "tokmak",
+      "body": [
+        "AYM, Trafik Kanunu m.104/1'deki bir ibarenin iptal istemini oybirliğiyle reddetti."
+      ],
+      "cite": "AYM E.2026/115 K.2026/215 · RG 17.12.2026",
+      "vo": "Dün Resmî Gazete'de yayımlanan kararında Anayasa Mahkemesi, mesleki faaliyette bulunan teşebbüs sahibinin kendisine bırakılan aracın zararlarından işleten gibi sorumlu olmasına ilişkin, Trafik Kanunu'nun yüz dördüncü maddesinin birinci fıkrasındaki bir ibarenin iptal istemini oybirliğiyle reddetti."
+    },
+    {
+      "role": "closing",
+      "headline": "Günün hukuku, resmî kaynaktan",
+      "cta": "Takipte kalın.",
+      "source": "Kaynak: Resmî Gazete",
+      "art": "terazi",
+      "vo": "Hepsi resmî kaynaklardan derlendi. Takipte kalın."
+    }
+  ]
+}
