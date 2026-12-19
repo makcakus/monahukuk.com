@@ -1,0 +1,86 @@
+{
+  "topic": "Günün hukuku: 5 doğrulanmış gelişme (Trafik Yönetmeliği araç takip/kamera şartı, Yapı Müteahhitleri Yönetmeliği, GVK Genel Tebliği 336 taksi, TCMB ücret tebliğleri, Yargıtay 9. HD teminat; son üçü birikimden)",
+  "slug": "2026-12-19-gunun-hukuku",
+  "silent": false,
+  "fast": true,
+  "sources": [
+    {
+      "label": "Karayolları Trafik Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik, RG 19.12.2026 S. 33465",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261219.pdf"
+    },
+    {
+      "label": "Yapı Müteahhitlerinin Sınıflandırılması ve Kayıtlarının Tutulması Hakkında Yönetmelikte Değişiklik, RG 19.12.2026 S. 33465",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261219.pdf"
+    },
+    {
+      "label": "GVK Genel Tebliği 336; TCMB Tebliğleri 2026/15 ve 2026/16; Yargıtay 9. HD E.2026/10178 K.2026/8036 (kanun yararına bozma), RG 18.12.2026 S. 33464",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218.pdf"
+    }
+  ],
+  "scenes": [
+    {
+      "role": "cover",
+      "headline": "Hukukta *5 önemli gelişme*",
+      "art": "adliye",
+      "vo": "Hukukta beş önemli gelişme."
+    },
+    {
+      "role": "body",
+      "heading": "Araç takip ve kamera şartı *ertelendi*",
+      "art": "araba",
+      "body": [
+        "Model yılına göre 2028-2032 tarihlerinden sonraki ilk muayeneye kadar aranmayacak."
+      ],
+      "cite": "Karayolları Trafik Yön. · RG 19.12.2026",
+      "vo": "Karayolları Trafik Yönetmeliği değişti. Araç takip, kamera ve acil durum butonu şartı, model yılına göre iki bin yirmi sekizden iki bin otuz ikiye kadar ertelendi."
+    },
+    {
+      "role": "body",
+      "heading": "Sahte belgeyle başlanan yapının *ruhsatı iptal edilecek*",
+      "art": "ev",
+      "body": [
+        "Yapı mühürlenecek; değişiklik 1 Ocak 2027'de yürürlüğe giriyor."
+      ],
+      "cite": "Müteahhit Yönetmeliği · RG 19.12.2026",
+      "vo": "Yapı müteahhitleri yönetmeliği değişti. Sahte belgeyle başlanan yapının ruhsatı iptal edilip yapı mühürlenecek. Değişiklik bir Ocak iki bin yirmi yedide başlıyor."
+    },
+    {
+      "role": "body",
+      "heading": "Taksilerde *hasılat esaslı* kazanç tespiti",
+      "art": "canta",
+      "body": [
+        "Hasılatın %10'u kazanç sayılır, gider düşülmez; en fazla 3 yıl uygulanır."
+      ],
+      "cite": "GVK Genel Tebliği 336 · RG 18.12.2026",
+      "vo": "On sekiz Aralıkta yayımlanan tebliğle taksilerde hasılat esaslı kazanç tespiti getirildi. Brüt hasılatın yüzde onu kazanç sayılacak; yöntemden en fazla üç yıl yararlanılabilecek."
+    },
+    {
+      "role": "body",
+      "heading": "Banka *ücret sınırları* her Aralık belirlenecek",
+      "art": "para",
+      "body": [
+        "Sınırlar enflasyon hedefine göre belirlenip ertesi yılın ilk günü uygulanacak."
+      ],
+      "cite": "TCMB Tebliği 2026/15-16 · RG 18.12.2026",
+      "vo": "On sekiz Aralıkta yayımlanan tebliğlere göre, banka ücretlerinin parasal sınırları Merkez Bankası tarafından her Aralık belirlenip ertesi yılın ilk günü uygulanacak."
+    },
+    {
+      "role": "body",
+      "heading": "Yabancı davacıdan *teminat* resen incelenmeli",
+      "art": "tokmak",
+      "body": [
+        "MÖHUK m.48 teminatı kesin sürede yatırılmazsa dava usûlden reddedilir."
+      ],
+      "cite": "Yargıtay 9. HD E.2026/10178 · RG 18.12.2026",
+      "vo": "Yargıtay Dokuzuncu Hukuk Dairesi, yabancı davacıdan teminat istenip istenmeyeceğinin mahkemece resen incelenmesi gerektiğini belirtti. Teminat yatırılmazsa dava usulden reddedilir."
+    },
+    {
+      "role": "closing",
+      "headline": "Günün hukuku, resmî kaynaktan",
+      "cta": "Takipte kalın.",
+      "source": "Kaynak: Resmî Gazete",
+      "art": "terazi",
+      "vo": "Hepsi resmî kaynaklardan derlendi. Takipte kalın."
+    }
+  ]
+}
