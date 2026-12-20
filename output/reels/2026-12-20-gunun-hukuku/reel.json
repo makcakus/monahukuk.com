@@ -1,0 +1,33 @@
+{
+  "topic": "Günün hukuku: 4 doğrulanmış gelişme (hal hakem heyeti parasal sınır ve Milli Emlak ön izin birikimden; Hafif Çelik Binalar Yönetmeliği, 2521 sayılı Kanun yönetmeliği ihraç kaydı)",
+  "slug": "2026-12-20-gunun-hukuku",
+  "silent": false,
+  "fast": true,
+  "sources": [
+    {"label": "Hafif Çelik Binaların Tasarım, Hesap ve Yapım Esasları Hakkında Yönetmelikte Değişiklik, RG 20.12.2026 S. 33466", "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261220.pdf"},
+    {"label": "2521 sayılı Kanunun Uygulanmasına İlişkin Yönetmelikte Değişiklik (ek m.4), RG 16.12.2026 S. 33462", "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216.pdf"},
+    {"label": "5957 sayılı Kanun parasal sınır tebliği; Milli Emlak Genel Tebliği Sıra No: 427, RG 15.12.2026 S. 33461", "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261215.pdf"}
+  ],
+  "scenes": [
+    {"role": "cover", "headline": "Hukukta *4 önemli gelişme*", "art": "adliye",
+     "vo": "Hukukta dört önemli gelişme."},
+    {"role": "body", "heading": "Hal hakem heyeti *başvuru sınırı* belirlendi", "art": "belge",
+     "body": ["2027'de 1.422.886,56 TL'nin altındaki uyuşmazlıklarda başvuru zorunlu."],
+     "cite": "5957 sayılı Kanun Tebliği · RG 15.12.2026",
+     "vo": "On beş Aralıkta yayımlanan tebliğe göre, iki bin yirmi yedide değeri bir milyon dört yüz yirmi iki bin sekiz yüz seksen altı lira altmış altı kuruşun altındaki uyuşmazlıklarda hal hakem heyetine başvuru zorunlu olacak."},
+    {"role": "body", "heading": "Hazine taşınmazında *ön izin süresi* uzatılabilecek", "art": "ev",
+     "body": ["Verilen ve uzatılan süreler toplamı dört yılı geçemez; yayımı tarihinde yürürlükte."],
+     "cite": "Milli Emlak Tebliği 427 · RG 15.12.2026",
+     "vo": "On beş Aralıkta yayımlanan Milli Emlak Genel Tebliği ile yatırım amaçlı Hazine taşınmazı satışlarında ön izin süresi uzatılabilecek. Verilen ve uzatılan süreler toplamı dört yılı geçemeyecek."},
+    {"role": "body", "heading": "Hafif çelik binalarda *tarih* bir yıl ertelendi", "art": "kumsaati",
+     "body": ["Yönetmeliğin m.5'indeki 1/1/2027 tarihi 1/1/2028 olarak değiştirildi."],
+     "cite": "Hafif Çelik Binalar Yön. · RG 20.12.2026",
+     "vo": "Hafif çelik binaların tasarım, hesap ve yapım esasları yönetmeliğinde değişiklik yapıldı. Yönetmeliğin beşinci maddesindeki bir Ocak iki bin yirmi yedi tarihi, bir Ocak iki bin yirmi sekiz olarak değiştirildi."},
+    {"role": "body", "heading": "İhraç av tüfeklerinde *TSE belgesi* aranmayacak", "art": "kalkan",
+     "body": ["İhraç edilecek yivsiz av tüfekleri ve sporda kullanılan nişan silahları için."],
+     "cite": "2521 Yönetmeliği ek m.4 · RG 16.12.2026",
+     "vo": "On altı Aralıkta yayımlanan değişiklikle, ihraç edilecek yivsiz av tüfekleri ile sporda kullanılan nişan tüfek ve tabancalarının üretiminde TSE Standart Uygunluk Belgesi aranmayacak."},
+    {"role": "closing", "headline": "Günün hukuku, resmî kaynaktan", "cta": "Takipte kalın.", "source": "Kaynak: Resmî Gazete", "art": "terazi",
+     "vo": "Hepsi resmî kaynaklardan derlendi. Takipte kalın."}
+  ]
+}
