@@ -1,0 +1,33 @@
+{
+  "topic": "Günün hukuku: 12-16 Aralık'tan 4 doğrulanmış gelişme (SHFK Kararı 2026/6 m.6 ve m.32-36, EPDK Kararı 15115, VUK Genel Tebliği 601)",
+  "slug": "2026-12-21-gunun-hukuku",
+  "silent": false,
+  "fast": true,
+  "sources": [
+    {"label": "Sağlık Hizmetleri Fiyatlandırma Komisyonu Kararı 2026/6 (SGK), m.6, m.32-36, m.41, RG 12.12.2026 S. 33458", "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-4.pdf"},
+    {"label": "EPDK Kurul Kararı 15115 (10.12.2026), m.1, RG 12.12.2026 S. 33458", "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-5.pdf"},
+    {"label": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 601), m.5, RG 16.12.2026 S. 33462", "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-6.htm"}
+  ],
+  "scenes": [
+    {"role": "cover", "headline": "Hukukta *4 önemli gelişme*", "art": "adliye",
+     "vo": "Hukukta dört önemli gelişme."},
+    {"role": "body", "heading": "İki bacağı ampute hastaya *iki tekerlekli sandalye*", "art": "kisi",
+     "body": ["Manuel ve akülü sandalye birlikte reçete edilirse ikisinin de bedelini SGK karşılayacak."],
+     "cite": "SGK Komisyon Kararı m.6 · RG 12.12.2026",
+     "vo": "On iki Aralıkta yayımlanan karara göre, iki bacağı ampute hastalara manuel ve akülü tekerlekli sandalye aynı anda reçete edilirse, iki sandalyenin bedelini de Sosyal Güvenlik Kurumu karşılayacak."},
+    {"role": "body", "heading": "Beş etkin madde *geri ödeme listesine* alınıyor", "art": "kalkan",
+     "body": ["Komisyon, bu ilaçların Bedeli Ödenecek İlaçlar Listesi'ne eklenmesine karar verdi."],
+     "cite": "SGK Komisyon Kararı m.32-36 · RG 12.12.2026",
+     "vo": "Aynı kararla, beş ayrı etkin maddeye ait ilaçların, Sosyal Güvenlik Kurumunun bedeli ödenecek ilaçlar listesine eklenmesi kararlaştırıldı."},
+    {"role": "body", "heading": "Şehit yakını ve gazilere *elektrik aboneliği* kuralı", "art": "ev",
+     "body": ["SGK belgesiyle, sürekli oturulan yalnızca bir mesken için uygulanır."],
+     "cite": "EPDK Kararı 15115 · RG 12.12.2026",
+     "vo": "On iki Aralıkta yayımlanan Enerji Piyasası Düzenleme Kurulu kararıyla, şehit yakınları ve gazilere özel elektrik abone grubu yeniden tanımlandı. Bu haktan, sürekli ikamet edilen yalnızca bir mesken için yararlanılacak."},
+    {"role": "body", "heading": "Yazar kasa onarımında *10 gün* sınırı", "art": "kumsaati",
+     "body": ["Yerel serviste onarılamayan yeni nesil cihazı firma en geç 10 günde onaracak."],
+     "cite": "VUK Genel Tebliği 601 m.5 · RG 16.12.2026",
+     "vo": "On altı Aralıkta yayımlanan tebliğe göre, yerel serviste onarılamayan yeni nesil yazar kasalarda üretici firmanın onarım süresi en fazla on gün olacak."},
+    {"role": "closing", "headline": "Günün hukuku, resmî kaynaktan", "cta": "Takipte kalın.", "source": "Kaynak: Resmî Gazete", "art": "terazi",
+     "vo": "Hepsi resmî kaynaklardan derlendi. Takipte kalın."}
+  ]
+}
