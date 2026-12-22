@@ -1,0 +1,39 @@
+{
+  "topic": "Günün hukuku 22 Aralık 2026: YÖK engelli sınav yönetmeliği, ilaç fiyat tebliği, Yargıtay 12. HD E.2026/6039, Yargıtay 9. HD E.2026/6169 ve E.2026/5974",
+  "slug": "2026-12-22-gunun-hukuku",
+  "silent": false,
+  "fast": true,
+  "sources": [
+    {"label": "Engelli Bireylere Yönelik Sınav Uygulamalarında ve Engelli Kontenjanında Aranacak Sağlık Şartlarına Dair Yönetmelikte Değişiklik, m.1-2, RG 22.12.2026 S. 33468", "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261222-2.htm"},
+    {"label": "Beşeri Tıbbi Ürünlerin Fiyatlandırılması Hakkında Tebliğde Değişiklik, m.1, RG 22.12.2026 S. 33468", "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261222-3.htm"},
+    {"label": "Yargıtay 12. HD E.2026/6039 K.2026/6952, 26.10.2026", "url": "https://mevzuat.adalet.gov.tr/ictihat/1242037900"},
+    {"label": "Yargıtay 9. HD E.2026/6169 K.2026/10852, 12.11.2026", "url": "https://mevzuat.adalet.gov.tr/ictihat/1242676700"},
+    {"label": "Yargıtay 9. HD E.2026/5974 K.2026/10635, 10.11.2026", "url": "https://mevzuat.adalet.gov.tr/ictihat/1242951600"}
+  ],
+  "scenes": [
+    {"role": "cover", "headline": "Hukukta *5 önemli gelişme*", "art": "adliye",
+     "vo": "Hukukta beş önemli gelişme."},
+    {"role": "body", "heading": "Engelli kontenjanında *“düzeltilmiş”* ibaresi kaldırıldı", "art": "kisi",
+     "body": ["Özel yetenek sınavında bedensel, görme ve işitme engelinde ölçüt: %40 ve üzeri."],
+     "cite": "YÖK Yönetmeliği m.2 · RG 22.12.2026",
+     "vo": "Bugün yayımlanan yönetmelikle, özel yetenek sınavlarının engelli kontenjanında, bedensel ve görme engeli için aranan düzeltilmiş ibaresi kaldırıldı. Ölçüt, yüzde kırk ve üzeri engel."},
+    {"role": "body", "heading": "İlaç fiyatında *beş ülke* ortalaması", "art": "para",
+     "body": ["AB'de fiyatı bulunmayan üründe, en düşük fiyatlı beş ülkenin ortalaması alınacak."],
+     "cite": "İlaç Fiyat Tebliği m.1 · RG 22.12.2026",
+     "vo": "İlaç fiyat tebliği değişti. Avrupa Birliği ülkelerinde fiyatı bulunmayan ürünlerde, en düşük fiyatlı beş ülkenin ortalaması esas alınacak."},
+    {"role": "body", "heading": "Haciz yazısını *UYAP'ta okumak* süreyi başlatır", "art": "ev",
+     "body": ["Evin haczedilemeyeceği şikâyetinde yedi günlük süre okuma tarihinden işler."],
+     "cite": "Yargıtay 12. HD E.2026/6039 · 26.10.2026",
+     "vo": "Yargıtay On İkinci Hukuk Dairesi, borçlunun haciz yazısını Uyap'ta okuduğu günü, haczi öğrenme tarihi saydı. Evin haczedilemeyeceği şikâyeti, bu tarihten itibaren yedi gün içinde yapılmalı."},
+    {"role": "body", "heading": "Yıllarca izin kullanmadım diyen işçi *bizzat dinlenecek*", "art": "canta",
+     "body": ["Kullanılmayan izin beş yıl veya fazlaysa hâkim işçinin beyanını alacak."],
+     "cite": "Yargıtay 9. HD E.2026/6169 · 12.11.2026",
+     "vo": "Yargıtay Dokuzuncu Hukuk Dairesine göre, işçi beş yıl veya daha uzun süre izin kullanmadığını ileri sürüyorsa, hâkim işçiyi bizzat dinlemeli."},
+    {"role": "body", "heading": "Sezonluk işte *fazla mesai* yalnız sezon için hesaplanır", "art": "kumsaati",
+     "body": ["Sigortanın yatırıldığı tüm aylar için hesaplama yapılması bozma nedeni sayıldı."],
+     "cite": "Yargıtay 9. HD E.2026/5974 · 10.11.2026",
+     "vo": "Aynı Daire, sezonluk çalışan bir tatil köyü aşçısının fazla mesaisinin, sigorta bildirilen bütün aylar için değil, yalnızca fazla çalışmanın ispatlandığı sezon için hesaplanacağını belirtti."},
+    {"role": "closing", "headline": "Günün hukuku, resmî kaynaktan", "cta": "Takipte kalın.", "source": "Kaynak: Resmî Gazete, Yargıtay", "art": "terazi",
+     "vo": "Hepsi resmî kaynaklardan derlendi. Takipte kalın."}
+  ]
+}
