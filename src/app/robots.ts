@@ -49,7 +49,14 @@ export default function robots(): MetadataRoute.Robots {
   return {
     rules: [
       { userAgent: "*", allow: "/", disallow },
-      { userAgent: "Googlebot", allow: "/", disallow },
+      // Googlebot: dinamik OG görselleri sayfa değil, taranması crawl budget
+      // tüketiyor. Yalnız bu grupta kapalı; sosyal medya önizleme botları "*"
+      // grubunu okuduğu için etkilenmez.
+      {
+        userAgent: "Googlebot",
+        allow: "/",
+        disallow: [...disallow, "/*/opengraph-image"],
+      },
       { userAgent: ANSWER_ENGINE_BOTS, allow: "/", disallow },
       { userAgent: TRAINING_ONLY_BOTS, allow: "/", disallow, crawlDelay: 10 },
     ],
