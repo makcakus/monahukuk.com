@@ -278,6 +278,39 @@
       "cite": "TCMB Tebliği 2026/13 · RG 16.12.2026",
       "kaynak": "resmi_gazete:20261216/13.htm",
       "durum": "bekliyor"
+    },
+    {
+      "id": "2026-12-23-satis-giderleri-tarifesi",
+      "kaynak_tarihi": "2026-12-23",
+      "eklendi": "2026-12-23",
+      "kademe": "genis",
+      "baslik": "İcra satışlarında 2027 satış giderleri tarifesi",
+      "olgular": [
+        "m.3/1: Satış talep edilmesi halinde ücret tablosundaki satış giderlerinin peşin olarak yatırılması zorunludur.",
+        "m.3/2: Yatırılan miktar yetersiz kalırsa icra müdürü tarafından miktarın tamamlanması için satış isteyene on beş günlük süre verilir.",
+        "m.9: Satış giderinin belirlenmesinde, satış talebinin yapıldığı tarihte yürürlükte bulunan tarife esas alınır.",
+        "m.10: Tarife 1/1/2027 tarihinde yürürlüğe girer.",
+        "NOT: m.8'deki tutar tablosu görsel olduğu için okunamadı; tutar yazılmaz. Hükümlerin önceki tarifede de bulunup bulunmadığı kontrol edilmedi; yenilik diye sunma."
+      ],
+      "cite": "Satış Giderleri Tarifesi · RG 23.12.2026",
+      "kaynak": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-4.htm",
+      "durum": "bekliyor"
+    },
+    {
+      "id": "2026-12-23-epdk-15129-lisanssiz-mahsuplasma",
+      "kaynak_tarihi": "2026-12-23",
+      "eklendi": "2026-12-23",
+      "kademe": "sinirda",
+      "baslik": "Lisanssız elektrik üretiminde mahsuplaşma kuralları değişti",
+      "olgular": [
+        "EPDK Kurul Kararı 15129, 17/12/2026; RG 23.12.2026 S. 33469.",
+        "m.1 (6/10): Yönetmelik m.5/1-d kapsamındaki tesisler, (h) bendi kapsamındaki üretim tesisleri ve aynı kişiye ait müstakil tüketim tesisleriyle aynı grupta yer alabilir; (d) bendi tesislerinde oluşacak fazla üretim kendi tüketimi dışında grup içerisinde başka bir mahsuplaşma işlemine konu edilemez.",
+        "m.1: 02/04/2026 tarihinden önce çağrı mektubu almaya hak kazanan (d) bendi tesisleri, aynı dağıtım bölgesinde olması şartıyla aynı kişiye ait başka müstakil tüketim tesisleriyle birlikte mahsuplaştırılabilir.",
+        "m.3: Yayımı tarihinde yürürlüğe girer."
+      ],
+      "cite": "EPDK Kararı 15129 · RG 23.12.2026",
+      "kaynak": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-12.pdf",
+      "durum": "bekliyor"
     }
   ]
 }
