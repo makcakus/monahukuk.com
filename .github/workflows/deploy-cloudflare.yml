@@ -65,6 +65,13 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
 
+      - name: Ensure R2 consent bucket exists
+        # KVKK rıza kayıtları. Bucket zaten varsa komut hata verir, yoksayılır.
+        run: npx wrangler r2 bucket create mona-site-consent || true
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+
       - name: Populate R2 incremental cache (before deploy)
         # Yeni build ID'sinin cache kayıtları worker'dan ÖNCE yazılıyor. Eskiden
         # sıra tersti: worker canlıya çıkıyor, cache 10-25 dk sonra doluyordu;

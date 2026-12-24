@@ -1,6 +1,7 @@
 "use server";
 
 import { headers } from "next/headers";
+import { saveConsentRecord } from "@/lib/consent";
 import { sendContactEmail } from "@/lib/mail";
 
 export type ContactStatus = "idle" | "sent" | "error";
@@ -42,12 +43,12 @@ export async function submitContactForm(
     return { status: "error", errorKey: "consentRequired" };
   }
 
-  // KVKK: rıza kaydı — Vercel function log'larında saklanır
+  // KVKK: rıza kaydı R2'de kalıcı saklanır.
+  // cf-connecting-ip'yi Cloudflare yazar; x-forwarded-for istemciden taklit edilebilir.
   const h = await headers();
-  const ip = h.get("x-forwarded-for")?.split(",")[0]?.trim() || h.get("x-real-ip");
-  console.log(
-    `[Contact] consent email=${email} locale=${locale} ip=${ip ?? "-"} ts=${new Date().toISOString()}`
-  );
+  const ip =
+    h.get("cf-connecting-ip") || h.get("x-forwarded-for")?.split(",")[0]?.trim() || null;
+  await saveConsentRecord({ email, locale, ip, ts: new Date().toISOString() });
 
   const mail = await sendContactEmail({
     name,

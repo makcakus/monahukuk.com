@@ -5,6 +5,7 @@ interface __BaseEnv_CloudflareEnv {
 	NEXT_TAG_CACHE_KV: KVNamespace;
 	NEXT_INC_CACHE_R2_BUCKET: R2Bucket;
 	ARTICLES_BUCKET: R2Bucket;
+	CONSENT_BUCKET: R2Bucket;
 	IMAGES: ImagesBinding;
 	ASSETS: Fetcher;
 	RESEND_API_KEY: string;

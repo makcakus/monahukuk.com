@@ -23,6 +23,12 @@
 			// kendi sayfa cache'i) kasıtlı olarak ayrı — farklı amaç/ömür.
 			"bucket_name": "mona-site-articles",
 			"binding": "ARTICLES_BUCKET"
+		},
+		{
+			// İletişim formu KVKK rıza kayıtları (ispat amaçlı, kalıcı).
+			// Kişisel veri içerir: herkese açık erişim açılmamalı.
+			"bucket_name": "mona-site-consent",
+			"binding": "CONSENT_BUCKET"
 		}
 	],
 	"services": [
