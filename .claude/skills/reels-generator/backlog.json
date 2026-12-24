@@ -294,7 +294,8 @@
       ],
       "cite": "Satış Giderleri Tarifesi · RG 23.12.2026",
       "kaynak": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-4.htm",
-      "durum": "bekliyor"
+      "durum": "kullanildi",
+      "kullanildi": "2026-12-24-gunun-hukuku"
     },
     {
       "id": "2026-12-23-epdk-15129-lisanssiz-mahsuplasma",
@@ -310,6 +311,32 @@
       ],
       "cite": "EPDK Kararı 15129 · RG 23.12.2026",
       "kaynak": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-12.pdf",
+      "durum": "bekliyor"
+    },
+    {
+      "id": "2026-12-24-memur-zam-tazminat-2027",
+      "kaynak_tarihi": "2026-12-24",
+      "eklendi": "2026-12-24",
+      "kademe": "sinirda",
+      "baslik": "Memur zam ve tazminat cetvelleri 2027'de de uygulanacak",
+      "olgular": [
+        "CB Kararı 12146 (23/12/2026; RG 24.12.2026 S. 33470): 2006/10344 sayılı BKK ile yürürlüğe konulan Devlet Memurlarına Ödenecek Zam ve Tazminatlara İlişkin Karar ve eki cetvellerin 2027 yılında da uygulanmaya devam edilmesine karar verildi (657 s. Kanun m.152)."
+      ],
+      "cite": "CB Kararı 12146 · RG 24.12.2026",
+      "kaynak": "mevzuatgov:cb_karar:5:12146",
+      "durum": "bekliyor"
+    },
+    {
+      "id": "2026-12-24-trafik-kollugu-genel-kolluk",
+      "kaynak_tarihi": "2026-12-24",
+      "eklendi": "2026-12-24",
+      "kademe": "sinirda",
+      "baslik": "Otoyol trafik birimleri genel kolluk olarak görevlendirilebilecek",
+      "olgular": [
+        "RG 24.12.2026 S. 33470: otoyollardan sorumlu birimlerdeki trafik kolluğu, sorumluluk sahasıyla sınırlı olmak üzere Bakanın uygun görmesiyle genel kolluk olarak görevlendirilebilir; yayımı tarihinde yürürlükte."
+      ],
+      "cite": "Yönetmelik değişikliği · RG 24.12.2026",
+      "kaynak": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-3.htm",
       "durum": "bekliyor"
     }
   ]

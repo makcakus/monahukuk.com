@@ -1,0 +1,43 @@
+{
+  "topic": "Günün hukuku 24 Aralık 2026: ikinci çocuk doğum yardımı, imalatta SGK prim desteği, 2016 elektrik sayaçları, müstakil evde teras örtüsü, mimar-mühendis sigortası, icra satış giderleri",
+  "slug": "2026-12-24-gunun-hukuku",
+  "silent": false,
+  "fast": true,
+  "sources": [
+    {"label": "Cumhurbaşkanı Kararı 12143, m.1, RG 24.12.2026 S. 33470; 633 s. KHK ek m.4", "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=12143&MevzuatTur=20&MevzuatTertip=5"},
+    {"label": "Cumhurbaşkanı Kararı 12145, RG 24.12.2026 S. 33470; 5510 s. Kanun geçici m.108 ve m.81/1-ı", "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=12145&MevzuatTur=20&MevzuatTertip=5"},
+    {"label": "Elektrik, Su ve Gaz Sayaçları Muayene Yönetmeliği geçici m.3, RG 24.12.2026 S. 33470", "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-4.htm"},
+    {"label": "Planlı Alanlar İmar Yönetmeliğinde Değişiklik, m.4 (57/31), m.6 (59/4-c), m.12, RG 24.12.2026 S. 33470", "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-2.htm"},
+    {"label": "Satış Giderleri Tarifesi, m.3, 9, 10, RG 23.12.2026 S. 33469", "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-4.htm"}
+  ],
+  "scenes": [
+    {"role": "cover", "headline": "Hukukta *6 önemli gelişme*", "art": "adliye",
+     "vo": "Hukukta altı önemli gelişme."},
+    {"role": "body", "heading": "İkinci çocukta *doğum yardımı* 2.000 lira", "art": "kisi",
+     "body": ["Aylık yardım Ocak 2027'den itibaren 2.000, Aralık 2026 için 1.880 lira."],
+     "cite": "CB Kararı 12143 · RG 24.12.2026",
+     "vo": "İkinci çocuk için beş yaşına kadar her ay ödenen doğum yardımı, Ocaktan itibaren iki bin liraya çıkıyor."},
+    {"role": "body", "heading": "İmalatta *5 puanlık* SGK desteği uzatıldı", "art": "para",
+     "body": ["Şartları taşıyan imalat işverenlerine prim indirimi 31 Aralık 2027'ye kadar sürecek."],
+     "cite": "CB Kararı 12145 · RG 24.12.2026",
+     "vo": "İmalat sektöründeki işverenlere sağlanan beş puanlık sigorta primi desteği, iki bin yirmi yedi sonuna kadar uzatıldı."},
+    {"role": "body", "heading": "2016 model elektrik sayaçlarına *muayene şartı*", "art": "kumsaati",
+     "body": ["31 Aralık 2027'ye kadar muayene edilecek ya da değiştirilecek."],
+     "cite": "Sayaç Yön. geçici m.3 · RG 24.12.2026",
+     "vo": "İki bin on altıda piyasaya çıkan veya son muayenesi o yıl yapılan elektrik sayaçları, iki bin yirmi yedi sonuna kadar muayene edilecek ya da değiştirilecek."},
+    {"role": "body", "heading": "Müstakil evin terasına *ruhsatsız* cam panelli örtü", "art": "ev",
+     "body": ["İdareden izin şart; çatı piyesi önündeki terasın %40'ı aşılamayacak."],
+     "cite": "İmar Yön. m.59/4 · RG 24.12.2026",
+     "vo": "Müstakil konutlarda çatı katı önündeki terasa, idareden izin alınarak, yapı ruhsatı olmadan sökülür takılır cam panelli örtü yapılabilecek."},
+    {"role": "body", "heading": "Büyük projede mimar ve mühendise *sigorta zorunluluğu*", "art": "kalkan",
+     "body": ["Mesleki sorumluluk sigortası 1 Ocak 2028'den itibaren ruhsat sürecinde istenecek."],
+     "cite": "İmar Yön. m.57/31 · RG 24.12.2026",
+     "vo": "Yüksek katlı ve büyük binaların belirli projelerini hazırlayan mimar ve mühendisler, iki bin yirmi sekizden itibaren mesleki sorumluluk sigortası yaptıracak."},
+    {"role": "body", "heading": "İcrada satış isteyen gideri *peşin* yatıracak", "art": "tokmak",
+     "body": ["2027 tarifesine göre eksik kalan tutar için 15 günlük süre verilecek."],
+     "cite": "Satış Giderleri Tarifesi · RG 23.12.2026",
+     "vo": "Yirmi üç Aralıkta yayımlanan iki bin yirmi yedi tarifesine göre, icrada satış isteyen kişi giderleri peşin yatıracak. Eksik kalırsa on beş gün süre verilecek."},
+    {"role": "closing", "headline": "Günün hukuku, resmî kaynaktan", "cta": "Takipte kalın.", "source": "Kaynak: Resmî Gazete", "art": "terazi",
+     "vo": "Hepsi resmî kaynaklardan derlendi. Takipte kalın."}
+  ]
+}
