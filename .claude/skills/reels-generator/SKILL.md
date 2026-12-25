@@ -97,8 +97,14 @@ günün haberlerine eklenir.
   tek cümlelik olgular, madde no ile), `cite`, `kaynak` (`resmi_gazete:` ya da `ictihat` id'si),
   `durum`.
 - **Video günü:** önce günün taze haberleri, sonra bekleyen `genis` kademe kayıtlar eklenir (en yeni
-  kaynak tarihli önce). Toplam 10'u geçmez; sesli kipte 5–7 haberi tercih et. `sinirda` kayıtlar
-  yalnızca günün haber sayısı 5'in altında kalırsa dolgu olarak alınır. Birikimden alınan haberin
+  kaynak tarihli önce), ardından bekleyen `sinirda` kayıtlar. Toplam 10'u geçmez.
+- **Eldeki haberler tek videoda birleşir (kullanıcı kuralı 25.12.2026: "7 tane hukuki gelişme varsa
+  7'sini birden tek videoda birleştiririz").** Taze ve bekleyen haberler toplamı 10'a kadar aynı
+  videoya girer; yer varken `sinirda` diye birikimde bekletilmez, "4–6 haber" tercihi uygulanmaz.
+  7+ haberde `vo` haber başına tek kısa cümle (~6–8 sn), toplam ses ~75 sn'yi aşmasın. Birikime
+  yalnızca 10'u aşan haberler ya da video üretilmeyen günün haberleri kalır. Zamanlanmış görev
+  metnindeki eski "sinirda yalnızca 5 haberin altında" ve "4–6'yı tercih et" cümlelerinin yerine
+  bu kural geçerlidir. Birikimden alınan haberin
   metni yeniden getirilmez (kota harcama): `olgular` yeterli kaynaktır; sahnede haberin gününü
   belirt ("Cuma günü yayımlanan…", "22 Kasım'da…"). Kullanılan kayıt `durum: "kullanildi"`,
   `kullanildi: "<reel slug>"` olur.
