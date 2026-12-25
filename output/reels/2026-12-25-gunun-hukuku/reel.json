@@ -1,0 +1,39 @@
+{
+  "topic": "Günün hukuku 25 Aralık 2026: 2027 asgari ücreti, tüketici hakem heyeti sınırı, ikinci el araç satış kısıtlaması, kapıdan satış sınırı, yurt dışı tebligat gideri",
+  "slug": "2026-12-25-gunun-hukuku",
+  "silent": false,
+  "fast": true,
+  "sources": [
+    {"label": "Asgari Ücret Tespit Komisyonu Kararı 2026/1 (22.12.2026), RG 25.12.2026 S. 33471", "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-6-1.pdf"},
+    {"label": "Tüketici hakem heyetleri parasal sınır Tebliği, m.3, 5, RG 25.12.2026 S. 33471", "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-8.htm"},
+    {"label": "Motorlu Kara Taşıtlarının Ticareti Hakkında Yönetmelikte Değişiklik, m.1-3 (geçici m.2, 3), RG 25.12.2026 S. 33471", "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-4.htm"},
+    {"label": "İş Yeri Dışında Kurulan Sözleşmeler parasal sınır Tebliği, m.3-4, RG 25.12.2026 S. 33471", "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-10.htm"},
+    {"label": "Yurt Dışı Tebligat ve İstinabe Tebliği, m.6, 8, 16, RG 25.12.2026 S. 33471", "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-6.htm"}
+  ],
+  "scenes": [
+    {"role": "cover", "headline": "Hukukta *5 önemli gelişme*", "art": "adliye",
+     "vo": "Hukukta beş önemli gelişme."},
+    {"role": "body", "heading": "2027 asgari ücreti *brüt 42.966 lira*", "art": "para",
+     "body": ["Günlük brüt 1.432,20 lira; aylık tutar 30 gün üzerinden, 1 Ocak'tan itibaren."],
+     "cite": "Komisyon Kararı 2026/1 · RG 25.12.2026",
+     "vo": "Asgari ücret kararı Resmî Gazete'de yayımlandı. Bir Ocaktan itibaren günlük brüt bin dört yüz otuz iki lira yirmi kuruş; otuz gün üzerinden aylık brüt kırk iki bin dokuz yüz altmış altı lira."},
+    {"role": "body", "heading": "Tüketici hakem heyetinde sınır *237 bin lira*", "art": "kalkan",
+     "body": ["2027 başvurularında bu tutarın altındaki uyuşmazlıklara il ve ilçe heyetleri bakacak."],
+     "cite": "Hakem Heyeti Tebliği m.3 · RG 25.12.2026",
+     "vo": "İki bin yirmi yedide, değeri iki yüz otuz yedi bin liranın altındaki tüketici uyuşmazlıklarına tüketici hakem heyetleri bakacak."},
+    {"role": "body", "heading": "İkinci el araçta satış kısıtı *4 aya* indi", "art": "araba",
+     "body": ["Kilometre şartı kalktı; araç ticareti yapanlar için kısıt 1 Temmuz 2027'ye uzadı."],
+     "cite": "Araç Ticareti Yön. geçici m.2 · RG 25.12.2026",
+     "vo": "İkinci el araç ticareti yapanlar, ilk tescilinden itibaren dört ay geçmeyen aracı satamayacak. Tavsiye edilen fiyatın üstünde ilan yasağı da bir Temmuz iki bin yirmi yediye uzatıldı."},
+    {"role": "body", "heading": "Kapıdan satışta *alt sınır* 400 lira", "art": "ev",
+     "body": ["2027'de 400 lirayı aşmayan iş yeri dışı satışlara yönetmelik uygulanmayacak."],
+     "cite": "İş Yeri Dışı Tebliği m.3 · RG 25.12.2026",
+     "vo": "Kapıdan satış gibi iş yeri dışında kurulan sözleşmelere ilişkin yönetmelik, yeni yılda dört yüz lirayı aşmayan satışlara uygulanmayacak."},
+    {"role": "body", "heading": "Yurt dışı tebligatta *posta gideri* 900 lira", "art": "belge",
+     "body": ["Bakanlık veya konsolosluk aracılığıyla; KKTC için 500 lira. Başlangıç 1 Ocak 2027."],
+     "cite": "Yurt Dışı Tebligat Tebliği m.6 · 25.12.2026",
+     "vo": "Bakanlık veya konsolosluk aracılığıyla yapılan yurt dışı tebligatlarda posta gideri, bir Ocaktan itibaren dokuz yüz lira. Kuzey Kıbrıs için beş yüz lira."},
+    {"role": "closing", "headline": "Günün hukuku, resmî kaynaktan", "cta": "Takipte kalın.", "source": "Kaynak: Resmî Gazete", "art": "terazi",
+     "vo": "Hepsi resmî kaynaklardan derlendi. Takipte kalın."}
+  ]
+}
