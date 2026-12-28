@@ -97,6 +97,18 @@ def spoken(text):
     return tr_text.spoken(text)
 
 
+# Kullanıcı kuralı 28.12.2026: seslendirme geniş zamanla ("sayılır"), gelecek zamanla değil ("sayılacak").
+FUTURE = re.compile(r"\b(\w+[ae]c[ae]k(?:l[ae]r)?(?:t[ıi]r)?)(?=\s*(?:[.,;:!?]|$))", re.I)
+NOT_VERB = {"alacak", "alacaklar", "gelecek", "yiyecek", "yiyecekler", "içecek", "içecekler"}
+
+
+def check_tense(scenes):
+    bad = [f"sahne {i:02d}: {m}" for i, s in enumerate(scenes, 1)
+           for m in FUTURE.findall(s.get("vo", "")) if m.lower() not in NOT_VERB]
+    if bad:
+        raise Stop("vo geniş zamanla yazılmalı (sayılır, edilir): " + ", ".join(bad))
+
+
 def synth(tts, text, speed):
     sr, pcm = tts.synth(text, speed)
     if len(pcm) < sr // 4:
@@ -119,6 +131,7 @@ def main():
 
     out = a.reel.resolve().parent
     reel = json.loads(a.reel.read_text(encoding="utf-8"))
+    check_tense(reel["scenes"])
     voice = a.voice or default_voice()
     tts = load_model(voice)
     (out / "audio").mkdir(exist_ok=True)

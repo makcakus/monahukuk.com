@@ -2,7 +2,7 @@ Açıklama yazmadan gönderdiğiniz havale ne sayılır? Yargıtay ve Resmî Gaz
 
 • Havale kural olarak borç ödemesi sayılır; aksini gönderen ispatlar (Yargıtay 3. HD, E.2026/2021, 23 Kasım 2026).
 • Mirasçılar arasında miras payı devrinde yazılı sözleşme yeterli (Yargıtay 7. HD, E.2025/6235, 5 Kasım 2026; TMK m. 677).
-• Miras bırakanın bağışladığı taşınmazda saklı pay davasının kabulü onandı (Yargıtay 7. HD, E.2025/6187, 11 Kasım 2026).
+• Miras bırakanın sağlığında yaptığı bağış, koşulları varsa tenkise tabi olur (Yargıtay 7. HD, E.2025/6187, 11 Kasım 2026).
 • Yıkım istenmedikçe el atma davası, tapu iptali davasını beklemez (Yargıtay 7. HD, E.2025/6089, 5 Kasım 2026).
 • Yalnızca organik bağ, grup şirketlerini işçilik alacağından birlikte sorumlu kılmaz (Yargıtay 9. HD, E.2026/6426, 30 Kasım 2026).
 • Yenilendikten sonra yine takipsiz bırakılan işçi davası açılmamış sayılır (Yargıtay 9. HD, E.2026/6346, 23 Kasım 2026).

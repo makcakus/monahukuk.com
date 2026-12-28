@@ -184,6 +184,13 @@ bir tane. Kapanışta vurgu bitiş karesidir, orada `*` yok.
 (`resources/art.json`). Her haber sahnesinde farklı olsun. Yeni konu için `art.json`'a
 yeni çizim eklenebilir (400x400 görünüm kutusu, yalnız çizgi).
 
+**Geniş zaman (kullanıcı kuralı 28.12.2026):** `vo` cümleleri geniş zamanla kurulur: "sayılır, edilir,
+olur, sorumludur, beklenmez". "Sayılacak, edilecek, beklenmeyecek" gibi gelecek zaman KULLANILMAZ. Neden:
+Yargıtay kararlarının çoğu yerleşik içtihadın tekrarıdır (onama); gelecek zaman, içtihat yeni değişmiş izlenimi
+verir. Aynı nedenle "artık", "bundan böyle" yazılmaz. Mevzuatta da geniş zaman: "1 Ocak'ta yürürlüğe girer".
+Yalnız olmuş bir olay geçmiş zamanla söylenir ("genelge yayımlandı"). Kart başlığı, kart satırı ve caption da
+aynı kurala uyar. `tts.py` gelecek zamanlı yüklem bulursa durur.
+
 **Seslendirme (`vo`)**: Konuşulan metin; ekrandakini kelimesi kelimesine okumaz, tamamlar.
 Sahne başına 15–30 kelime, doğal konuşma Türkçesi, kısa cümleler. Rakam, tarih, madde ve
 sıra sayısı, kısaltma ve para yazıyla değil **olduğu gibi** yazılabilir: `scripts/tr_text.py`
