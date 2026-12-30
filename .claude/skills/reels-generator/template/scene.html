@@ -116,9 +116,9 @@ html, body { width: 1080px; height: 1920px; background: var(--paper); overflow: 
 .cover .stage { justify-content: flex-end; }
 /* Tarih profil ızgarasında (hücre ~130 pt, ölçek ~0,12) okunmalı: gün ve ay 160px. Küçültme.
    Font başlıkla aynı: Marcellus (kullanıcı kuralı 30.12.2026). Başka font kullanma. */
-.date { margin: 0 0 42px; color: var(--ink); font-family: "Marcellus", serif; font-weight: 400; line-height: 1; animation: fade .35s ease-out .05s both; }
+.date { width: max-content; margin: 0 0 42px; color: var(--ink); font-family: "Marcellus", serif; font-weight: 400; line-height: 1; animation: fade .35s ease-out .05s both; }
 .date .dm { display: block; font-size: 160px; letter-spacing: 0; white-space: nowrap; width: max-content; }
-.date .yr { display: block; font-size: 84px; letter-spacing: .06em; margin: 12px 0 0 4px; }
+.date .yr { display: block; font-size: 84px; letter-spacing: 0; text-align: right; margin: 6px 0 0; }   /* 6'nın sağ kenarı ay adının son harfiyle hizalı */
 /* A: başlık üstte, gövde altta, ortası boş */
 .layout-A .stage { justify-content: space-between; }
 /* B ve kapanış: optik merkezde tek blok */
@@ -232,6 +232,14 @@ window.fit = function () {
     while (el.offsetWidth > lim && z - 2 >= min) { z -= 2; el.style.fontSize = z + "px"; }
     out.push({ block: el.dataset.block, size: z, lines: 1, limit: 1, ok: el.offsetWidth <= lim });
   });
+  // Yılın son rakamı, ay adının son harfiyle mürekkep kenarından hizalanır (harf içi boşluklar farklıdır).
+  const dm = document.querySelector(".date .dm"), yr = document.querySelector(".date .yr");
+  if (dm && yr) {
+    const c = document.createElement("canvas").getContext("2d");
+    const gap = el => { const g = getComputedStyle(el); c.font = `${g.fontSize} ${g.fontFamily}`;
+      const m = c.measureText(el.textContent); return m.width - m.actualBoundingBoxRight; };
+    yr.style.marginRight = (gap(dm) - gap(yr)).toFixed(1) + "px";
+  }
   const st = document.querySelector(".stage");
   const sr = st.getBoundingClientRect();
   const kids = [...st.children].map(c => c.getBoundingClientRect());

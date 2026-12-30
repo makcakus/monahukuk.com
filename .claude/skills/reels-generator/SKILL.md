@@ -23,6 +23,17 @@ kökünde `output/reels/<slug>/` altına yazılır. Slug biçimi `YYYY-AA-GG-kon
 İlk kullanımda bir kez `bash scripts/setup.sh` çalıştır. Chromium başlamazsa
 README'deki nota bak.
 
+## Kalıcı kurallar (kullanıcı kararı 30.12.2026: her video ve kapak bunlara göre hazırlanır)
+
+Görünüm şablonda hazırdır, değiştirme; teslimden önce kapakta ve kartlarda tek tek kontrol et:
+1. **Kapak tarihi büyük** (profil ızgarasında okunur): gün ve ay 160 px, yıl 84 px.
+2. **Tarihin fontu başlıkla aynı** (Marcellus); kapakta tarih için başka font yok.
+3. **Yıl ay adının altında, sağa yaslı**; son rakamı ay adının son harfiyle hizalı (30 ARALIK / 2026: 6, K'nin altında).
+4. **Çizimler gerçekçi 3B** (`resources/art`), her kartta farklı ve habere uygun; eski çizgi simgelere dönülmez.
+5. **Seslendirme ve metinler geniş zamanda** (edilir, sayılır, olur), "-acak/-ecek" yok.
+6. **Her teslimde üçü birlikte**: reel.mp4, cover.jpg ve sohbete yapıştırılmış caption. Video
+   sonradan düzeltilip yeniden gönderilirse caption da (değişmese bile) yeniden yapıştırılır.
+
 ## 0. Günlük format: "Günün hukuku" bülteni
 
 Her gün 1 reels, **o günün** hukuki gelişmeleri. İçinde **en az 1, en çok 10** haber olur
@@ -167,7 +178,8 @@ onay için durma, hemen render et. Slug biçimi `YYYY-AA-GG-gunun-hukuku`.
 ```
 
 **Kapak tarihi (kullanıcı kuralı 30.12.2026):** tarih profil ızgarasında rahatça okunmalı. Gün ve ay
-160 px (uzun ay adında otomatik en az 128), yıl altında 84 px; slug'dan otomatik basılır. Tarihin
+160 px (uzun ay adında otomatik en az 128), yıl ay adının altında, sağa yaslı 84 px
+(yılın son rakamı ay adının son harfiyle hizalı); slug'dan otomatik basılır. Tarihin
 fontu başlıkla aynıdır (Marcellus), kapakta tarih için başka font kullanılmaz.
 Bu boyutlar küçültülmez.
 

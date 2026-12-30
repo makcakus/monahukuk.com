@@ -116,7 +116,9 @@ def validate(reel, allow_ad):
                 raise Stop(f"{where}: body 1–{max_body} maddelik liste olmalı.")
             if not (s.get("cite") or "").strip():
                 raise Stop(f"{where}: cite (bu haberin resmî kaynağı, ör. 'AYM, E.2025/12') zorunlu.")
-            if s.get("art") and s["art"] not in ART:
+            if not s.get("art"):
+                raise Stop(f"{where}: art (habere uygun çizim) zorunlu. Seçenekler: {', '.join(ART)}")
+            if s["art"] not in ART:
                 raise Stop(f"{where}: art '{s['art']}' yok. Seçenekler: {', '.join(ART)}")
             if s.get("layout") not in (None, "A", "B"):
                 raise Stop(f"{where}: layout A ya da B olmalı.")
