@@ -167,7 +167,8 @@ onay için durma, hemen render et. Slug biçimi `YYYY-AA-GG-gunun-hukuku`.
 ```
 
 **Kapak tarihi (kullanıcı kuralı 30.12.2026):** tarih profil ızgarasında rahatça okunmalı. Gün ve ay
-150 px kalın, yıl altında 58 px; slug'dan otomatik basılır. Bu boyutlar küçültülmez.
+150 px kalın (uzun ay adında otomatik en az 128), yıl altında 58 px; slug'dan otomatik basılır.
+Bu boyutlar küçültülmez.
 
 **Kapak (`cover`)**: Tek cümle, kaydırmayı durdurur; sayı ("6 gelişme") ve en dikkat çekici
 haberin ipucu. Soru, alt başlık ya da gövde yok. En fazla 5 satır.
