@@ -25,7 +25,7 @@ from playwright.sync_api import sync_playwright
 SKILL = Path(__file__).resolve().parent.parent
 FONTS = SKILL / "resources/fonts"
 LOGO = SKILL / "resources/logo.png"
-ART = json.loads((SKILL / "resources/art.json").read_text(encoding="utf-8"))
+ART = {p.stem: p for p in sorted((SKILL / "resources/art").glob("*.webp"))}   # build_art.py üretir
 W, H = 1080, 1920
 HANDLE = "@m.o.n.a.law"
 OUT_FADE = 0.3          # sahne sonu içerik kararması (sn)
@@ -202,16 +202,6 @@ def words_html(text, endmark=False):
     return Markup(" ".join(out)), len(raws)
 
 
-def _pic(inner):
-    """Her çizgiye pathLength=1 ve sıra numarası ver: sahne başında sırayla çizilerek belirir."""
-    n = [0]
-
-    def tag(m):
-        n[0] += 1
-        return f'<{m.group(1)} pathLength="1" style="--k:{n[0]}" '
-    return re.sub(r"<(rect|line|path|circle|ellipse) ", tag, inner)
-
-
 def find_asset(folder, i, exts):
     for ext in exts:
         p = folder / f"{i:02d}{ext}"
@@ -262,7 +252,7 @@ def cover_date(reel):
     y, mo, d = int(m.group(1)), int(m.group(2)), int(m.group(3))
     if not 1 <= mo <= 12:
         return None
-    return f"{d} {TR_MONTHS[mo - 1]} {y}".replace("i", "İ").replace("ı", "I").upper()
+    return f"{d} {TR_MONTHS[mo - 1]}".replace("i", "İ").replace("ı", "I").upper(), str(y)
 
 
 def build_html(env, reel, i, dur, logo_uri, logo_aspect, out):
@@ -288,7 +278,7 @@ def build_html(env, reel, i, dur, logo_uri, logo_aspect, out):
     art = arts[(i - 1) % len(arts)]
     names = list(ART)
     art_name = s.get("art") or ("adliye" if role == "cover" else "terazi" if role == "closing" else names[(i * 5) % len(names)])
-    ctx = dict(art=art, pic=Markup(_pic(ART[art_name])), cite=s.get("cite"),
+    ctx = dict(art=art, pic=ART[art_name].as_uri(), cite=s.get("cite"),
         slug=reel["slug"], role=role, layout=layout, last=(i == n), dur=f"{dur:.3f}",
         folio=f"{i:02d} / {n:02d}", handle=HANDLE, logo=logo_uri, logo_aspect=f"{logo_aspect:.4f}",
         fonts={k: (FONTS / v).as_uri() for k, v in FONT_FILES.items()},

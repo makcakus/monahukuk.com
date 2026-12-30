@@ -166,6 +166,9 @@ onay için durma, hemen render et. Slug biçimi `YYYY-AA-GG-gunun-hukuku`.
 }
 ```
 
+**Kapak tarihi (kullanıcı kuralı 30.12.2026):** tarih profil ızgarasında rahatça okunmalı. Gün ve ay
+150 px kalın, yıl altında 58 px; slug'dan otomatik basılır. Bu boyutlar küçültülmez.
+
 **Kapak (`cover`)**: Tek cümle, kaydırmayı durdurur; sayı ("6 gelişme") ve en dikkat çekici
 haberin ipucu. Soru, alt başlık ya da gövde yok. En fazla 5 satır.
 
@@ -179,10 +182,14 @@ Haberi anlat, yorum yapma, tavsiye verme.
 **Vurgu**: Başlıkta `*kelime*` o sahnenin vurgusudur (altın, italik), sahne başına en fazla
 bir tane. Kapanışta vurgu bitiş karesidir, orada `*` yok.
 
-**Görsel (`art`)**: Konuya uygun çizgi illüstrasyonu: `adliye`, `terazi`, `tokmak`, `belge`,
-`kumsaati`, `ev`, `para`, `kalkan`, `kilit`, `araba`, `telefon`, `kisi`, `canta`
-(`resources/art.json`). Her haber sahnesinde farklı olsun. Yeni konu için `art.json`'a
-yeni çizim eklenebilir (400x400 görünüm kutusu, yalnız çizgi).
+**Görsel (`art`)**: Konuya uygun gerçekçi 3B çizim (kullanıcı kararı 30.12.2026; eski altın çizgi
+simgelerin yerini aldı). `resources/art/<ad>.webp`: `adliye`, `terazi`, `tokmak`, `belge`, `kumsaati`,
+`ev`, `para`, `kalkan`, `kilit`, `araba`, `telefon`, `kisi` (kimlik kartı), `canta`, `saglik`
+(stetoskop), `tren`, `drone`. Her haber sahnesinde farklı ve **habere birebir uygun** olsun: gerçekçi
+çizimde uyumsuzluk göze batar (tren haberine araba konmaz). Uygun çizim yoksa `belge`, `tokmak` ya da
+`kalkan` gibi genel olanı seç. Yeni çizim `scripts/build_art.py`'ye model olarak eklenir (Blender `bpy`,
+kurulum dosyanın başında; günlük rutinde ÇALIŞTIRILMAZ). Çizimin boyutu metne göre otomatik: metin
+kısaysa çizim büyür.
 
 **Geniş zaman (kullanıcı kuralı 28.12.2026):** `vo` cümleleri geniş zamanla kurulur: "sayılır, edilir,
 olur, sorumludur, beklenmez". "Sayılacak, edilecek, beklenmeyecek" gibi gelecek zaman KULLANILMAZ. Neden:
@@ -248,9 +255,9 @@ python3 .claude/skills/reels-generator/scripts/tts.py output/reels/<slug>/reel.j
 
 ## 3. Görsel ve hareket (hepsi kodla, kredisiz)
 
-Her haber sahnesinde konuya uygun bir altın çizgi illüstrasyonu (bölüm 1, `art`) sahne
-başında çizilerek belirir ve yavaşça süzülür; arkada ince bir sütun dizisi ve hafif ışık
-vardır. Yazı kelime kelime belirir, sahne sonunda içerik kararır, sabit öğeler kıpırdamaz.
+Her haber sahnesinde konuya uygun, 3B modelden üretilmiş gerçekçi bir çizim (bölüm 1, `art`)
+belirir ve yavaşça süzülür; arkasında yumuşak bir ışık ve ince bir sütun dizisi vardır. Yazı kelime
+kelime belirir, sahne sonunda içerik kararır, sabit öğeler kıpırdamaz.
 AI görseli kullanılmaz (Higgsfield dahil). Sahneye `images/NN.jpg` konursa şablon onu
 koyulaştırıp arka plan olarak kullanır; bu elle sağlanan görsel içindir.
 
@@ -308,7 +315,7 @@ isterse `reel.json`'a `"silent": true` ekle. Bu kipte: ses (`tts.py`) gerekmez, 
 Haber sahnesinde `body` 1–3 maddelik kısa paragraflardır (sarılır, her biri en çok 3 satır,
 toplam ~40–50 kelime); sahne süresi ekrandaki metnin okunma hızından (~3,6 kelime/sn) hesaplanır.
 Açıklama kaynak metinde olan olgularla sınırlıdır: karar tarihi, madde, miktar, süre, sonuç.
-Yerleşim C otomatik uygulanır (küçük çizim üstte, başlık ve paragraflar altta).
+Yerleşim C otomatik uygulanır (çizim üstte, başlık ve paragraflar altta).
 
 ### Sabit süreli hızlı kip (`"timing"`)
 
@@ -368,4 +375,4 @@ Koyu kâğıda basılmış bir dergi sayfası. Canva şablonu değil.
   Kelimeler 85 ms arayla gelir, sahne sonunda içerik 0,3 sn'de kararır. Sabit öğeler
   hiç kıpırdamaz.
 - Yasak: emoji, gölge, kutu, kart, yuvarlak köşe, filigran ve reel.json dışındaki her metin
-  (folio ile alt bilgi hariç). Çizgi illüstrasyonu ve ince ışık serbest.
+  (folio ile alt bilgi hariç). 3B çizim (`resources/art`) ve ince ışık serbest.
