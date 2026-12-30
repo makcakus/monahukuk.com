@@ -167,7 +167,8 @@ onay için durma, hemen render et. Slug biçimi `YYYY-AA-GG-gunun-hukuku`.
 ```
 
 **Kapak tarihi (kullanıcı kuralı 30.12.2026):** tarih profil ızgarasında rahatça okunmalı. Gün ve ay
-150 px kalın (uzun ay adında otomatik en az 128), yıl altında 58 px; slug'dan otomatik basılır.
+160 px (uzun ay adında otomatik en az 128), yıl altında 84 px; slug'dan otomatik basılır. Tarihin
+fontu başlıkla aynıdır (Marcellus), kapakta tarih için başka font kullanılmaz.
 Bu boyutlar küçültülmez.
 
 **Kapak (`cover`)**: Tek cümle, kaydırmayı durdurur; sayı ("6 gelişme") ve en dikkat çekici

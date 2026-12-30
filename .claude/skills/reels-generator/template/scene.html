@@ -114,10 +114,11 @@ html, body { width: 1080px; height: 1920px; background: var(--paper); overflow: 
 
 /* Kapak: başlık sol altta, çizginin üstüne oturur; üstünde tarih satırı */
 .cover .stage { justify-content: flex-end; }
-/* Tarih profil ızgarasında (hücre ~130 pt, ölçek ~0,12) okunmalı: gün ve ay 150px. Küçültme. */
-.date { margin: 0 0 42px; color: var(--ink); font-family: "Mulish", sans-serif; line-height: 1; animation: fade .35s ease-out .05s both; }
-.date .dm { display: block; font-size: 150px; font-weight: 800; letter-spacing: -.01em; white-space: nowrap; width: max-content; }
-.date .yr { display: block; font-size: 58px; font-weight: 700; letter-spacing: .3em; margin: 14px 0 0 6px; }
+/* Tarih profil ızgarasında (hücre ~130 pt, ölçek ~0,12) okunmalı: gün ve ay 160px. Küçültme.
+   Font başlıkla aynı: Marcellus (kullanıcı kuralı 30.12.2026). Başka font kullanma. */
+.date { margin: 0 0 42px; color: var(--ink); font-family: "Marcellus", serif; font-weight: 400; line-height: 1; animation: fade .35s ease-out .05s both; }
+.date .dm { display: block; font-size: 160px; letter-spacing: 0; white-space: nowrap; width: max-content; }
+.date .yr { display: block; font-size: 84px; letter-spacing: .06em; margin: 12px 0 0 4px; }
 /* A: başlık üstte, gövde altta, ortası boş */
 .layout-A .stage { justify-content: space-between; }
 /* B ve kapanış: optik merkezde tek blok */
