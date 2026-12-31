@@ -1,0 +1,164 @@
+{
+  "topic": "Günün hukuku 31 Aralık 2026: muayene katılım payı, akaryakıt ÖTV'si, doğal gaz bağlantı bedeli, işyerinde şok cihazı, esnaf kredisi, mikro tarım kredisi, kırsal hibe, iştirak hissesi istisnası, teknopark teşviki, davayı kabul",
+  "slug": "2026-12-31-gunun-hukuku",
+  "silent": false,
+  "fast": true,
+  "sources": [
+    {
+      "label": "SUT değişikliği m.3, m.110 (SUT m.1.8.1), RG 31.12.2026 S. 33477",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-23.pdf"
+    },
+    {
+      "label": "12186 sayılı CB Kararı (fihrist başlığı; ÖTV K. m.12/5), RG 31.12.2026",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-4.pdf"
+    },
+    {
+      "label": "EPDK Kurul Kararı 15211 m.1, 3, 4, RG 31.12.2026",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-25.pdf"
+    },
+    {
+      "label": "İşyerlerinde Acil Durumlar Hakkında Yönetmelik değişikliği (m.5/1-ı, geçici m.4), RG 31.12.2026",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-16.htm"
+    },
+    {
+      "label": "12192 sayılı CB Kararı, RG 31.12.2026",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-10.pdf"
+    },
+    {
+      "label": "12190 sayılı CB Kararı m.3, m.8, Ek-1, RG 31.12.2026",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=12190&MevzuatTur=20&MevzuatTertip=5"
+    },
+    {
+      "label": "12195 sayılı CB Kararı m.6, RG 31.12.2026",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=12195&MevzuatTur=20&MevzuatTertip=5"
+    },
+    {
+      "label": "12188 sayılı CB Kararı m.1; KVK m.5/1-e, RG 31.12.2026",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=12188&MevzuatTur=20&MevzuatTertip=5"
+    },
+    {
+      "label": "12189 sayılı CB Kararı m.1, RG 31.12.2026",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=12189&MevzuatTur=20&MevzuatTertip=5"
+    },
+    {
+      "label": "Yargıtay 3. HD E. 2026/5909 K. 2026/4804, 15.09.2026, RG 31.12.2026",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-26.pdf"
+    }
+  ],
+  "scenes": [
+    {
+      "role": "cover",
+      "headline": "Hukukta *10 önemli gelişme*",
+      "art": "adliye",
+      "vo": "Hukukta on önemli gelişme."
+    },
+    {
+      "role": "body",
+      "heading": "Muayene katılım payı özel hastanede *100 lira*",
+      "art": "saglik",
+      "body": [
+        "İkinci basamak devlet hastanesinde 50 lira; aile hekimi sevkinde yarısı alınır."
+      ],
+      "cite": "SUT m. 1.8.1 · RG 31.12.2026",
+      "vo": "Bir Ocak'tan itibaren muayene katılım payı özel hastanede yüz lira, aile hekimi sevkiyle bunun yarısıdır."
+    },
+    {
+      "role": "body",
+      "heading": "Akaryakıt ÖTV'sinde *ocak güncellemesi* uygulanmaz",
+      "art": "araba",
+      "body": [
+        "Üretici fiyat endeksine bağlı altı aylık artış, Ocak-Haziran 2027'de devreye girmez."
+      ],
+      "cite": "CB Kararı 12186 · RG 31.12.2026",
+      "vo": "Akaryakıttan alınan ÖTV'de enflasyona bağlı güncelleme, iki bin yirmi yedinin ilk yarısında uygulanmaz."
+    },
+    {
+      "role": "body",
+      "heading": "Doğal gaz abone bağlantısı en çok *10.492 lira*",
+      "art": "ev",
+      "body": [
+        "2027 üst sınırıdır, KDV hariçtir; kombi için güvence bedeli 5.329 liradır."
+      ],
+      "cite": "EPDK Kararı 15211 · RG 31.12.2026",
+      "vo": "Doğal gaz abone bağlantı bedeli, iki bin yirmi yedide en çok on bin dört yüz doksan iki liradır."
+    },
+    {
+      "role": "body",
+      "heading": "Büyük işyerlerinde *otomatik şok cihazı* zorunlu",
+      "art": "kalkan",
+      "body": [
+        "500 ve üzeri çalışanda 1 Ocak 2027; 100 çalışana kadar kademeli uygulanır."
+      ],
+      "cite": "Acil Durumlar Yön. · RG 31.12.2026",
+      "vo": "Beş yüz ve üzeri çalışanı olan işyerinde, bir Ocak'tan itibaren otomatik şok cihazı bulundurulur."
+    },
+    {
+      "role": "body",
+      "heading": "Esnaf kredisinde kesinti *yüzde 2'yi* aşamaz",
+      "art": "para",
+      "body": [
+        "Halkbank kredilerinde ücret ve komisyon toplamı sınırlanır; bloke tutarlar hariçtir."
+      ],
+      "cite": "CB Kararı 12192 · RG 31.12.2026",
+      "vo": "Hazine destekli esnaf kredisinde kesinti, ücret ve komisyon toplamı, kredinin yüzde ikisini aşamaz."
+    },
+    {
+      "role": "body",
+      "heading": "Mikro tarım üretimine *500 bin lira* faizsiz kredi",
+      "art": "canta",
+      "body": [
+        "Üst limit 500.000 liradır; bitkisel ve hayvansal üretimde faiz indirimi yüzde 100'dür."
+      ],
+      "cite": "CB Kararı 12190 · RG 31.12.2026",
+      "vo": "Mikro ölçekli tarımsal üretimde, beş yüz bin liraya kadar kredinin faizinin tamamı Hazinece karşılanır."
+    },
+    {
+      "role": "body",
+      "heading": "Kırsal yatırıma *yüzde 70'e varan* hibe",
+      "art": "kisi",
+      "body": [
+        "Bütçenin en az yüzde 20'si kadın ve genç girişimcilere ayrılır."
+      ],
+      "cite": "CB Kararı 12195 · RG 31.12.2026",
+      "vo": "Kırsal kalkınma yatırımlarına, üç yıl boyunca yüzde elli ile yüzde yetmiş arasında hibe verilir."
+    },
+    {
+      "role": "body",
+      "heading": "Şirketin hisse satış kazancında *istisna sıfırlanır*",
+      "art": "belge",
+      "body": [
+        "En az iki yıl elde tutulan iştirak hisselerinin satış kazancını kapsar."
+      ],
+      "cite": "CB Kararı 12188 · RG 31.12.2026",
+      "vo": "Şirketlerin iştirak hissesi satış kazancında, kurumlar vergisi istisnası oranı yüzde sıfır olur."
+    },
+    {
+      "role": "body",
+      "heading": "Teknopark dışında çalışmada teşvik oranı *yüzde 80*",
+      "art": "kumsaati",
+      "body": [
+        "1 Nisan 2027'de başlar; o tarihe kadar bilişimde yüzde 100, diğerlerinde 75'tir."
+      ],
+      "cite": "CB Kararı 12189 · RG 31.12.2026",
+      "vo": "Teknopark ve Ar-Ge personelinin dışarıda çalışmasında vergi teşviki oranı, bir Nisan'dan itibaren yüzde seksendir."
+    },
+    {
+      "role": "body",
+      "heading": "Davayı kabul, *sonradan artırılan* tutarı kapsamaz",
+      "art": "tokmak",
+      "body": [
+        "Islahla artırılan kısım için yargılamaya devam edilir."
+      ],
+      "cite": "Yargıtay 3. HD E. 2026/5909 · RG 31.12.2026",
+      "vo": "Yargıtay'a göre davalının davayı kabulü, ıslahla sonradan artırılan tutarı kapsamaz."
+    },
+    {
+      "role": "closing",
+      "headline": "Günün hukuku, resmî kaynaktan",
+      "cta": "Takipte kalın.",
+      "source": "Kaynak: Resmî Gazete",
+      "art": "terazi",
+      "vo": "Hepsi resmî kaynaklardan derlendi. Takipte kalın."
+    }
+  ]
+}
