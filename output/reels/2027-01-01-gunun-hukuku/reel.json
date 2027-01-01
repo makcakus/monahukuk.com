@@ -1,0 +1,156 @@
+{
+  "topic": "Günün hukuku 1 Ocak 2027: yurt dışı çıkış harcı, pasaport harcı, telefon kullanım izni harcı, MTV, gelir vergisi tarifesi, kira istisnası, emlak vergisi değerleri, miras istisnası, fatura sınırı, dava başvurma harcı",
+  "slug": "2027-01-01-gunun-hukuku",
+  "silent": false,
+  "fast": true,
+  "sources": [
+    {
+      "label": "Yurt Dışına Çıkış Harcı Uygulama Genel Tebliği değişikliği (Seri 2) m.1, RG 31.12.2026 S. 33477 (5. Mükerrer)",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M5-9.pdf"
+    },
+    {
+      "label": "Harçlar Kanunu Genel Tebliği (Seri 100): (6) sayılı tarife pasaport; (8) sayılı tarife VIII telefon; (1) sayılı tarife başvurma harcı, RG 31.12.2026 S. 33477 (5. Mükerrer)",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M5-18.pdf"
+    },
+    {
+      "label": "Değerli Kağıtlar Tebliği (Sıra 103) m.3, RG 31.12.2026 S. 33477 (5. Mükerrer)",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M5-8.pdf"
+    },
+    {
+      "label": "MTV Genel Tebliği (Seri 59) m.3, m.4, RG 31.12.2026 S. 33477 (5. Mükerrer)",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M5-15.pdf"
+    },
+    {
+      "label": "Gelir Vergisi Genel Tebliği (Seri 337) m.3, RG 31.12.2026 S. 33477 (5. Mükerrer)",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M5-20.pdf"
+    },
+    {
+      "label": "Emlak Vergisi Kanunu Genel Tebliği (Seri 91) m.3, RG 31.12.2026 S. 33477 (5. Mükerrer)",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M5-17.pdf"
+    },
+    {
+      "label": "Veraset ve İntikal Vergisi Kanunu Genel Tebliği (Seri 58) m.3, RG 31.12.2026 S. 33477 (5. Mükerrer)",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M5-13.pdf"
+    },
+    {
+      "label": "VUK Genel Tebliği (Sıra 602) eki liste, VUK m.232, RG 31.12.2026 S. 33477 (5. Mükerrer)",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M5-22.pdf"
+    }
+  ],
+  "scenes": [
+    {
+      "role": "cover",
+      "headline": "Hukukta *10 önemli gelişme*",
+      "art": "adliye",
+      "vo": "Hukukta on önemli gelişme."
+    },
+    {
+      "role": "body",
+      "heading": "Yurt dışına çıkış harcı *1.590 lira*",
+      "art": "canta",
+      "body": [
+        "Önceki tutar 1.250 liraydı; yeni tutar 1 Ocak 2027'den itibaren uygulanır."
+      ],
+      "cite": "Çıkış Harcı Tebliği m. 1 · RG 31.12.2026",
+      "vo": "Yurt dışına çıkış harcı, bir Ocak'tan itibaren bin beş yüz doksan liradır."
+    },
+    {
+      "role": "body",
+      "heading": "Uzun süreli pasaporta *17.142,50 lira* harç",
+      "art": "kisi",
+      "body": [
+        "Üç yıldan uzun süreli pasaport içindir; defter bedeli 1.727 lira ayrıca alınır."
+      ],
+      "cite": "Harçlar Tebliği 100 · RG 31.12.2026",
+      "vo": "Üç yıldan uzun süreli pasaportta harç, on yedi bin yüz kırk iki lira elli kuruştur."
+    },
+    {
+      "role": "body",
+      "heading": "Yurt dışından getirilen telefona *69.358 lira* harç",
+      "art": "telefon",
+      "body": [
+        "Kişisel kullanım izni içindir; harç ödenmeden cihaz kayıt altına alınmaz."
+      ],
+      "cite": "Harçlar Tebliği 100 · RG 31.12.2026",
+      "vo": "Yurt dışından getirilen telefonun kullanım izni harcı, altmış dokuz bin üç yüz elli sekiz liradır."
+    },
+    {
+      "role": "body",
+      "heading": "Motorlu taşıtlar vergisi *yüzde 27,83* artar",
+      "art": "araba",
+      "body": [
+        "1301-1600 cm³, 1-3 yaş otomobilde yıllık tutar 12.803 liradan başlar."
+      ],
+      "cite": "MTV Tebliği 59 m. 4 · RG 31.12.2026",
+      "vo": "Motorlu taşıtlar vergisi, bir Ocak'tan itibaren yüzde yirmi yedi virgül seksen üç artar."
+    },
+    {
+      "role": "body",
+      "heading": "Gelir vergisinde ilk dilim *240 bin lira*",
+      "art": "para",
+      "body": [
+        "Bu tutara kadar oran yüzde 15'tir; 500 bin liraya kadar yüzde 20 uygulanır."
+      ],
+      "cite": "GVK Tebliği 337 m. 3 · RG 31.12.2026",
+      "vo": "Gelir vergisinde yüzde on beşlik ilk dilim, iki yüz kırk bin liraya kadar uygulanır."
+    },
+    {
+      "role": "body",
+      "heading": "Konut kirasında vergi istisnası *74 bin lira*",
+      "art": "kilit",
+      "body": [
+        "2027'de elde edilen mesken kira gelirlerine uygulanır."
+      ],
+      "cite": "GVK Tebliği 337 m. 3 · RG 31.12.2026",
+      "vo": "Konut kira gelirinde vergi istisnası, iki bin yirmi yedi için yetmiş dört bin liradır."
+    },
+    {
+      "role": "body",
+      "heading": "Emlak vergisi değerleri *yüzde 27,83* artar",
+      "art": "ev",
+      "body": [
+        "2027 değeri, 2026 vergi değeri üzerinden hesaplanır."
+      ],
+      "cite": "Emlak Vergisi Tebliği 91 · RG 31.12.2026",
+      "vo": "Ev, arsa ve arazilerin emlak vergisi değeri, yeniden değerleme oranında artırılır."
+    },
+    {
+      "role": "body",
+      "heading": "Mirasta eş ve çocuğa *3,7 milyon lira* istisna",
+      "art": "kalkan",
+      "body": [
+        "Her birinin payı için 3.716.191 liradır; çocuk yoksa eşe 7.436.951 lira uygulanır."
+      ],
+      "cite": "Veraset Tebliği 58 m. 3 · RG 31.12.2026",
+      "vo": "Mirasta eş ve çocukların her biri için vergi istisnası, yaklaşık üç milyon yedi yüz bin liradır."
+    },
+    {
+      "role": "body",
+      "heading": "*15 bin lirayı* aşan satışta fatura zorunlu",
+      "art": "belge",
+      "body": [
+        "Bu tutarın altındaki satışta da müşteri isterse fatura verilir."
+      ],
+      "cite": "VUK m. 232, Tebliğ 602 · RG 31.12.2026",
+      "vo": "Bedeli on beş bin lirayı aşan satışta fatura düzenlenir."
+    },
+    {
+      "role": "body",
+      "heading": "Asliye mahkemesinde başvurma harcı *935,70 lira*",
+      "art": "tokmak",
+      "body": [
+        "Sulh mahkemesinde 428,40; Anayasa Mahkemesine başvuruda 7.700,60 liradır."
+      ],
+      "cite": "Harçlar Tebliği 100 · RG 31.12.2026",
+      "vo": "Asliye mahkemesinde dava açarken başvurma harcı, dokuz yüz otuz beş lira yetmiş kuruştur."
+    },
+    {
+      "role": "closing",
+      "headline": "Günün hukuku, resmî kaynaktan",
+      "cta": "Takipte kalın.",
+      "source": "Kaynak: Resmî Gazete",
+      "art": "terazi",
+      "vo": "Hepsi resmî kaynaklardan derlendi. Takipte kalın."
+    }
+  ]
+}

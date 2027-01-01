@@ -387,6 +387,105 @@
       "kaynak": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-15.htm",
       "durum": "kullanildi",
       "kullanildi": "2026-12-26-gunun-hukuku"
+    },
+    {
+      "id": "2026-12-31-surucu-belgesi-harci",
+      "kaynak_tarihi": "2026-12-31",
+      "eklendi": "2027-01-01",
+      "kademe": "genis",
+      "baslik": "B sınıfı sürücü belgesi harcı 8.634,40 lira",
+      "olgular": [
+        "Harçlar Kanunu Genel Tebliği (Seri 100), sürücü belgesi harçları: A sınıfı (A1, A2 dahil) 2.863,20 TL; B sınıfı 8.634,40 TL; uluslararası 5.752,40 TL.",
+        "Değerli Kağıtlar Tebliği (Sıra 103) m.3: sürücü belgesi bedeli 2.160 TL; değiştirmede T.C. kimlik kartı 281 TL, kayıpta 562 TL; aile cüzdanı 1.537 TL.",
+        "1/1/2027'den itibaren uygulanır."
+      ],
+      "cite": "Harçlar Tebliği 100 · RG 31.12.2026",
+      "kaynak": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M5-18.pdf",
+      "durum": "bekliyor"
+    },
+    {
+      "id": "2026-12-31-oiv-yeni-hat",
+      "kaynak_tarihi": "2026-12-31",
+      "eklendi": "2027-01-01",
+      "kademe": "genis",
+      "baslik": "Yeni mobil hatta özel iletişim vergisi 890 lira",
+      "olgular": [
+        "ÖİV Genel Tebliği (Seri 25) m.1: mobil telefon aboneliğinin ilk tesisinde alınan maktu vergi 1/1/2027'den itibaren 890 TL; operatör değişikliği hariçtir."
+      ],
+      "cite": "ÖİV Tebliği 25 m. 1 · RG 31.12.2026",
+      "kaynak": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M5-12.pdf",
+      "durum": "bekliyor"
+    },
+    {
+      "id": "2026-12-31-oda-aidati",
+      "kaynak_tarihi": "2026-12-31",
+      "eklendi": "2027-01-01",
+      "kademe": "genis",
+      "baslik": "Esnaf odası aidatı asgari ücrete oranlanır",
+      "olgular": [
+        "Yönetmelik m.7: kayıt ücreti ve yıllık aidat büyükşehirlerde asgari ücretin (aylık brüt) %15'i, diğer illerde %12'si; engelli esnaf, gaziler, şehit ve gazi dul-yetimleri ile vergiden muaf esnafta %10.",
+        "m.6/2: aynı odaya kayıtlı birden fazla meslek için tek aidat alınır.",
+        "Yayımı tarihinde (31/12/2026) yürürlükte."
+      ],
+      "cite": "Esnaf Aidat Yön. m. 7 · RG 31.12.2026",
+      "kaynak": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M5-6.pdf",
+      "durum": "bekliyor"
+    },
+    {
+      "id": "2026-12-31-cevre-temizlik-vergisi",
+      "kaynak_tarihi": "2026-12-31",
+      "eklendi": "2027-01-01",
+      "kademe": "genis",
+      "baslik": "Konutta çevre temizlik vergisi metreküp başına 5 lira",
+      "olgular": [
+        "Belediye Gelirleri Kanunu Genel Tebliği (Seri 60) m.3: konutlarda su tüketimi esas alınır; büyükşehirde metreküp başına 5,00 TL, diğer belediyelerde 3,80 TL; 1/1/2027'den itibaren."
+      ],
+      "cite": "Çevre Temizlik Tebliği 60 · RG 31.12.2026",
+      "kaynak": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M5-16.pdf",
+      "durum": "bekliyor"
+    },
+    {
+      "id": "2026-12-31-otv-asgari-maktu-otomobil",
+      "kaynak_tarihi": "2026-12-31",
+      "eklendi": "2027-01-01",
+      "kademe": "genis",
+      "baslik": "Otomobilde en az 127.800 lira ÖTV",
+      "olgular": [
+        "ÖTV (II) Sayılı Liste Tebliği değişikliği (Seri 18) m.2: 87.03 G.T.İ.P. araçlarda nispi orana göre hesaplanan vergi, asgari maktu tutar olan 127.800 TL'den (L sınıfında 38.300 TL) az olamaz; 1/1/2027.",
+        "m.1: 2.873.900 TL ibareleri 3.673.700 TL oldu (tebliğin II/C bölümleri)."
+      ],
+      "cite": "ÖTV Tebliği 18 m. 2 · RG 31.12.2026",
+      "kaynak": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M5-11.pdf",
+      "durum": "bekliyor"
+    },
+    {
+      "id": "2026-12-31-yabanci-calisma-izni-harci",
+      "kaynak_tarihi": "2026-12-31",
+      "eklendi": "2027-01-01",
+      "kademe": "genis",
+      "baslik": "Yabancıya bir yıllık çalışma izni harcı 16.074,40 lira",
+      "olgular": [
+        "Harçlar Kanunu Genel Tebliği (Seri 100), (6) sayılı tarife IV: süreli çalışma izni 1 yıla kadar 16.074,40 TL; süresiz ve bağımsız çalışma izni 160.812,90 TL.",
+        "Değerli Kağıtlar Tebliği m.3: ikamet izni ve yabancı çalışma izni belge bedeli 1.232 TL."
+      ],
+      "cite": "Harçlar Tebliği 100 · RG 31.12.2026",
+      "kaynak": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M5-18.pdf",
+      "durum": "bekliyor"
+    },
+    {
+      "id": "2026-12-31-mahkeme-yazi-isleri-yonetmelikleri",
+      "kaynak_tarihi": "2026-12-31",
+      "eklendi": "2027-01-01",
+      "kademe": "sinirda",
+      "baslik": "Mahkeme yazı işleri yönetmelikleri yenilendi",
+      "olgular": [
+        "Hukuk mahkemeleri yazı işleri yönetmeliği: dava fizikî olarak mesai saati sonuna, elektronik ortamda gün sonuna kadar açılabilir; kanun yolu başvurusunda aynı kural geçerlidir.",
+        "Elektronik işlemde süre gün sonunda (saat 00.00'a kadar) biter.",
+        "m.102: yayımı tarihinde (31/12/2026) yürürlükte. Ceza mahkemeleri ve başsavcılıklar için ayrı yönetmelik aynı sayıda."
+      ],
+      "cite": "Yazı İşleri Yön. · RG 31.12.2026",
+      "kaynak": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M6-2.htm",
+      "durum": "bekliyor"
     }
   ]
 }
