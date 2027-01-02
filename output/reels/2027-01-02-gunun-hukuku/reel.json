@@ -1,0 +1,164 @@
+{
+  "topic": "Günün hukuku 2 Ocak 2027: ehliyet harcı, yeni hat vergisi, çevre temizlik vergisi, asgari ÖTV, taksi KDV'si, esnaf aidatı, e-Arşiv sınırı, çalışma izni harcı, kamu kreşi, elektronik dava",
+  "slug": "2027-01-02-gunun-hukuku",
+  "silent": false,
+  "fast": true,
+  "sources": [
+    {
+      "label": "Harçlar Kanunu Genel Tebliği (Seri 100), sürücü belgesi ve çalışma izni harçları, RG 31.12.2026 S. 33477 (5. Mükerrer)",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M5-18.pdf"
+    },
+    {
+      "label": "Muhasebat Genel Müdürlüğü Genel Tebliği (Sıra 103) Değerli Kağıtlar, RG 31.12.2026 S. 33477 (5. Mükerrer)",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M5-8.pdf"
+    },
+    {
+      "label": "Özel İletişim Vergisi Genel Tebliği (Seri 25) m.1",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M5-12.pdf"
+    },
+    {
+      "label": "Belediye Gelirleri Kanunu Genel Tebliği (Seri 60) m.3",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M5-16.pdf"
+    },
+    {
+      "label": "ÖTV (II) Sayılı Liste Tebliği değişikliği (Seri 18) m.2",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M5-11.pdf"
+    },
+    {
+      "label": "KDV Genel Uygulama Tebliği değişikliği (Seri 59) m.9; 12144 sayılı Cumhurbaşkanı Kararı, RG 24.12.2026 S. 33470",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M5-14.pdf"
+    },
+    {
+      "label": "Esnaf ve Sanatkârların Kayıt Ücreti ve Yıllık Aidat Yönetmeliği değişikliği m.3",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M5-6.pdf"
+    },
+    {
+      "label": "VUK Genel Tebliği (Sıra 603) m.1",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M5-23.pdf"
+    },
+    {
+      "label": "Kamu Sosyal Tesislerine İlişkin Tebliğ (2027-1) m.5",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M5-7.pdf"
+    },
+    {
+      "label": "Hukuk Mahkemeleri Yazı İşleri Yönetmeliği m.55/8, RG 31.12.2026 S. 33477 (6. Mükerrer)",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M6-2.htm"
+    }
+  ],
+  "scenes": [
+    {
+      "role": "cover",
+      "headline": "Hukukta *10 önemli gelişme*",
+      "art": "adliye",
+      "vo": "Hukukta on önemli gelişme."
+    },
+    {
+      "role": "body",
+      "heading": "B sınıfı ehliyet harcı *8.634,40 lira*",
+      "art": "kisi",
+      "body": [
+        "Motosiklet için A sınıfında harç 2.863,20 liradır; belge bedeli 2.160 lira ayrıca alınır."
+      ],
+      "cite": "Harçlar Tebliği 100 · RG 31.12.2026",
+      "vo": "B sınıfı sürücü belgesinin harcı, sekiz bin altı yüz otuz dört lira kırk kuruştur."
+    },
+    {
+      "role": "body",
+      "heading": "Yeni telefon hattında vergi *890 lira*",
+      "art": "telefon",
+      "body": [
+        "Özel iletişim vergisi ilk tesiste alınır; operatör değişikliğinde alınmaz."
+      ],
+      "cite": "ÖİV Tebliği 25 m. 1 · RG 31.12.2026",
+      "vo": "Yeni açılan cep telefonu hattında özel iletişim vergisi, sekiz yüz doksan liradır."
+    },
+    {
+      "role": "body",
+      "heading": "Çöp vergisi metreküp başına *5 lira*",
+      "art": "ev",
+      "body": [
+        "Konutta su tüketimine göre hesaplanır; büyükşehir dışında 3,80 liradır."
+      ],
+      "cite": "Çevre Temizlik Tebliği 60 · RG 31.12.2026",
+      "vo": "Büyükşehirde konutun çevre temizlik vergisi, su tüketiminin metreküpü başına beş liradır."
+    },
+    {
+      "role": "body",
+      "heading": "Otomobilde ÖTV *127.800 liradan* az olmaz",
+      "art": "araba",
+      "body": [
+        "Orana göre çıkan vergi daha düşükse bu asgari tutar uygulanır."
+      ],
+      "cite": "ÖTV Tebliği 18 m. 2 · RG 31.12.2026",
+      "vo": "Otomobilde özel tüketim vergisi, en az yüz yirmi yedi bin sekiz yüz lira olarak uygulanır."
+    },
+    {
+      "role": "body",
+      "heading": "Taksi işletmecisine *yüzde 1,5* KDV oranı",
+      "art": "para",
+      "body": [
+        "Hasılatın tamamı taksi mali cihazla belgelenir; 1 Ocak 2027'de yürürlüğe girer."
+      ],
+      "cite": "KDV Tebliği 59 m. 9 · RG 31.12.2026",
+      "vo": "Taksi işletmecisi, katma değer vergisini isterse hasılatının yüzde bir buçuğu üzerinden hesaplar."
+    },
+    {
+      "role": "body",
+      "heading": "Esnaf odası aidatı *asgari ücrete* bağlı",
+      "art": "canta",
+      "body": [
+        "Büyükşehirde brüt asgari ücretin yüzde 15'i, diğer illerde yüzde 12'sidir."
+      ],
+      "cite": "Esnaf Aidat Yön. m. 7 · RG 31.12.2026",
+      "vo": "Esnaf odası aidatı, büyükşehirlerde brüt asgari ücretin yüzde on beşidir."
+    },
+    {
+      "role": "body",
+      "heading": "Küçük işletmeye e-Arşiv sınırı *5 bin lira*",
+      "art": "belge",
+      "body": [
+        "İşletme hesabı ve basit usulde 2027 boyunca geçerlidir; 2028'de sınır kalkar."
+      ],
+      "cite": "VUK Tebliği 603 m. 1 · RG 31.12.2026",
+      "vo": "Küçük işletmeler iki bin yirmi yedide, beş bin lirayı aşan faturayı e-Arşiv olarak düzenler."
+    },
+    {
+      "role": "body",
+      "heading": "Yabancının bir yıllık çalışma izni harcı *16.074,40 lira*",
+      "art": "kilit",
+      "body": [
+        "Süresiz çalışma izninde harç 160.812,90 liradır."
+      ],
+      "cite": "Harçlar Tebliği 100 · RG 31.12.2026",
+      "vo": "Yabancının bir yıllık çalışma izni harcı, on altı bin yetmiş dört lira kırk kuruştur."
+    },
+    {
+      "role": "body",
+      "heading": "Kamu kreşinde aylık ücret *en az 2.272 lira*",
+      "art": "kalkan",
+      "body": [
+        "Devlet memuru ve kamu personelinin her çocuğu için ayrı uygulanır."
+      ],
+      "cite": "Sosyal Tesis Tebliği m. 5 · RG 31.12.2026",
+      "vo": "Kamu kreşlerinde memur çocuğu için aylık ücret, en az iki bin iki yüz yetmiş iki liradır."
+    },
+    {
+      "role": "body",
+      "heading": "Dava, elektronik ortamda *gün sonuna* kadar açılır",
+      "art": "kumsaati",
+      "body": [
+        "Adliyede ise süre mesai saatinin bitimiyle dolar."
+      ],
+      "cite": "Yazı İşleri Yön. m. 55 · RG 31.12.2026",
+      "vo": "Hukuk davası, elektronik ortamda gün sonuna kadar açılır."
+    },
+    {
+      "role": "closing",
+      "headline": "Günün hukuku, resmî kaynaktan",
+      "cta": "Takipte kalın.",
+      "source": "Kaynak: Resmî Gazete",
+      "art": "terazi",
+      "vo": "Hepsi resmî kaynaklardan derlendi. Takipte kalın."
+    }
+  ]
+}

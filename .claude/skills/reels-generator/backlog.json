@@ -401,7 +401,8 @@
       ],
       "cite": "Harçlar Tebliği 100 · RG 31.12.2026",
       "kaynak": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M5-18.pdf",
-      "durum": "bekliyor"
+      "durum": "kullanildi",
+      "kullanildi": "2027-01-02-gunun-hukuku"
     },
     {
       "id": "2026-12-31-oiv-yeni-hat",
@@ -414,7 +415,8 @@
       ],
       "cite": "ÖİV Tebliği 25 m. 1 · RG 31.12.2026",
       "kaynak": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M5-12.pdf",
-      "durum": "bekliyor"
+      "durum": "kullanildi",
+      "kullanildi": "2027-01-02-gunun-hukuku"
     },
     {
       "id": "2026-12-31-oda-aidati",
@@ -429,7 +431,8 @@
       ],
       "cite": "Esnaf Aidat Yön. m. 7 · RG 31.12.2026",
       "kaynak": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M5-6.pdf",
-      "durum": "bekliyor"
+      "durum": "kullanildi",
+      "kullanildi": "2027-01-02-gunun-hukuku"
     },
     {
       "id": "2026-12-31-cevre-temizlik-vergisi",
@@ -442,7 +445,8 @@
       ],
       "cite": "Çevre Temizlik Tebliği 60 · RG 31.12.2026",
       "kaynak": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M5-16.pdf",
-      "durum": "bekliyor"
+      "durum": "kullanildi",
+      "kullanildi": "2027-01-02-gunun-hukuku"
     },
     {
       "id": "2026-12-31-otv-asgari-maktu-otomobil",
@@ -456,7 +460,8 @@
       ],
       "cite": "ÖTV Tebliği 18 m. 2 · RG 31.12.2026",
       "kaynak": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M5-11.pdf",
-      "durum": "bekliyor"
+      "durum": "kullanildi",
+      "kullanildi": "2027-01-02-gunun-hukuku"
     },
     {
       "id": "2026-12-31-yabanci-calisma-izni-harci",
@@ -470,7 +475,8 @@
       ],
       "cite": "Harçlar Tebliği 100 · RG 31.12.2026",
       "kaynak": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M5-18.pdf",
-      "durum": "bekliyor"
+      "durum": "kullanildi",
+      "kullanildi": "2027-01-02-gunun-hukuku"
     },
     {
       "id": "2026-12-31-mahkeme-yazi-isleri-yonetmelikleri",
@@ -485,6 +491,49 @@
       ],
       "cite": "Yazı İşleri Yön. · RG 31.12.2026",
       "kaynak": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M6-2.htm",
+      "durum": "kullanildi",
+      "kullanildi": "2027-01-02-gunun-hukuku"
+    },
+    {
+      "id": "2026-12-31-cmk-mudafi-tarifesi",
+      "kaynak_tarihi": "2026-12-31",
+      "eklendi": "2027-01-02",
+      "kademe": "sinirda",
+      "baslik": "Zorunlu müdafiye 2027'de ödenecek ücretler",
+      "olgular": [
+        "CMK müdafi ve vekil ödemeleri 2027 Tarifesi m.4: soruşturma evresi 5.148 TL; sulh ceza hâkimliği 8.019 TL; asliye ceza 8.825 TL; ağır ceza 15.834 TL; Yargıtay duruşmalı 17.826 TL.",
+        "m.5: 1/1/2027'de yürürlükte."
+      ],
+      "cite": "CMK Ödeme Tarifesi m. 4 · RG 31.12.2026",
+      "kaynak": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M6-6.htm",
+      "durum": "bekliyor"
+    },
+    {
+      "id": "2026-12-31-hazine-tahvili-stopaj",
+      "kaynak_tarihi": "2026-12-31",
+      "eklendi": "2027-01-02",
+      "kademe": "sinirda",
+      "baslik": "Devlet tahvilinde stopaja ilişkin geçici süre 31/12/2027'ye uzadı",
+      "olgular": [
+        "12187 sayılı Cumhurbaşkanı Kararı m.1: 2006/10731 sayılı Karar eki geçici m.4'teki 31/12/2026 ibaresi 31/12/2027 oldu.",
+        "m.2: 1/1/2027'den itibaren iktisap edilen Devlet tahvili, Hazine bonosu ve 4749 sayılı Kanun kapsamındaki kira sertifikalarına uygulanır."
+      ],
+      "cite": "CB Kararı 12187 m. 1 · RG 31.12.2026",
+      "kaynak": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=12187&MevzuatTur=20&MevzuatTertip=5",
+      "durum": "bekliyor"
+    },
+    {
+      "id": "2027-01-02-etik-kurullar-yonetmeligi",
+      "kaynak_tarihi": "2027-01-02",
+      "eklendi": "2027-01-02",
+      "kademe": "sinirda",
+      "baslik": "Müdahaleli olmayan sağlık araştırmaları için kurumsal etik kurullar",
+      "olgular": [
+        "Yönetmelik m.7/4: kurul başvuru hakkında en fazla 30 iş günü içinde karar verir.",
+        "Geçici m.1: mevcut kurullar 1/1/2028'e kadar faaliyetine devam edebilir. m.17: yayımı tarihinde (2/1/2027) yürürlükte."
+      ],
+      "cite": "Etik Kurulları Yön. · RG 02.01.2027",
+      "kaynak": "https://www.resmigazete.gov.tr/eskiler/2027/01/20270102-1.htm",
       "durum": "bekliyor"
     }
   ]
