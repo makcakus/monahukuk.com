@@ -29,6 +29,8 @@ Görünüm şablonda hazırdır, değiştirme; teslimden önce kapakta ve kartla
 1. **Kapak tarihi büyük** (profil ızgarasında okunur): gün ve ay 160 px, yıl 84 px.
 2. **Tarihin fontu başlıkla aynı** (Marcellus); kapakta tarih için başka font yok.
 3. **Yıl ay adının altında, sağa yaslı**; son rakamı ay adının son harfiyle hizalı (30 ARALIK / 2026: 6, K'nin altında).
+   **Tarih bloğu kartın sağına dayalı** (kullanıcı kararı 02.01.2027): yıl, Instagram'ın kalp düğmesinin hemen üstünde durur,
+   sağ kenarları aynı hizadadır (x=987, yılın altı y<1030). Başlık solda kalır. Şablon bunu kendisi ayarlar.
 4. **Çizimler gerçekçi 3B** (`resources/art`), her kartta farklı ve habere uygun; eski çizgi simgelere dönülmez.
 5. **Seslendirme ve metinler geniş zamanda** (edilir, sayılır, olur), "-acak/-ecek" yok.
 6. **Her teslimde üçü birlikte**: reel.mp4, cover.jpg ve sohbete yapıştırılmış caption. Video

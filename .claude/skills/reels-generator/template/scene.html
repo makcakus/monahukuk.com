@@ -116,7 +116,9 @@ html, body { width: 1080px; height: 1920px; background: var(--paper); overflow: 
 .cover .stage { justify-content: flex-end; }
 /* Tarih profil ızgarasında (hücre ~130 pt, ölçek ~0,12) okunmalı: gün ve ay 160px. Küçültme.
    Font başlıkla aynı: Marcellus (kullanıcı kuralı 30.12.2026). Başka font kullanma. */
-.date { width: max-content; margin: 0 0 42px; color: var(--ink); font-family: "Marcellus", serif; font-weight: 400; line-height: 1; animation: fade .35s ease-out .05s both; }
+/* Tarih sağa dayalı: yılın son rakamı Instagram'ın kalp düğmesinin sağ kenarında (x=987) biter ve kalbin
+   üstünde kalır (y<1030). Kullanıcı kuralı 02.01.2027; ince ayar fit() içinde. */
+.date { width: max-content; align-self: flex-end; margin: 0 0 42px; color: var(--ink); font-family: "Marcellus", serif; font-weight: 400; line-height: 1; animation: fade .35s ease-out .05s both; }
 .date .dm { display: block; font-size: 160px; letter-spacing: 0; white-space: nowrap; width: max-content; }
 .date .yr { display: block; font-size: 84px; letter-spacing: 0; text-align: right; margin: 6px 0 0; }   /* 6'nın sağ kenarı ay adının son harfiyle hizalı */
 /* A: başlık üstte, gövde altta, ortası boş */
@@ -169,7 +171,7 @@ html, body { width: 1080px; height: 1920px; background: var(--paper); overflow: 
 
   <div class="stage">
   {% if role == "cover" %}
-    {% if date_text %}<p class="date"><span class="dm" data-width="846" data-min="128" data-block="date">{{ date_text[0] }}</span><span class="yr">{{ date_text[1] }}</span></p>{% endif %}
+    {% if date_text %}<p class="date"><span class="dm" data-width="896" data-min="128" data-block="date">{{ date_text[0] }}</span><span class="yr">{{ date_text[1] }}</span></p>{% endif %}
     <h1 class="h h-cover" data-fit data-block="headline" data-max="128" data-min="104" data-lines="5">{{ headline }}</h1>
   {% elif role == "body" and layout == "C" %}
     <h2 class="h h-heading" data-fit data-block="heading" data-max="{{ 116 if fast else 84 }}" data-min="{{ 96 if fast else 70 }}" data-lines="4">{{ heading }}</h2>
@@ -239,6 +241,13 @@ window.fit = function () {
     const gap = el => { const g = getComputedStyle(el); c.font = `${g.fontSize} ${g.fontFamily}`;
       const m = c.measureText(el.textContent); return m.width - m.actualBoundingBoxRight; };
     yr.style.marginRight = (gap(dm) - gap(yr)).toFixed(1) + "px";
+    // Kalp düğmesi: telefonda (19,5:9) kaynak koordinatıyla x 928-987, üst kenarı y 1057.
+    const HEART_RIGHT = 987, DATE_BOTTOM = 1030, date = document.querySelector(".date");
+    date.style.marginRight = (930 - HEART_RIGHT - gap(dm)).toFixed(1) + "px";
+    const low = yr.getBoundingClientRect().bottom - DATE_BOTTOM;
+    if (low > 0) date.style.marginBottom = (42 + low).toFixed(1) + "px";
+    const dr = date.getBoundingClientRect();
+    out.push({ block: "tarih-sol", size: Math.round(dr.left), lines: 1, limit: 1, ok: dr.left >= 84 });
   }
   const st = document.querySelector(".stage");
   const sr = st.getBoundingClientRect();
